@@ -1,1 +1,31 @@
-import Link from 'next/link';import {Heart,Users,Leaf,ArrowUpRight} from 'lucide-react';import {CTA} from '@/components/ui';export const metadata={title:'Community & Giving'};export default function Page(){return <><section className="page-intro community-intro"><span className="eyebrow">TRAVEL THAT CONNECTS</span><h1>People. Place.<br/><em>Possibility.</em></h1><p>A journey is richer when it respects the people and places that make it possible.</p></section><section className="section"><div className="section-heading"><div><span className="eyebrow">COMMUNITY & GIVING</span><h2>Local connection.<br/>Thoughtful participation.</h2></div><p>We welcome conversations about community partnerships, charitable initiatives and ways travellers can contribute responsibly.</p></div><div className="values-grid">{[[Users,'Community partnerships','Connect with us about locally led initiatives and collaborations that respond to community priorities.'],[Heart,'Giving with purpose','Discuss how you would like to support a charitable initiative. We will confirm the project and arrangements before any contribution.'],[Leaf,'Respectful experiences','Ask about community visits and experiences that respect local priorities, consent and the environment.']].map(([Icon,title,text])=>{const I=Icon as typeof Users;return <article key={String(title)}><I size={32}/><h3>{String(title)}</h3><p>{String(text)}</p></article>})}</div><div className="community-callout"><span className="eyebrow">START A CONVERSATION</span><h2>Have an idea for<br/>making a difference?</h2><p>Tell us about your organisation, interests or proposed support. Our team will discuss the next steps with you.</p><Link href="/plan?interest=community" className="button">Discuss a community initiative <ArrowUpRight size={17}/></Link><p className="fine-print">Project details, partners and impact updates will be published once verified. Online donations are not currently available.</p></div></section><CTA/></>}
+import Image from 'next/image';
+import Link from 'next/link';
+import { Heart, Users, Leaf, GraduationCap, ArrowUpRight } from 'lucide-react';
+import { communityAreas } from '@/lib/community';
+import { FAQ } from '@/components/faq';
+
+export const metadata = { title: 'Community & Giving', description: 'Discover Hillsome Trails’ Seeds of Love community programme and enquire about education, inclusive livelihoods, teen mothers and family food security.' };
+const icons = { education: GraduationCap, people: Users, heart: Heart, leaf: Leaf };
+
+export default function Page() {
+  return <>
+    <section className="community-hero">
+      <Image src="/images/community-landscape.webp" alt="Rwandan landscape at the foot of the volcanic mountains" fill priority sizes="100vw" />
+      <div className="hero-shade" />
+      <div className="community-hero-copy"><span className="eyebrow">COMMUNITY & GIVING</span><h1>The journey goes<br /><em>further together.</em></h1><p>Our home. Our neighbours. A shared future.</p><a className="button cream" href="#seeds-of-love">Discover Seeds of Love <ArrowUpRight size={18} /></a></div>
+    </section>
+    <section className="section community-program" id="seeds-of-love">
+      <div className="section-heading"><div><span className="eyebrow">SEEDS OF LOVE</span><h2>Small beginnings.<br />Lasting <em>possibility.</em></h2></div><p>Hillsome Trails’ community programme brings together support for education, inclusive livelihoods and family wellbeing. Start with an area that matters to you.</p></div>
+      <div className="impact-grid">{communityAreas.map((area, index) => {
+        const Icon = icons[area.icon];
+        return <article className="impact-card" key={area.id}><div className="impact-top"><Icon size={29} strokeWidth={1.4} /><span>0{index + 1}</span></div><h3>{area.title}</h3><p>{area.text}</p><Link className="text-link" href={`/plan?interest=community&focus=${area.id}`}>Discuss this area <ArrowUpRight size={17} /></Link></article>;
+      })}</div>
+    </section>
+    <section className="community-invitation"><div><span className="eyebrow">A PLACE FOR YOUR IDEAS</span><h2>Bring your care.<br />Let’s find its <em>place.</em></h2></div><div><p>Travellers, organisations and friends of Rwanda: tell us how you would like to get involved. Our team will discuss current needs, suitable support and the arrangements with you.</p><Link className="button" href="/plan?interest=community&focus=partnership">Start a community conversation <ArrowUpRight size={18} /></Link><p className="fine-print">Contributions are arranged directly with the team. Online donations are not available.</p></div></section>
+    <section className="section faq-section"><div><span className="eyebrow">THOUGHTFUL PARTICIPATION</span><h2>Care, with<br /><em>clarity.</em></h2><p>Ask questions. Understand the initiative. Agree how your involvement will work before making a commitment.</p></div><FAQ items={[
+      { question: 'How can I support an initiative?', answer: 'Select an area above or start a community conversation. The team can discuss current priorities and the form of support before any contribution is arranged.' },
+      { question: 'Can my organisation partner with Hillsome Trails?', answer: 'Use the partnership enquiry to introduce your organisation and your proposal. Include the kind of support you have in mind and any questions you would like to discuss.' },
+      { question: 'Can I make a donation on this website?', answer: 'There is no online donation checkout. Contact the team to confirm the initiative, recipient and contribution arrangements directly.' },
+    ]} /></section>
+  </>;
+}

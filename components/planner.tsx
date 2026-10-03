@@ -1,8 +1,86 @@
 'use client';
-import {useState,useRef} from 'react';import {ArrowRight,ArrowLeft,Check,Mail,MessageCircle} from 'lucide-react';import {tours} from '@/lib/tours';
-type Draft={mode:string;tour:string;start:string;end:string;guests:string;name:string;email:string;phone:string;preferences:string;consent:boolean};
-export function Planner({initialTour='',initialMode='enquiry',community=false}:{initialTour?:string;initialMode?:string;community?:boolean}){const [step,setStep]=useState(1);const [draft,setDraft]=useState<Draft>({mode:initialMode==='reservation'?'reservation':'enquiry',tour:initialTour,start:'',end:'',guests:'2',name:'',email:'',phone:'',preferences:community?'I would like to discuss a community initiative.':'',consent:false});const [error,setError]=useState('');const heading=useRef<HTMLHeadingElement>(null);const update=(key:keyof Draft,value:string|boolean)=>setDraft(d=>({...d,[key]:value}));const today=new Date().toISOString().slice(0,10);
-function move(next:number){setError('');setStep(next);requestAnimationFrame(()=>heading.current?.focus())}
-function submit(e:React.FormEvent<HTMLFormElement>){e.preventDefault();if(step===1&&draft.end&&draft.end<draft.start){setError('Your return date must be on or after your start date.');return}move(step+1)}
-const tourName=tours.find(t=>t.slug===draft.tour)?.title||'Tailor-made journey';const message=`Hello Hillsome Trails,\n\nI would like to ${draft.mode==='reservation'?'request a reservation':'enquire'} about ${tourName}.\nTravel dates: ${draft.start||'Flexible'} to ${draft.end||'Flexible'}\nTravellers: ${draft.guests}\nName: ${draft.name}\nEmail: ${draft.email}\nPhone: ${draft.phone||'Not provided'}\nPreferences: ${draft.preferences||'None specified'}\n\nPlease confirm availability and provide a quotation.`;const emailLink=`mailto:info@hillsometrails.com?subject=${encodeURIComponent(`${draft.mode==='reservation'?'Reservation request':'Travel enquiry'}: ${tourName}`)}&body=${encodeURIComponent(message)}`;const whatsApp=`https://wa.me/250788320805?text=${encodeURIComponent(message)}`;
-return <div className="planner"><div className="planner-progress" aria-label={`Step ${step} of 3`}>{['Your journey','Your details','Review & send'].map((label,i)=><span key={label} className={step>=i+1?'current':''}><b>{step>i+1?<Check size={15}/>:i+1}</b>{label}</span>)}</div><h2 ref={heading} tabIndex={-1}>{step===1?'Where would you like to go?':step===2?'Let’s get to know you.':'Your journey starts here.'}</h2>{step<3?<form onSubmit={submit}>{step===1?<><div className="mode-picker"><button type="button" aria-pressed={draft.mode==='enquiry'} className={draft.mode==='enquiry'?'selected':''} onClick={()=>update('mode','enquiry')}>Make an enquiry<small>Explore ideas & request a quote</small></button><button type="button" aria-pressed={draft.mode==='reservation'} className={draft.mode==='reservation'?'selected':''} onClick={()=>update('mode','reservation')}>Request a reservation<small>Ask us to confirm your dates</small></button></div><label>Your preferred journey<select value={draft.tour} onChange={e=>update('tour',e.target.value)}><option value="">A tailor-made Rwanda journey</option>{tours.map(t=><option key={t.slug} value={t.slug}>{t.title} · {t.duration}</option>)}</select></label><div className="form-grid"><label>Travel start date <small>(optional)</small><input type="date" min={today} value={draft.start} onChange={e=>update('start',e.target.value)}/></label><label>Travel end date <small>(optional)</small><input type="date" min={draft.start||today} value={draft.end} onChange={e=>update('end',e.target.value)}/></label></div><label>Number of travellers<input type="number" min="1" max="50" required value={draft.guests} onChange={e=>update('guests',e.target.value)}/></label></>:<><div className="form-grid"><label>Your name<input autoComplete="name" required maxLength={100} value={draft.name} onChange={e=>update('name',e.target.value)}/></label><label>Email address<input type="email" autoComplete="email" required maxLength={200} value={draft.email} onChange={e=>update('email',e.target.value)}/></label></div><label>Phone / WhatsApp <small>(optional)</small><input type="tel" autoComplete="tel" maxLength={40} value={draft.phone} onChange={e=>update('phone',e.target.value)}/></label><label>What would make this journey yours?<textarea maxLength={1500} rows={4} placeholder="Interests, accommodation preferences, budget range or accessibility requirements…" value={draft.preferences} onChange={e=>update('preferences',e.target.value)}/></label><label className="checkbox-label"><input type="checkbox" required checked={draft.consent} onChange={e=>update('consent',e.target.checked)}/>I agree to share these details with Hillsome Trails so the team can respond to my request.</label></>}{error&&<p role="alert" className="form-error">{error}</p>}<div className="form-actions">{step===2&&<button type="button" className="text-link" onClick={()=>move(1)}><ArrowLeft size={17}/>Back</button>}<button className="button" type="submit">{step===1?'Your details':'Review your request'}<ArrowRight size={18}/></button></div></form>:<><p>Review your details, then send your request through email or WhatsApp.</p><dl className="review-details">{[['Request',draft.mode==='reservation'?'Reservation request':'Enquiry'],['Journey',tourName],['Dates',`${draft.start||'Flexible'} / ${draft.end||'Flexible'}`],['Travellers',draft.guests],['Name',draft.name],['Email',draft.email],['Preferences',draft.preferences||'None specified']].map(([key,value])=><div key={key}><dt>{key}</dt><dd>{value}</dd></div>)}</dl><div className="send-actions"><a className="button" href={emailLink}><Mail size={18}/>Send by email</a><a className="button outline" target="_blank" rel="noreferrer" href={whatsApp}><MessageCircle size={18}/>Send on WhatsApp</a></div><p className="fine-print">Your request has not been sent yet. The selected app will open with your message ready; send it there to contact our team. Reservations require confirmation and no payment is taken.</p><button className="text-link" onClick={()=>move(2)}><ArrowLeft size={17}/>Edit your details</button></>}</div>}
+
+import Image from 'next/image';
+import { useRef, useState } from 'react';
+import type { FormEvent } from 'react';
+import { ArrowRight, ArrowLeft, Check, Mail, MessageCircle, Copy, Minus, Plus } from 'lucide-react';
+import { tours } from '@/lib/tours';
+import { communityAreas } from '@/lib/community';
+
+type Draft = { mode: string; tour: string; start: string; end: string; guests: string; name: string; email: string; phone: string; preferences: string; organisation: string; focus: string; interests: string[]; consent: boolean };
+const interests = ['Wildlife', 'Primates', 'Culture & food', 'Lake & relaxation'];
+const communityTopics = [...communityAreas.map(area => ({ id: area.id, title: area.title })), { id: 'partnership', title: 'Organisation partnership' }, { id: 'general', title: 'I would like to discuss an idea' }];
+
+export function Planner({ initialTour = '', initialMode = 'enquiry', initialFocus = 'general', community = false, today }: { initialTour?: string; initialMode?: string; initialFocus?: string; community?: boolean; today: string }) {
+  const [step, setStep] = useState(1);
+  const [draft, setDraft] = useState<Draft>({ mode: initialMode === 'reservation' ? 'reservation' : 'enquiry', tour: tours.some(tour => tour.slug === initialTour) ? initialTour : '', start: '', end: '', guests: '2', name: '', email: '', phone: '', preferences: '', organisation: '', focus: communityTopics.some(topic => topic.id === initialFocus) ? initialFocus : 'general', interests: [], consent: false });
+  const [error, setError] = useState('');
+  const [copyStatus, setCopyStatus] = useState('');
+  const heading = useRef<HTMLHeadingElement>(null);
+  const selectedTour = tours.find(tour => tour.slug === draft.tour);
+  const tourName = selectedTour?.title || 'Tailor-made Rwanda journey';
+  const focusName = communityTopics.find(topic => topic.id === draft.focus)?.title || 'Community conversation';
+  const update = <K extends keyof Draft>(key: K, value: Draft[K]) => setDraft(current => ({ ...current, [key]: value }));
+
+  function move(next: number) { setError(''); setCopyStatus(''); setStep(next); requestAnimationFrame(() => heading.current?.focus()); }
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (step === 1 && !community) {
+      if ((draft.start && draft.start < today) || (draft.end && draft.end < today)) { setError('Please choose travel dates from today onwards.'); return; }
+      if (draft.end && draft.start && draft.end < draft.start) { setError('Your return date must be on or after your start date.'); return; }
+      if (!Number.isInteger(Number(draft.guests)) || Number(draft.guests) < 1 || Number(draft.guests) > 50) { setError('Please enter between 1 and 50 travellers.'); return; }
+    }
+    if (step === 2 && !draft.name.trim()) { setError('Please enter your name.'); return; }
+    move(step + 1);
+  }
+  function toggleInterest(value: string) { setDraft(current => ({ ...current, interests: current.interests.includes(value) ? current.interests.filter(item => item !== value) : [...current.interests, value] })); }
+
+  const subject = community ? `Community enquiry: ${focusName}` : `${draft.mode === 'reservation' ? 'Reservation request' : 'Travel enquiry'}: ${tourName}`;
+  const message = community
+    ? `Hello Hillsome Trails,\n\nI would like to discuss Seeds of Love / ${focusName}.\nOrganisation: ${draft.organisation.trim() || 'Individual enquiry'}\nMy idea: ${draft.preferences.trim() || 'I would like to learn how to get involved.'}\n\nName: ${draft.name.trim()}\nEmail: ${draft.email.trim()}\nPhone: ${draft.phone.trim() || 'Not provided'}\n\nPlease share current needs and the next steps.`
+    : `Hello Hillsome Trails,\n\nI would like to ${draft.mode === 'reservation' ? 'request a reservation' : 'enquire'} about ${tourName}.\nTravel dates: ${draft.start || 'Flexible'} to ${draft.end || 'Flexible'}\nTravellers: ${draft.guests}\nInterests: ${draft.interests.join(', ') || 'Open to suggestions'}\nPreferences: ${draft.preferences.trim() || 'None specified'}\n\nName: ${draft.name.trim()}\nEmail: ${draft.email.trim()}\nPhone: ${draft.phone.trim() || 'Not provided'}\n\nPlease confirm availability and provide a quotation.`;
+  const emailLink = `mailto:info@hillsometrails.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+  const whatsApp = `https://wa.me/250788320805?text=${encodeURIComponent(message)}`;
+  const review = community
+    ? [['Topic', focusName], ['Organisation', draft.organisation.trim() || 'Individual enquiry'], ['Your idea', draft.preferences.trim() || 'Discuss ways to get involved']]
+    : [['Request', draft.mode === 'reservation' ? 'Reservation request' : 'Enquiry'], ['Journey', tourName], ['Dates', `${draft.start || 'Flexible'} / ${draft.end || 'Flexible'}`], ['Travellers', draft.guests], ['Interests', draft.interests.join(', ') || 'Open to suggestions'], ['Preferences', draft.preferences.trim() || 'None specified']];
+  review.push(['Name', draft.name.trim()], ['Email', draft.email.trim()], ['Phone', draft.phone.trim() || 'Not provided']);
+
+  async function copyRequest() {
+    try { await navigator.clipboard.writeText(message); setCopyStatus('Request copied. Paste it into your preferred messaging app.'); }
+    catch { setCopyStatus('Copy is unavailable in this browser. Use email or WhatsApp to open your request.'); }
+  }
+
+  return <div className="planner">
+    <ol className="planner-progress" aria-label={`Step ${step} of 3`}>{[community ? 'Your idea' : 'Your journey', 'Your details', 'Review & send'].map((label, index) => <li key={label} className={step >= index + 1 ? 'current' : ''} aria-current={step === index + 1 ? 'step' : undefined}><b>{step > index + 1 ? <Check size={15} /> : index + 1}</b><span>{label}</span></li>)}</ol>
+    <h2 ref={heading} tabIndex={-1}>{step === 1 ? community ? 'Where would you like to help?' : 'What moves you?' : step === 2 ? 'Let’s get to know you.' : 'A little closer to your journey.'}</h2>
+    <p className="step-description">{step === 1 ? community ? 'Tell us what you have in mind. We’ll discuss the possibilities together.' : 'A few details will help us shape a personal proposal.' : step === 2 ? 'How can our team reach you?' : 'Check your details, then open your request in email or WhatsApp.'}</p>
+    {step < 3 ? <form onSubmit={submit}>
+      {step === 1 ? community ? <>
+        <label>Area of interest<select value={draft.focus} onChange={event => update('focus', event.target.value)}>{communityTopics.map(topic => <option key={topic.id} value={topic.id}>{topic.title}</option>)}</select></label>
+        <label>Organisation <small>(optional)</small><input autoComplete="organization" maxLength={150} value={draft.organisation} onChange={event => update('organisation', event.target.value)} placeholder="Joining as an individual? Leave this blank." /></label>
+        <label>Your idea or questions<textarea maxLength={1500} rows={5} placeholder="The support, partnership or conversation you have in mind…" value={draft.preferences} onChange={event => update('preferences', event.target.value)} /></label>
+      </> : <>
+        <div className="mode-picker" role="group" aria-label="Type of request"><button type="button" aria-pressed={draft.mode === 'enquiry'} className={draft.mode === 'enquiry' ? 'selected' : ''} onClick={() => update('mode', 'enquiry')}>Make an enquiry<small>Explore ideas & get a quote</small></button><button type="button" aria-pressed={draft.mode === 'reservation'} className={draft.mode === 'reservation' ? 'selected' : ''} onClick={() => update('mode', 'reservation')}>Request dates<small>Ask us to check availability</small></button></div>
+        <label>Your preferred journey<select value={draft.tour} onChange={event => update('tour', event.target.value)}><option value="">A tailor-made Rwanda journey</option>{tours.map(tour => <option key={tour.slug} value={tour.slug}>{tour.title} · {tour.duration}</option>)}</select></label>
+        {selectedTour && <div className="selected-journey"><div><Image src={`/images/${selectedTour.image}`} alt={selectedTour.place} fill sizes="90px" /></div><span><strong>{selectedTour.title}</strong><small>{selectedTour.duration} · {selectedTour.place}</small></span></div>}
+        <div className="form-grid"><label>Start date {draft.mode !== 'reservation' && <small>(optional)</small>}<input type="date" min={today} required={draft.mode === 'reservation'} value={draft.start} onChange={event => update('start', event.target.value)} /></label><label>End date <small>(optional)</small><input type="date" min={draft.start || today} value={draft.end} onChange={event => update('end', event.target.value)} /></label></div>
+        <div className="traveller-field"><label htmlFor="travellers">Number of travellers</label><span className="traveller-control"><button type="button" aria-label="Remove a traveller" disabled={Number(draft.guests) <= 1} onClick={() => update('guests', String(Math.max(1, Number(draft.guests || 1) - 1)))}><Minus size={18} /></button><input id="travellers" type="number" min="1" max="50" step="1" required value={draft.guests} onChange={event => update('guests', event.target.value)} /><button type="button" aria-label="Add a traveller" disabled={Number(draft.guests) >= 50} onClick={() => update('guests', String(Math.min(50, Number(draft.guests || 0) + 1)))}><Plus size={18} /></button></span></div>
+        <fieldset className="interest-picker"><legend>What draws you here? <small>(optional)</small></legend>{interests.map(interest => <button key={interest} type="button" aria-pressed={draft.interests.includes(interest)} className={draft.interests.includes(interest) ? 'selected' : ''} onClick={() => toggleInterest(interest)}>{interest}</button>)}</fieldset>
+      </> : <>
+        <div className="form-grid"><label>Your name<input autoComplete="name" required maxLength={100} value={draft.name} onChange={event => update('name', event.target.value)} /></label><label>Email address<input type="email" autoComplete="email" required maxLength={200} value={draft.email} onChange={event => update('email', event.target.value)} /></label></div>
+        <label>Phone / WhatsApp <small>(optional)</small><input type="tel" autoComplete="tel" maxLength={40} value={draft.phone} onChange={event => update('phone', event.target.value)} /></label>
+        {!community && <label>Anything else we should know? <small>(optional)</small><textarea maxLength={1500} rows={4} placeholder="Accommodation preferences, budget range, accessibility needs or a special occasion…" value={draft.preferences} onChange={event => update('preferences', event.target.value)} /></label>}
+        <label className="checkbox-label"><input type="checkbox" required checked={draft.consent} onChange={event => update('consent', event.target.checked)} />I agree to share these details with Hillsome Trails so the team can respond to my request.</label>
+      </>}
+      {error && <p role="alert" className="form-error">{error}</p>}
+      <div className="form-actions">{step === 2 && <button type="button" className="text-link" onClick={() => move(1)}><ArrowLeft size={17} />Back</button>}<button className="button" type="submit">{step === 1 ? 'Your details' : 'Review request'}<ArrowRight size={18} /></button></div>
+      {step === 1 && <p className="fine-print">{community ? 'This starts a conversation. No donation or commitment is made.' : 'Your request is subject to availability. No payment is taken.'}</p>}
+    </form> : <>
+      <dl className="review-details">{review.map(([key, value]) => <div key={key}><dt>{key}</dt><dd>{value}</dd></div>)}</dl>
+      <div className="send-actions"><a className="button" href={emailLink}><Mail size={18} />Open email</a><a className="button outline" target="_blank" rel="noreferrer" href={whatsApp}><MessageCircle size={18} />Open WhatsApp</a></div>
+      <p className="fine-print">Your request has not been sent yet. Send the prepared message in the app you choose. {community ? 'The team will discuss support arrangements with you directly.' : 'Reservations require confirmation from our team.'}</p>
+      <div className="review-actions"><button className="text-link" onClick={() => move(2)}><ArrowLeft size={17} />Edit details</button><button className="text-link" onClick={copyRequest}><Copy size={16} />Copy request</button></div><p role="status" className="copy-status">{copyStatus}</p>
+    </>}
+  </div>;
+}
