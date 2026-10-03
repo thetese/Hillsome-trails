@@ -596,7 +596,6 @@ label small { font-size: 12px; }
 
 /* Public traveller review excerpts and source attribution. */
 #reviews { scroll-margin-top: 115px; }
-.traveller-review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .traveller-review { display: flex; flex-direction: column; margin: 0; padding: 30px; background: white; border: 1px solid var(--line); }
 .review-platform { font-size: 13px; color: var(--forest); letter-spacing: .04em; }
 .traveller-review blockquote { font-family: var(--font-serif), Georgia, serif; font-size: 29px; line-height: 1.3; margin: 25px 0 30px; }
@@ -605,4 +604,27 @@ label small { font-size: 12px; }
 .traveller-review .text-link { font-size: 14px; align-self: start; margin-top: 22px; }
 .review-source-links { display: flex; flex-wrap: wrap; gap: 18px 30px; margin-top: 30px; }
 .review-source-links .text-link { font-size: 15px; }
-@media (max-width: 1000px) { .traveller-review-grid { grid-template-columns: 1fr; } .traveller-review { padding: 28px; } }
+.review-carousel-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 24px; }
+.review-page-count { font-size: 16px; font-variant-numeric: tabular-nums; color: var(--forest); }
+.review-page-count > span { font-size: 13px; color: var(--muted); }
+.review-carousel-buttons { display: flex; gap: 8px; }
+.review-carousel-buttons button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; min-width: 44px; padding: 10px; border: 1px solid var(--line); background: transparent; color: var(--forest); cursor: pointer; font-size: 13px; }
+.review-carousel-buttons button:first-child { padding-inline: 14px; }
+.review-carousel-buttons button:hover { background: var(--sand); }
+.review-carousel-buttons button:disabled { cursor: default; color: var(--muted); }
+.review-carousel button:focus-visible { outline: 2px solid var(--forest); outline-offset: 4px; }
+.review-carousel-viewport { overflow: hidden; touch-action: pan-y; }
+.review-carousel-track { display: flex; transition: transform 650ms cubic-bezier(.22, .61, .36, 1); }
+.review-carousel-track.instant { transition: none; }
+.review-carousel-page { flex: 0 0 100%; min-width: 0; display: grid; gap: 24px; }
+.review-carousel .traveller-review { min-height: 350px; }
+.review-platform { display: flex; justify-content: space-between; gap: 8px; }
+.review-platform > span { font-size: 11px; color: var(--muted); letter-spacing: 0; }
+.review-summary { font-family: var(--font-serif), Georgia, serif; font-size: 27px; line-height: 1.35; color: var(--ink); margin: 25px 0 30px; }
+.review-carousel-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 0; margin-top: 20px; }
+.review-carousel-dots button { display: grid; place-items: center; width: 36px; height: 44px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.review-carousel-dots button > span { width: 7px; height: 7px; border-radius: 50%; background: #a2aba2; transition: width .2s, background .2s; }
+.review-carousel-dots button[aria-current] > span { width: 22px; border-radius: 5px; background: var(--forest); }
+@media (max-width: 1000px) { .review-carousel-page { gap: 20px; } .traveller-review { padding: 28px; } }
+@media (max-width: 700px) { .review-page-count > span { display: block; font-size: 12px; margin-top: 5px; } .review-carousel-toolbar { gap: 12px; } .review-carousel .traveller-review { min-height: 350px; } }
+@media (prefers-reduced-motion: reduce) { .review-carousel-track, .review-carousel-dots button > span { transition: none; } }
