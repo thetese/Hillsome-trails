@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function NotFound(){return <section className="page-intro"><span className="eyebrow">A DIFFERENT PATH</span><h1>This trail<br/>ends <em>here.</em></h1><p>We couldn’t find that page. Your next journey is still waiting.</p><Link className="button" href="/tours">Explore our journeys</Link></section>}
