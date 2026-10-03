@@ -26,9 +26,14 @@ export function Planner({ initialTour = '', initialMode = 'enquiry', initialFocu
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (step === 1 && !community) {
-      if ((draft.start && draft.start < today) || (draft.end && draft.end < today)) { setError('Please choose travel dates from today onwards.'); return; }
-      if (draft.end && draft.start && draft.end < draft.start) { setError('Your return date must be on or after your start date.'); return; }
+      const fields = new FormData(event.currentTarget);
+      const start = String(fields.get('start') || '');
+      const end = String(fields.get('end') || '');
+      if ((start && start < today) || (end && end < today)) { setError('Please choose travel dates from today onwards.'); return; }
+      if (draft.mode === 'reservation' && !start) { setError('Please choose a preferred start date.'); return; }
+      if (end && start && end < start) { setError('Your return date must be on or after your start date.'); return; }
       if (!Number.isInteger(Number(draft.guests)) || Number(draft.guests) < 1 || Number(draft.guests) > 50) { setError('Please enter between 1 and 50 travellers.'); return; }
+      setDraft(current => ({ ...current, start, end }));
     }
     if (step === 2 && !draft.name.trim()) { setError('Please enter your name.'); return; }
     move(step + 1);
@@ -53,7 +58,7 @@ export function Planner({ initialTour = '', initialMode = 'enquiry', initialFocu
 
   return <div className="planner">
     <ol className="planner-progress" aria-label={`Step ${step} of 3`}>{[community ? 'Your idea' : 'Your journey', 'Your details', 'Review & send'].map((label, index) => <li key={label} className={step >= index + 1 ? 'current' : ''} aria-current={step === index + 1 ? 'step' : undefined}><b>{step > index + 1 ? <Check size={15} /> : index + 1}</b><span>{label}</span></li>)}</ol>
-    <h2 ref={heading} tabIndex={-1}>{step === 1 ? community ? 'Where would you like to help?' : 'What moves you?' : step === 2 ? 'Let’s get to know you.' : 'A little closer to your journey.'}</h2>
+    <h2 ref={heading} tabIndex={-1}>{step === 1 ? community ? 'Where would you like to help?' : 'What moves you?' : step === 2 ? 'Let’s get to know you.' : community ? 'Your idea, ready to share.' : 'A little closer to your journey.'}</h2>
     <p className="step-description">{step === 1 ? community ? 'Tell us what you have in mind. We’ll discuss the possibilities together.' : 'A few details will help us shape a personal proposal.' : step === 2 ? 'How can our team reach you?' : 'Check your details, then open your request in email or WhatsApp.'}</p>
     {step < 3 ? <form onSubmit={submit}>
       {step === 1 ? community ? <>
@@ -64,7 +69,7 @@ export function Planner({ initialTour = '', initialMode = 'enquiry', initialFocu
         <div className="mode-picker" role="group" aria-label="Type of request"><button type="button" aria-pressed={draft.mode === 'enquiry'} className={draft.mode === 'enquiry' ? 'selected' : ''} onClick={() => update('mode', 'enquiry')}>Make an enquiry<small>Explore ideas & get a quote</small></button><button type="button" aria-pressed={draft.mode === 'reservation'} className={draft.mode === 'reservation' ? 'selected' : ''} onClick={() => update('mode', 'reservation')}>Request dates<small>Ask us to check availability</small></button></div>
         <label>Your preferred journey<select value={draft.tour} onChange={event => update('tour', event.target.value)}><option value="">A tailor-made Rwanda journey</option>{tours.map(tour => <option key={tour.slug} value={tour.slug}>{tour.title} · {tour.duration}</option>)}</select></label>
         {selectedTour && <div className="selected-journey"><div><Image src={`/images/${selectedTour.image}`} alt={selectedTour.place} fill sizes="90px" /></div><span><strong>{selectedTour.title}</strong><small>{selectedTour.duration} · {selectedTour.place}</small></span></div>}
-        <div className="form-grid"><label>Start date {draft.mode !== 'reservation' && <small>(optional)</small>}<input type="date" min={today} required={draft.mode === 'reservation'} value={draft.start} onChange={event => update('start', event.target.value)} /></label><label>End date <small>(optional)</small><input type="date" min={draft.start || today} value={draft.end} onChange={event => update('end', event.target.value)} /></label></div>
+        <div className="form-grid"><label>Start date {draft.mode !== 'reservation' && <small>(optional)</small>}<input type="date" name="start" min={today} required={draft.mode === 'reservation'} value={draft.start} onInput={event => update('start', event.currentTarget.value)} onChange={event => update('start', event.target.value)} /></label><label>End date <small>(optional)</small><input type="date" name="end" min={draft.start || today} value={draft.end} onInput={event => update('end', event.currentTarget.value)} onChange={event => update('end', event.target.value)} /></label></div>
         <div className="traveller-field"><label htmlFor="travellers">Number of travellers</label><span className="traveller-control"><button type="button" aria-label="Remove a traveller" disabled={Number(draft.guests) <= 1} onClick={() => update('guests', String(Math.max(1, Number(draft.guests || 1) - 1)))}><Minus size={18} /></button><input id="travellers" type="number" min="1" max="50" step="1" required value={draft.guests} onChange={event => update('guests', event.target.value)} /><button type="button" aria-label="Add a traveller" disabled={Number(draft.guests) >= 50} onClick={() => update('guests', String(Math.min(50, Number(draft.guests || 0) + 1)))}><Plus size={18} /></button></span></div>
         <fieldset className="interest-picker"><legend>What draws you here? <small>(optional)</small></legend>{interests.map(interest => <button key={interest} type="button" aria-pressed={draft.interests.includes(interest)} className={draft.interests.includes(interest) ? 'selected' : ''} onClick={() => toggleInterest(interest)}>{interest}</button>)}</fieldset>
       </> : <>
