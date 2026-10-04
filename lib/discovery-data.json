@@ -1,0 +1,282 @@
+{
+  "services": [
+    {
+      "id": "personal-journeys",
+      "title": "Journeys designed around you",
+      "summary": "A day in Kigali or a longer Rwanda escape, shaped around your interests, dates and pace.",
+      "details": "Start with an idea, rather than a fixed route. Our Kigali-based team connects places and experiences into a private day tour or multi-day journey, with time for what matters to you.",
+      "highlights": [
+        "Personal route and daily pace",
+        "Day tours and multi-day adventures",
+        "A proposal before you commit"
+      ],
+      "href": "/plan",
+      "link": "Shape your journey",
+      "icon": "compass"
+    },
+    {
+      "id": "guiding-transport",
+      "title": "Private guiding & transport",
+      "summary": "Local insight, a private driver-guide and coordinated journeys between the places you want to explore.",
+      "details": "Discover Rwanda with the people who know it. We plan guiding, hotel or airport pick-ups and road travel around your agreed itinerary, so the journey between experiences is part of the experience.",
+      "highlights": [
+        "Private driver-guide arrangements",
+        "Hotel and airport pick-ups",
+        "Transport matched to the route"
+      ],
+      "href": "/contact",
+      "link": "Discuss your arrangements",
+      "icon": "car"
+    },
+    {
+      "id": "wildlife-nature",
+      "title": "Wildlife, primates & nature",
+      "summary": "Gorilla encounters, savannah safaris, rainforest walks and birdwatching, with the details planned together.",
+      "details": "Choose the landscapes that move you. We connect park activities with suitable transport and stays, and discuss permits and timing before you book. Wildlife encounters follow park guidance and remain dependent on nature.",
+      "highlights": [
+        "Gorilla and golden monkey experiences",
+        "Akagera safaris and birdwatching",
+        "Nyungwe forest and canopy experiences"
+      ],
+      "href": "/rwanda",
+      "link": "Discover the landscapes",
+      "icon": "leaf"
+    },
+    {
+      "id": "culture-connections",
+      "title": "Culture & local connections",
+      "summary": "Art, heritage, food and everyday life, discovered through local knowledge and thoughtful encounters.",
+      "details": "Look beyond the scenery. City discoveries, heritage visits, markets and food experiences introduce the people and stories of Rwanda. Visits and cultural activities are discussed and arranged with local hosts.",
+      "highlights": [
+        "Kigali art, markets and history",
+        "Heritage and local food experiences",
+        "Encounters arranged with respect"
+      ],
+      "href": "/rwanda/culture",
+      "link": "Explore Rwanda’s culture",
+      "icon": "heart"
+    },
+    {
+      "id": "stays-logistics",
+      "title": "Stays, permits & travel planning",
+      "summary": "Accommodation preferences, park permits and the practical details brought together in your personal proposal.",
+      "details": "Tell us your preferred comfort level, dates and travel needs. We discuss suitable stays and the activities requiring advance arrangements, then set out the agreed inclusions and confirmation steps in your quotation.",
+      "highlights": [
+        "Accommodation to suit your preferences",
+        "Park permits discussed in advance",
+        "Clear inclusions and confirmation steps"
+      ],
+      "href": "/booking-guide",
+      "link": "See how planning works",
+      "icon": "bed"
+    },
+    {
+      "id": "inclusive-travel",
+      "title": "Inclusive & accessible travel",
+      "summary": "A conversation about access, communication and comfort, with suitable arrangements agreed before travel.",
+      "details": "Share mobility, sensory or communication requirements early. We discuss daily pace, transport, accommodation and sign language support where required. Each arrangement is checked for your chosen activities before confirmation.",
+      "highlights": [
+        "Flexible pacing and activity choices",
+        "Mobility and communication needs",
+        "Suitable arrangements checked together"
+      ],
+      "href": "/accessible-travel",
+      "link": "Explore inclusive travel",
+      "icon": "accessibility"
+    }
+  ],
+  "destinations": [
+    {
+      "slug": "akagera",
+      "title": "Akagera",
+      "name": "Akagera National Park",
+      "tag": "WILDLIFE & SAFARI",
+      "subtitle": "The open savannah",
+      "image": "D61A4530.webp",
+      "imageAlt": "Wildlife in Akagera National Park",
+      "summary": "Savannah, wetlands and open skies. Discover Rwanda’s safari landscape before choosing your route.",
+      "intro": "In eastern Rwanda, Akagera brings together grassland, woodland, lakes and wetlands. A guided game drive reveals a different side of the country, with space to watch, listen and follow the movement of wildlife.",
+      "experiences": [
+        {
+          "title": "Guided game drives",
+          "text": "Explore varied habitats by vehicle with a guide who helps you notice the animals, birds and details of the landscape."
+        },
+        {
+          "title": "Lake Ihema by boat",
+          "text": "Ask about a scheduled boat safari to see lakeside wildlife and waterbirds from a different perspective."
+        },
+        {
+          "title": "Time to look closer",
+          "text": "Allow room for birdwatching, photography and an overnight stay if you would like a less hurried safari."
+        }
+      ],
+      "planning": "A day tour from Kigali is possible; a longer stay gives more time in the park. Ask the team to confirm the vehicle, park entry, boat availability and accommodation. Wildlife sightings are never guaranteed.",
+      "tourSlugs": [
+        "akagera-in-a-day",
+        "best-of-akagera",
+        "akagera-conservation-safari"
+      ],
+      "source": "https://visitrwanda.com/destinations/akagera-national-park/"
+    },
+    {
+      "slug": "lake-kivu",
+      "title": "Lake Kivu",
+      "name": "Lake Kivu",
+      "tag": "LAKE & RELAXATION",
+      "subtitle": "A gentler rhythm",
+      "image": "lake-kivu.webp",
+      "imageAlt": "Green islands and blue water on Lake Kivu",
+      "summary": "A lakeside pause, a boat journey and room to breathe between Rwanda’s forests and mountains.",
+      "intro": "Along Rwanda’s western edge, Lake Kivu opens into wide water, green islands and hillside towns. Rubavu and Karongi offer different starting points for lakeside stays, local encounters and time on the water.",
+      "experiences": [
+        {
+          "title": "Boat journeys & islands",
+          "text": "Explore the shoreline and islands on an arranged boat outing, with the route and duration agreed in advance."
+        },
+        {
+          "title": "Coffee & local life",
+          "text": "Discuss coffee experiences and local visits that bring the people behind the landscape into your journey."
+        },
+        {
+          "title": "Unhurried lakeside stays",
+          "text": "Choose time for waterfront walks, quiet views and a comfortable stay between busier travel days."
+        }
+      ],
+      "planning": "Lake Kivu can be explored as its own journey or connected with Volcanoes and Nyungwe. Share your preferred lakeside base, activity level and comfort needs; the team will confirm suitable stays and boat arrangements.",
+      "tourSlugs": [
+        "best-of-lake-kivu",
+        "primate-forest-lake",
+        "best-of-rwanda"
+      ],
+      "source": "https://visitrwanda.com/destinations/lake-kivu/"
+    },
+    {
+      "slug": "volcanoes",
+      "title": "Volcanoes",
+      "name": "Volcanoes National Park",
+      "tag": "PRIMATES & MOUNTAINS",
+      "subtitle": "Into the mist",
+      "image": "rwanda-hills.webp",
+      "imageAlt": "Green volcanic mountains in Rwanda",
+      "summary": "Mountain forests, gorilla encounters and the stories of conservation in Rwanda’s northern highlands.",
+      "intro": "The Virunga foothills set the scene for Rwanda’s best-known primate experience. Around Musanze, volcanic landscapes, forest trails and conservation stories can become a single encounter or a longer mountain stay.",
+      "experiences": [
+        {
+          "title": "Mountain gorilla trekking",
+          "text": "Join a ranger-led forest trek for an encounter with a mountain gorilla family, following park instructions throughout."
+        },
+        {
+          "title": "Golden monkeys & forest walks",
+          "text": "Ask about golden monkey trekking and suitable mountain activities to complement a gorilla experience."
+        },
+        {
+          "title": "Conservation & local stories",
+          "text": "Discuss conservation visits and cultural experiences around Musanze, arranged around your time and interests."
+        }
+      ],
+      "planning": "Trekking permits need advance confirmation. Walking time, terrain and conditions vary, so discuss fitness and access needs before booking. A stay near Musanze can reduce the early drive from Kigali and leave time for other experiences.",
+      "tourSlugs": [
+        "gorilla-trekking",
+        "gorilla-experience",
+        "best-of-volcanoes"
+      ],
+      "source": "https://visitrwanda.com/tourism/"
+    },
+    {
+      "slug": "nyungwe",
+      "title": "Nyungwe",
+      "name": "Nyungwe National Park",
+      "tag": "RAINFOREST & DISCOVERY",
+      "subtitle": "Beneath the canopy",
+      "image": "nyungwe-canopy.webp",
+      "imageAlt": "Visitors on the canopy walkway in Nyungwe forest",
+      "summary": "Rainforest trails, chimpanzee experiences and a canopy walkway above a world of green.",
+      "intro": "In southwestern Rwanda, Nyungwe offers a change of atmosphere: dense forest, birdsong and trails beneath the trees. Explore with guides who help you understand the forest and choose activities suited to your pace.",
+      "experiences": [
+        {
+          "title": "Chimpanzee tracking",
+          "text": "Discuss an early forest trek with the team, including the permit, starting point and walking demands."
+        },
+        {
+          "title": "The canopy walkway",
+          "text": "See the forest from above on the canopy experience, with its walking approach and height considered in your plans."
+        },
+        {
+          "title": "Forest trails & birdlife",
+          "text": "Leave time for guided walks, birdwatching and the smaller details that make a rainforest rewarding to explore."
+        }
+      ],
+      "planning": "Allow time for travel from Kigali and early activity starts. Discuss walking ability, footwear and accommodation near the forest; permits and the final activity schedule are confirmed in your proposal.",
+      "tourSlugs": [
+        "nyungwe-adventure",
+        "nyungwe-adventure-3-days",
+        "primate-forest-lake"
+      ],
+      "source": "https://visitrwanda.com/tourism/"
+    },
+    {
+      "slug": "culture",
+      "title": "Culture",
+      "name": "Culture & heritage",
+      "tag": "PEOPLE, ART & HERITAGE",
+      "subtitle": "Rwanda, through its people",
+      "image": "cultural-heritage.webp",
+      "imageAlt": "Rwandan cultural heritage",
+      "summary": "Meet a country through its art, history, food and the people who keep its stories alive.",
+      "intro": "Culture is woven into Rwanda’s everyday life as well as its heritage sites. From Kigali’s creative spaces to Nyanza and Huye, a journey can connect art, royal history, craft and local food, with time to listen along the way.",
+      "experiences": [
+        {
+          "title": "Heritage & museums",
+          "text": "Explore Rwanda’s history through museums and heritage visits, including routes through Nyanza and Huye."
+        },
+        {
+          "title": "Craft, art & storytelling",
+          "text": "Meet creative perspectives through galleries and arranged artisan visits, with space for conversation and learning."
+        },
+        {
+          "title": "Taste & everyday life",
+          "text": "Discover local ingredients, markets and food experiences with a guide who connects flavours to the people behind them."
+        }
+      ],
+      "planning": "Choose a Kigali introduction, a dedicated heritage journey or cultural stops within a wider route. Tell us your interests and preferred pace. Visits are arranged with hosts, and photography should always respect their wishes.",
+      "tourSlugs": [
+        "rwanda-cultural-heritage",
+        "taste-of-rwanda",
+        "kigali-discovery"
+      ],
+      "source": "https://visitrwanda.com/tourism/interests/culture-heritage/"
+    },
+    {
+      "slug": "kigali",
+      "title": "Kigali",
+      "name": "Kigali",
+      "tag": "CULTURE & CITY LIFE",
+      "subtitle": "A city with stories",
+      "image": "StoryKast2.webp",
+      "imageAlt": "Kigali Convention Centre and the surrounding city",
+      "summary": "Art, markets, history and local flavours. Begin with a personal introduction to Rwanda’s capital.",
+      "intro": "Kigali is more than a starting point. Its galleries, markets, museums and neighbourhoods introduce contemporary Rwanda, while a local guide connects what you see with the stories behind it.",
+      "experiences": [
+        {
+          "title": "History & remembrance",
+          "text": "Include museums and memorial visits with a thoughtful guide and time to reflect at your own pace."
+        },
+        {
+          "title": "Art & artisan spaces",
+          "text": "Explore creative spaces and markets, with opportunities to discover local work and speak with makers."
+        },
+        {
+          "title": "A taste of the city",
+          "text": "Ask about a food-focused outing or a flexible city discovery suited to a short stay or conference break."
+        }
+      ],
+      "planning": "City experiences work well at the start or end of a Rwanda journey. Share your arrival time, available hours and interests so the team can coordinate pick-ups, visits and any onward travel.",
+      "tourSlugs": [
+        "kigali-discovery",
+        "taste-of-rwanda",
+        "kigali-birdwatching"
+      ],
+      "source": "https://visitrwanda.com/tourism/"
+    }
+  ]
+}

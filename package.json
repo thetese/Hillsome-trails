@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start --hostname 0.0.0.0",
     "typecheck": "tsc --noEmit",
-    "test": "node tests/language-preference.cjs && node tests/booking-flow.cjs"
+    "test": "node tests/language-preference.cjs && node tests/booking-flow.cjs && node tests/discovery.cjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

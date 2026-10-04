@@ -3740,8 +3740,8 @@
     "Uburyo bwo kugenda n’amacumbi bihuye n’ubufasha ukeneye"
   ],
   "Flexible pacing and activity choices": [
-    "Rythme et activités flexibles",
-    "Umuvuduko n’ibikorwa bishobora guhinduka"
+    "Rythme souple et choix d’activités",
+    "Umuvuduko uhinduka n’ibikorwa wahitamo"
   ],
   "A sample programme, adapted to your interests and access needs.": [
     "Un exemple de programme adapté à vos intérêts et besoins d’accès.",
@@ -4222,5 +4222,641 @@
   "Please confirm availability and provide a quotation.": [
     "Merci de confirmer les disponibilités et de me fournir un devis.",
     "Mwemeze niba bishoboka kandi munyoherereze ikigereranyo cy’ikiguzi."
+  ],
+  "Journeys designed around you": [
+    "Des voyages pensés pour vous",
+    "Ingendo ziteguwe ku byo wifuza"
+  ],
+  "A day in Kigali or a longer Rwanda escape, shaped around your interests, dates and pace.": [
+    "Une journée à Kigali ou un séjour au Rwanda, adapté à vos envies, vos dates et votre rythme.",
+    "Umunsi muri Kigali cyangwa urugendo rurerure mu Rwanda, biteguye ku byo ukunda, amatariki n’umuvuduko wawe."
+  ],
+  "Start with an idea, rather than a fixed route. Our Kigali-based team connects places and experiences into a private day tour or multi-day journey, with time for what matters to you.": [
+    "Commencez par une envie plutôt qu’un circuit figé. Notre équipe à Kigali relie lieux et expériences dans une excursion privée ou un séjour, en laissant du temps à ce qui compte pour vous.",
+    "Tangira ku gitekerezo aho gufata gahunda idahinduka. Ikipe yacu i Kigali ihuza ahantu n’ibikorwa mu rugendo rwihariye rw’umunsi umwe cyangwa iminsi myinshi, ikaguha umwanya w’ibyo ukunda."
+  ],
+  "Personal route and daily pace": [
+    "Itinéraire et rythme personnalisés",
+    "Inzira n’umuvuduko bikubereye"
+  ],
+  "Day tours and multi-day adventures": [
+    "Excursions et séjours de plusieurs jours",
+    "Ingendo z’umunsi umwe n’iz’iminsi myinshi"
+  ],
+  "A proposal before you commit": [
+    "Une proposition avant de vous engager",
+    "Gahunda yo gusuzuma mbere yo kwemeza"
+  ],
+  "Shape your journey": [
+    "Composez votre voyage",
+    "Tegura urugendo rwawe"
+  ],
+  "Private guiding & transport": [
+    "Guides et transport privés",
+    "Abayobozi b’ingendo n’ubwikorezi bwihariye"
+  ],
+  "Local insight, a private driver-guide and coordinated journeys between the places you want to explore.": [
+    "Un regard local, un chauffeur-guide privé et des trajets coordonnés entre les lieux que vous souhaitez découvrir.",
+    "Ubumenyi bw’aho ujya, umushoferi uyobora urugendo n’ingendo ziteguwe hagati y’ahantu ushaka gusura."
+  ],
+  "Discover Rwanda with the people who know it. We plan guiding, hotel or airport pick-ups and road travel around your agreed itinerary, so the journey between experiences is part of the experience.": [
+    "Découvrez le Rwanda avec ceux qui le connaissent. Nous organisons le guidage, les prises en charge à l’hôtel ou à l’aéroport et les trajets selon votre itinéraire convenu.",
+    "Menya u Rwanda uri kumwe n’abaruzi. Dutegura abayobozi b’ingendo, kugufata kuri hoteli cyangwa ku kibuga cy’indege no gutembera mu modoka hakurikijwe gahunda mwemeranyije."
+  ],
+  "Private driver-guide arrangements": [
+    "Organisation d’un chauffeur-guide privé",
+    "Gutegura umushoferi uyobora urugendo"
+  ],
+  "Hotel and airport pick-ups": [
+    "Prises en charge à l’hôtel et à l’aéroport",
+    "Kugufata kuri hoteli no ku kibuga cy’indege"
+  ],
+  "Transport matched to the route": [
+    "Transport adapté à l’itinéraire",
+    "Ubwikorezi bujyanye n’inzira"
+  ],
+  "Discuss your arrangements": [
+    "Parlons de votre organisation",
+    "Tuganire ku myiteguro yawe"
+  ],
+  "Wildlife, primates & nature": [
+    "Faune, primates et nature",
+    "Inyamaswa, ingagi n’ibidukikije"
+  ],
+  "Gorilla encounters, savannah safaris, rainforest walks and birdwatching, with the details planned together.": [
+    "Rencontres avec les gorilles, safaris, balades en forêt et observation des oiseaux, préparés ensemble.",
+    "Gusura ingagi, safari, gutembera mu mashyamba no kureba inyoni, byose biteguwe hamwe nawe."
+  ],
+  "Choose the landscapes that move you. We connect park activities with suitable transport and stays, and discuss permits and timing before you book. Wildlife encounters follow park guidance and remain dependent on nature.": [
+    "Choisissez les paysages qui vous attirent. Nous associons activités dans les parcs, transport et hébergements adaptés, et discutons des permis et horaires avant la réservation. Les rencontres animalières suivent les règles des parcs.",
+    "Hitamo ahantu hagushimisha. Duhuza ibikorwa byo muri pariki n’ubwikorezi n’aho kurara bikubereye, tukaganira ku mpushya n’igihe mbere yo kubika. Gusura inyamaswa bikurikiza amabwiriza ya pariki kandi bigaterwa n’uko ziboneka."
+  ],
+  "Gorilla and golden monkey experiences": [
+    "Gorilles et singes dorés",
+    "Gusura ingagi n’inkima"
+  ],
+  "Akagera safaris and birdwatching": [
+    "Safaris à Akagera et observation des oiseaux",
+    "Safari muri Akagera no kureba inyoni"
+  ],
+  "Nyungwe forest and canopy experiences": [
+    "Forêt de Nyungwe et passerelle suspendue",
+    "Ishyamba rya Nyungwe n’ikiraro cyo mu biti"
+  ],
+  "Discover the landscapes": [
+    "Découvrez les paysages",
+    "Menya ahantu nyaburanga"
+  ],
+  "Culture & local connections": [
+    "Culture et rencontres locales",
+    "Umuco no guhura n’abaturage"
+  ],
+  "Art, heritage, food and everyday life, discovered through local knowledge and thoughtful encounters.": [
+    "Art, patrimoine, cuisine et vie quotidienne, à travers le savoir local et des rencontres attentives.",
+    "Ubuhanzi, umurage, amafunguro n’ubuzima bwa buri munsi, ubimenyera ku bumenyi bw’abaturage no guhura na bo."
+  ],
+  "Look beyond the scenery. City discoveries, heritage visits, markets and food experiences introduce the people and stories of Rwanda. Visits and cultural activities are discussed and arranged with local hosts.": [
+    "Allez au-delà des paysages. Découvertes urbaines, patrimoine, marchés et cuisine vous présentent les habitants et les histoires du Rwanda. Les visites et activités culturelles sont convenues avec les hôtes locaux.",
+    "Reba ibirenze ubwiza bw’ahantu. Gusura imijyi, umurage, amasoko no kuryoherwa n’amafunguro bikwereka abantu n’inkuru z’u Rwanda. Gusura abantu n’ibikorwa by’umuco bitegurwa byumvikanyweho n’abakira abashyitsi."
+  ],
+  "Kigali art, markets and history": [
+    "Art, marchés et histoire de Kigali",
+    "Ubuhanzi, amasoko n’amateka ya Kigali"
+  ],
+  "Heritage and local food experiences": [
+    "Patrimoine et saveurs locales",
+    "Umurage n’amafunguro yo mu Rwanda"
+  ],
+  "Encounters arranged with respect": [
+    "Rencontres organisées dans le respect",
+    "Guhura n’abaturage hubahirijwe icyubahiro"
+  ],
+  "Explore Rwanda’s culture": [
+    "Explorez la culture rwandaise",
+    "Menya umuco w’u Rwanda"
+  ],
+  "Stays, permits & travel planning": [
+    "Hébergements, permis et préparation",
+    "Aho kurara, impushya n’imyiteguro"
+  ],
+  "Accommodation preferences, park permits and the practical details brought together in your personal proposal.": [
+    "Vos préférences d’hébergement, les permis des parcs et les détails pratiques réunis dans une proposition personnalisée.",
+    "Ibyo wifuza ku macumbi, impushya za pariki n’imyiteguro yose bishyirwa muri gahunda yawe bwite."
+  ],
+  "Tell us your preferred comfort level, dates and travel needs. We discuss suitable stays and the activities requiring advance arrangements, then set out the agreed inclusions and confirmation steps in your quotation.": [
+    "Indiquez le confort souhaité, vos dates et vos besoins. Nous discutons des hébergements adaptés et des activités à organiser à l’avance, puis détaillons les prestations et les étapes de confirmation dans votre devis.",
+    "Tubwire urwego rw’icumbi wifuza, amatariki n’ibyo ukeneye mu rugendo. Tuganira ku macumbi akubereye n’ibikorwa bisaba gutegurwa mbere, hanyuma tukagaragaza ibirimo n’intambwe zo kwemeza mu kigereranyo cy’ikiguzi."
+  ],
+  "Accommodation to suit your preferences": [
+    "Hébergements selon vos préférences",
+    "Amacumbi ajyanye n’ibyo wifuza"
+  ],
+  "Park permits discussed in advance": [
+    "Permis des parcs préparés à l’avance",
+    "Impushya za pariki ziganirwaho mbere"
+  ],
+  "Clear inclusions and confirmation steps": [
+    "Prestations et confirmation clairement définies",
+    "Ibirimo n’intambwe zo kwemeza bisobanutse"
+  ],
+  "See how planning works": [
+    "Découvrez les étapes",
+    "Reba uko gutegura urugendo bikorwa"
+  ],
+  "Inclusive & accessible travel": [
+    "Voyages inclusifs et accessibles",
+    "Ingendo zidaheza kandi zoroheye bose"
+  ],
+  "A conversation about access, communication and comfort, with suitable arrangements agreed before travel.": [
+    "Un échange sur l’accessibilité, la communication et le confort, avec des dispositions adaptées avant le départ.",
+    "Kuganira ku kugerwaho, itumanaho no kumererwa neza, imyiteguro ikubereye ikemezwa mbere y’urugendo."
+  ],
+  "Share mobility, sensory or communication requirements early. We discuss daily pace, transport, accommodation and sign language support where required. Each arrangement is checked for your chosen activities before confirmation.": [
+    "Partagez vos besoins de mobilité, sensoriels ou de communication dès le début. Nous discutons du rythme, du transport, des hébergements et de la langue des signes si nécessaire. Chaque disposition est vérifiée avant confirmation.",
+    "Tubwire hakiri kare ibyo ukeneye ku kugenda, ibyumviro cyangwa itumanaho. Tuganira ku muvuduko, ubwikorezi, amacumbi n’ururimi rw’amarenga aho rukenewe. Buri myiteguro igenzurwa ku bikorwa wahisemo mbere yo kwemeza."
+  ],
+  "Mobility and communication needs": [
+    "Besoins de mobilité et de communication",
+    "Ibikenewe ku kugenda n’itumanaho"
+  ],
+  "Suitable arrangements checked together": [
+    "Dispositions adaptées vérifiées ensemble",
+    "Imyiteguro ikubereye igenzurwa hamwe"
+  ],
+  "Explore inclusive travel": [
+    "Découvrez les voyages inclusifs",
+    "Menya ingendo zidaheza"
+  ],
+  "Savannah, wetlands and open skies. Discover Rwanda’s safari landscape before choosing your route.": [
+    "Savane, zones humides et grands espaces. Découvrez les paysages de safari avant de choisir votre circuit.",
+    "Savane, ibishanga n’ikirere cyagutse. Menya ahakorerwa safari mu Rwanda mbere yo guhitamo inzira."
+  ],
+  "In eastern Rwanda, Akagera brings together grassland, woodland, lakes and wetlands. A guided game drive reveals a different side of the country, with space to watch, listen and follow the movement of wildlife.": [
+    "À l’est du Rwanda, Akagera réunit prairies, bois, lacs et zones humides. Un safari guidé révèle une autre facette du pays, avec le temps d’observer, d’écouter et de suivre les animaux.",
+    "Mu burasirazuba bw’u Rwanda, Akagera ihuza savane, amashyamba, ibiyaga n’ibishanga. Safari iyobowe ikwereka indi sura y’igihugu, ukabona umwanya wo kureba, kumva no gukurikira inyamaswa."
+  ],
+  "Guided game drives": [
+    "Safaris guidés",
+    "Safari iyobowe"
+  ],
+  "Explore varied habitats by vehicle with a guide who helps you notice the animals, birds and details of the landscape.": [
+    "Explorez différents habitats en véhicule avec un guide attentif aux animaux, oiseaux et détails du paysage.",
+    "Sura ahantu hatandukanye mu modoka hamwe n’umuyobozi ugufasha kubona inyamaswa, inyoni n’ubwiza bw’ahantu."
+  ],
+  "Lake Ihema by boat": [
+    "Le lac Ihema en bateau",
+    "Ikiyaga cya Ihema mu bwato"
+  ],
+  "Ask about a scheduled boat safari to see lakeside wildlife and waterbirds from a different perspective.": [
+    "Renseignez-vous sur un safari en bateau pour observer la faune des rives et les oiseaux aquatiques.",
+    "Baza kuri safari yo mu bwato iteguye, urebe inyamaswa zo ku nkombe n’inyoni zo mu mazi."
+  ],
+  "Time to look closer": [
+    "Le temps d’observer",
+    "Umwanya wo kwitegereza"
+  ],
+  "Allow room for birdwatching, photography and an overnight stay if you would like a less hurried safari.": [
+    "Prévoyez du temps pour les oiseaux, la photographie et une nuit sur place pour un safari plus détendu.",
+    "Fata umwanya wo kureba inyoni, gufotora no kurara muri pariki niba ushaka safari itihuta."
+  ],
+  "A day tour from Kigali is possible; a longer stay gives more time in the park. Ask the team to confirm the vehicle, park entry, boat availability and accommodation. Wildlife sightings are never guaranteed.": [
+    "Une excursion depuis Kigali est possible ; un séjour plus long laisse davantage de temps dans le parc. Faites confirmer véhicule, entrée, bateau et hébergement. Les observations d’animaux ne sont jamais garanties.",
+    "Urugendo rw’umunsi umwe ruva i Kigali rurashoboka; kugumayo igihe kirekire bitanga umwanya uhagije muri pariki. Mwemeze imodoka, kwinjira, ubwato n’icumbi. Kubona inyamaswa ntibyizezwa."
+  ],
+  "A lakeside pause, a boat journey and room to breathe between Rwanda’s forests and mountains.": [
+    "Une pause au bord du lac, une sortie en bateau et le temps de respirer entre forêts et montagnes.",
+    "Kuruhukira ku kiyaga, gutembera mu bwato no gufata akaruhuko hagati y’amashyamba n’imisozi y’u Rwanda."
+  ],
+  "Along Rwanda’s western edge, Lake Kivu opens into wide water, green islands and hillside towns. Rubavu and Karongi offer different starting points for lakeside stays, local encounters and time on the water.": [
+    "À l’ouest du Rwanda, le lac Kivu offre de vastes eaux, des îles verdoyantes et des villes à flanc de colline. Rubavu et Karongi sont des points de départ pour les séjours au bord du lac et les rencontres locales.",
+    "Mu burengerazuba bw’u Rwanda, ikiyaga cya Kivu gifite amazi yagutse, ibirwa bitoshye n’imijyi yo ku misozi. Rubavu na Karongi ni aho watangirira kuruhukira ku kiyaga, guhura n’abaturage no gutembera mu mazi."
+  ],
+  "Boat journeys & islands": [
+    "Bateaux et îles",
+    "Gutembera mu bwato no ku birwa"
+  ],
+  "Explore the shoreline and islands on an arranged boat outing, with the route and duration agreed in advance.": [
+    "Explorez les rives et les îles lors d’une sortie en bateau dont le parcours et la durée sont convenus à l’avance.",
+    "Sura inkombe n’ibirwa mu rugendo rw’ubwato ruteguye, inzira n’igihe biganirwaho mbere."
+  ],
+  "Coffee & local life": [
+    "Café et vie locale",
+    "Ikawa n’ubuzima bw’abaturage"
+  ],
+  "Discuss coffee experiences and local visits that bring the people behind the landscape into your journey.": [
+    "Parlez d’expériences autour du café et de visites locales pour rencontrer les habitants derrière le paysage.",
+    "Tuganire ku bikorwa byo kumenya ikawa no gusura abaturage kugira ngo umenye abantu batuye aho utembera."
+  ],
+  "Unhurried lakeside stays": [
+    "Séjours paisibles au bord du lac",
+    "Kuruhukira ku kiyaga utihuta"
+  ],
+  "Choose time for waterfront walks, quiet views and a comfortable stay between busier travel days.": [
+    "Gardez du temps pour les promenades, les paysages calmes et une étape confortable entre deux journées de découverte.",
+    "Hitamo umwanya wo kugenda ku nkombe, kureba ahantu hatuje no kuruhuka hagati y’iminsi irimo ibikorwa byinshi."
+  ],
+  "Lake Kivu can be explored as its own journey or connected with Volcanoes and Nyungwe. Share your preferred lakeside base, activity level and comfort needs; the team will confirm suitable stays and boat arrangements.": [
+    "Le lac Kivu se découvre seul ou associé à Volcanoes et Nyungwe. Précisez votre lieu de séjour, votre niveau d’activité et le confort souhaité ; l’équipe confirmera les hébergements et sorties en bateau adaptés.",
+    "Kivu ishobora gusurwa yonyine cyangwa ihujwe n’Ibirunga na Nyungwe. Tubwire aho wifuza kuba ku kiyaga, ibikorwa n’uburyo bwo kuruhuka; ikipe yemeze amacumbi n’ingendo z’ubwato bikubereye."
+  ],
+  "Mountain forests, gorilla encounters and the stories of conservation in Rwanda’s northern highlands.": [
+    "Forêts de montagne, rencontres avec les gorilles et histoires de conservation dans les hautes terres du nord.",
+    "Amashyamba yo ku misozi, gusura ingagi n’amateka yo kubungabunga ibidukikije mu misozi yo mu majyaruguru."
+  ],
+  "The Virunga foothills set the scene for Rwanda’s best-known primate experience. Around Musanze, volcanic landscapes, forest trails and conservation stories can become a single encounter or a longer mountain stay.": [
+    "Les contreforts des Virunga accueillent la rencontre avec les primates la plus connue du Rwanda. Autour de Musanze, paysages volcaniques, sentiers forestiers et conservation se découvrent en une visite ou un séjour prolongé.",
+    "Imirambi y’Ibirunga ni aho habera igikorwa kizwi cyane cyo gusura ingagi mu Rwanda. Hafi ya Musanze, imisozi y’ibirunga, inzira zo mu mashyamba n’amateka yo kubungabunga ibidukikije bisurwa mu rugendo rugufi cyangwa rurerure."
+  ],
+  "Mountain gorilla trekking": [
+    "Trekking des gorilles de montagne",
+    "Gusura ingagi zo mu misozi"
+  ],
+  "Join a ranger-led forest trek for an encounter with a mountain gorilla family, following park instructions throughout.": [
+    "Participez à un trek encadré par les gardes pour rencontrer une famille de gorilles, en suivant les consignes du parc.",
+    "Jyana n’abayobozi ba pariki mu ishyamba gusura umuryango w’ingagi, ukurikize amabwiriza ya pariki."
+  ],
+  "Golden monkeys & forest walks": [
+    "Singes dorés et sentiers forestiers",
+    "Inkima no kugenda mu ishyamba"
+  ],
+  "Ask about golden monkey trekking and suitable mountain activities to complement a gorilla experience.": [
+    "Renseignez-vous sur les singes dorés et les activités de montagne adaptées pour compléter la visite des gorilles.",
+    "Baza ku gusura inkima n’ibikorwa byo ku misozi bikubereye kugira ngo byuzuze urugendo rwo gusura ingagi."
+  ],
+  "Conservation & local stories": [
+    "Conservation et histoires locales",
+    "Kubungabunga ibidukikije n’inkuru z’abaturage"
+  ],
+  "Discuss conservation visits and cultural experiences around Musanze, arranged around your time and interests.": [
+    "Discutez de visites de conservation et d’expériences culturelles autour de Musanze selon votre temps et vos envies.",
+    "Tuganire ku gusura ibikorwa byo kubungabunga ibidukikije n’umuco hafi ya Musanze, biteguwe ku gihe n’ibyo ukunda."
+  ],
+  "Trekking permits need advance confirmation. Walking time, terrain and conditions vary, so discuss fitness and access needs before booking. A stay near Musanze can reduce the early drive from Kigali and leave time for other experiences.": [
+    "Les permis de trekking doivent être confirmés à l’avance. Durée de marche, terrain et conditions varient : parlez de votre forme et de vos besoins d’accès avant réservation. Un séjour près de Musanze réduit le trajet matinal depuis Kigali.",
+    "Impushya zo gusura ingagi zigomba kwemezwa mbere. Igihe cyo kugenda, inzira n’ikirere birahinduka; muganire ku bushobozi n’ibikenewe mbere yo kubika. Kurara hafi ya Musanze bigabanya urugendo rwo mu gitondo ruva i Kigali."
+  ],
+  "Rainforest trails, chimpanzee experiences and a canopy walkway above a world of green.": [
+    "Sentiers de forêt tropicale, chimpanzés et passerelle suspendue au-dessus d’un monde de verdure.",
+    "Inzira zo mu ishyamba, gusura chimpanzees n’ikiraro cyo hejuru y’ibiti mu bwiza butoshye."
+  ],
+  "In southwestern Rwanda, Nyungwe offers a change of atmosphere: dense forest, birdsong and trails beneath the trees. Explore with guides who help you understand the forest and choose activities suited to your pace.": [
+    "Au sud-ouest du Rwanda, Nyungwe change l’atmosphère : forêt dense, chants d’oiseaux et sentiers sous les arbres. Des guides vous aident à comprendre la forêt et à choisir des activités adaptées à votre rythme.",
+    "Mu majyepfo y’uburengerazuba bw’u Rwanda, Nyungwe iguha indi mimerere: ishyamba ry’inzitane, amajwi y’inyoni n’inzira munsi y’ibiti. Abayobozi bagufasha kumenya ishyamba no guhitamo ibikorwa bijyanye n’umuvuduko wawe."
+  ],
+  "Chimpanzee tracking": [
+    "À la rencontre des chimpanzés",
+    "Gusura chimpanzees"
+  ],
+  "Discuss an early forest trek with the team, including the permit, starting point and walking demands.": [
+    "Préparez un trek matinal avec l’équipe, en précisant permis, point de départ et effort de marche.",
+    "Tuganire n’ikipe ku rugendo rwo mu ishyamba rwo mu gitondo, harimo uruhushya, aho mutangirira n’ingorane zo kugenda."
+  ],
+  "The canopy walkway": [
+    "La passerelle suspendue",
+    "Ikiraro cyo mu biti"
+  ],
+  "See the forest from above on the canopy experience, with its walking approach and height considered in your plans.": [
+    "Découvrez la forêt depuis la passerelle, en tenant compte du sentier d’accès et de la hauteur dans votre programme.",
+    "Reba ishyamba uri hejuru ku kiraro, uzirikane urugendo rwo kukigeraho n’uburebure bwacyo mu myiteguro."
+  ],
+  "Forest trails & birdlife": [
+    "Sentiers forestiers et oiseaux",
+    "Inzira zo mu ishyamba n’inyoni"
+  ],
+  "Leave time for guided walks, birdwatching and the smaller details that make a rainforest rewarding to explore.": [
+    "Gardez du temps pour les marches guidées, les oiseaux et les petits détails qui font la richesse de la forêt.",
+    "Fata umwanya wo kugenda uyobowe, kureba inyoni n’utuntu duto dutuma gusura ishyamba bishimisha."
+  ],
+  "Allow time for travel from Kigali and early activity starts. Discuss walking ability, footwear and accommodation near the forest; permits and the final activity schedule are confirmed in your proposal.": [
+    "Prévoyez le trajet depuis Kigali et les départs matinaux. Discutez de votre capacité de marche, des chaussures et de l’hébergement près de la forêt ; permis et programme sont confirmés dans votre proposition.",
+    "Teganya igihe cyo kuva i Kigali n’ibikorwa bitangira kare. Muganire ku bushobozi bwo kugenda, inkweto n’icumbi hafi y’ishyamba; impushya na gahunda y’ibikorwa byemezwa muri gahunda yawe."
+  ],
+  "Culture & heritage": [
+    "Culture et patrimoine",
+    "Umuco n’umurage"
+  ],
+  "PEOPLE, ART & HERITAGE": [
+    "HABITANTS, ART ET PATRIMOINE",
+    "ABANTU, UBUHANZI N’UMURAGE"
+  ],
+  "Rwanda, through its people": [
+    "Le Rwanda, à travers ses habitants",
+    "U Rwanda binyuze mu bantu barwo"
+  ],
+  "Meet a country through its art, history, food and the people who keep its stories alive.": [
+    "Rencontrez un pays à travers son art, son histoire, sa cuisine et les habitants qui font vivre ses récits.",
+    "Menya igihugu binyuze mu buhanzi, amateka, amafunguro n’abantu bakomeza kubungabunga inkuru zacyo."
+  ],
+  "Culture is woven into Rwanda’s everyday life as well as its heritage sites. From Kigali’s creative spaces to Nyanza and Huye, a journey can connect art, royal history, craft and local food, with time to listen along the way.": [
+    "La culture fait partie du quotidien rwandais comme de son patrimoine. Des espaces créatifs de Kigali à Nyanza et Huye, reliez art, histoire royale, artisanat et cuisine locale, en prenant le temps d’écouter.",
+    "Umuco uri mu buzima bwa buri munsi mu Rwanda no mu hantu h’umurage. Kuva mu ahakorerwa ubuhanzi i Kigali kugeza i Nyanza na Huye, urugendo ruhuza ubuhanzi, amateka y’ubwami, ubukorikori n’amafunguro, ugafata umwanya wo kumva."
+  ],
+  "Heritage & museums": [
+    "Patrimoine et musées",
+    "Umurage n’ingoro ndangamurage"
+  ],
+  "Explore Rwanda’s history through museums and heritage visits, including routes through Nyanza and Huye.": [
+    "Explorez l’histoire du Rwanda dans les musées et les sites du patrimoine, notamment à Nyanza et Huye.",
+    "Menya amateka y’u Rwanda mu ngoro ndangamurage n’ahantu h’umurage, harimo Nyanza na Huye."
+  ],
+  "Craft, art & storytelling": [
+    "Artisanat, art et récits",
+    "Ubukorikori, ubuhanzi n’inkuru"
+  ],
+  "Meet creative perspectives through galleries and arranged artisan visits, with space for conversation and learning.": [
+    "Rencontrez des regards créatifs dans les galeries et chez les artisans, avec du temps pour échanger et apprendre.",
+    "Menya ibitekerezo by’abahanzi mu byumba by’ubuhanzi no gusura abanyabukorikori biteguwe, mubone umwanya wo kuganira no kwiga."
+  ],
+  "Taste & everyday life": [
+    "Saveurs et vie quotidienne",
+    "Ibiryo n’ubuzima bwa buri munsi"
+  ],
+  "Discover local ingredients, markets and food experiences with a guide who connects flavours to the people behind them.": [
+    "Découvrez ingrédients, marchés et cuisine avec un guide qui relie les saveurs aux personnes qui les créent.",
+    "Menya ibiribwa, amasoko n’amafunguro hamwe n’umuyobozi uhuza uburyohe n’abantu babitegura."
+  ],
+  "Choose a Kigali introduction, a dedicated heritage journey or cultural stops within a wider route. Tell us your interests and preferred pace. Visits are arranged with hosts, and photography should always respect their wishes.": [
+    "Choisissez une introduction à Kigali, un circuit du patrimoine ou des étapes culturelles dans un voyage plus large. Partagez vos envies et votre rythme. Les visites sont convenues avec les hôtes ; respectez leurs souhaits pour les photos.",
+    "Hitamo gutangirira i Kigali, urugendo rw’umurage cyangwa guhagarara ahantu h’umuco mu rugendo rurerure. Tubwire ibyo ukunda n’umuvuduko wifuza. Gusura bitegurwa hamwe n’abakira abashyitsi; amafoto yubahirize ibyo bifuza."
+  ],
+  "Art, markets, history and local flavours. Begin with a personal introduction to Rwanda’s capital.": [
+    "Art, marchés, histoire et saveurs locales. Commencez par une découverte personnelle de la capitale rwandaise.",
+    "Ubuhanzi, amasoko, amateka n’amafunguro. Tangira umenya umurwa mukuru w’u Rwanda mu buryo bukubereye."
+  ],
+  "Kigali is more than a starting point. Its galleries, markets, museums and neighbourhoods introduce contemporary Rwanda, while a local guide connects what you see with the stories behind it.": [
+    "Kigali est bien plus qu’un point de départ. Galeries, marchés, musées et quartiers présentent le Rwanda contemporain, tandis qu’un guide local relie les lieux à leurs histoires.",
+    "Kigali ni ibirenze aho urugendo rutangirira. Ahantu h’ubuhanzi, amasoko, ingoro ndangamurage n’uduce twayo bikwereka u Rwanda rw’ubu, umuyobozi w’aho akaguhuza n’inkuru z’ibyo ubona."
+  ],
+  "History & remembrance": [
+    "Histoire et mémoire",
+    "Amateka no kwibuka"
+  ],
+  "Include museums and memorial visits with a thoughtful guide and time to reflect at your own pace.": [
+    "Intégrez musées et lieux de mémoire avec un guide attentif et le temps de réfléchir à votre rythme.",
+    "Sura ingoro ndangamurage n’inzibutso uri kumwe n’umuyobozi ubyitondera, ufate umwanya wo gutekereza utihuta."
+  ],
+  "Art & artisan spaces": [
+    "Art et espaces d’artisans",
+    "Ubuhanzi n’ahakorerwa ubukorikori"
+  ],
+  "Explore creative spaces and markets, with opportunities to discover local work and speak with makers.": [
+    "Explorez espaces créatifs et marchés pour découvrir les œuvres locales et échanger avec leurs créateurs.",
+    "Sura ahantu h’ubuhanzi n’amasoko, umenye ibikorerwa mu Rwanda kandi uganire n’ababikora."
+  ],
+  "A taste of the city": [
+    "Les saveurs de la ville",
+    "Kuryoherwa n’umujyi"
+  ],
+  "Ask about a food-focused outing or a flexible city discovery suited to a short stay or conference break.": [
+    "Renseignez-vous sur une sortie gastronomique ou une découverte urbaine adaptée à un court séjour ou une pause de conférence.",
+    "Baza ku rugendo rw’amafunguro cyangwa gusura umujyi biteguwe ku gihe gito ufite cyangwa akaruhuko mu nama."
+  ],
+  "City experiences work well at the start or end of a Rwanda journey. Share your arrival time, available hours and interests so the team can coordinate pick-ups, visits and any onward travel.": [
+    "Les découvertes urbaines s’intègrent au début ou à la fin du séjour. Indiquez votre heure d’arrivée, le temps disponible et vos envies afin de coordonner prises en charge, visites et la suite du voyage.",
+    "Gusura umujyi biba byiza mu ntangiriro cyangwa ku musozo w’urugendo mu Rwanda. Tubwire igihe ugera, amasaha ufite n’ibyo ukunda, ikipe itegure kugufata, gusura n’ingendo zikurikira."
+  ],
+  "OUR SERVICES": [
+    "NOS SERVICES",
+    "SERIVISI ZACU"
+  ],
+  "Our services": [
+    "Nos services",
+    "Serivisi zacu"
+  ],
+  "Our local care.": [
+    "Notre attention locale.",
+    "Kwitabwaho n’abahazi."
+  ],
+  "More than an itinerary.": [
+    "Plus qu’un itinéraire.",
+    "Birenze gahunda y’urugendo."
+  ],
+  "A journey, taken care of.": [
+    "Un voyage, entre de bonnes mains.",
+    "Urugendo rwateguwe neza."
+  ],
+  "We help you discover Rwanda, then bring the people, places and practical details together around you.": [
+    "Nous vous aidons à découvrir le Rwanda, puis réunissons personnes, lieux et détails pratiques autour de vous.",
+    "Tugufasha kumenya u Rwanda, tugahuza abantu, ahantu n’imyiteguro yose ku byo ukeneye."
+  ],
+  "Discover what we offer": [
+    "Découvrez nos prestations",
+    "Menya ibyo dutanga"
+  ],
+  "Learn more": [
+    "En savoir plus",
+    "Menya byinshi"
+  ],
+  "Explore the guide": [
+    "Ouvrir le guide",
+    "Reba amakuru y’ahantu"
+  ],
+  "Destination guides": [
+    "Guides des destinations",
+    "Amakuru y’ahantu ho gusura"
+  ],
+  "WHAT WE OFFER": [
+    "NOS PRESTATIONS",
+    "IBYO DUTANGA"
+  ],
+  "Your Rwanda.": [
+    "Votre Rwanda.",
+    "U Rwanda uko urwifuza."
+  ],
+  "From your first idea to the final details, our local team helps you plan a personal Rwanda experience with confidence.": [
+    "De votre première idée aux derniers détails, notre équipe locale vous aide à préparer un voyage au Rwanda en toute confiance.",
+    "Kuva ku gitekerezo cya mbere kugeza ku myiteguro ya nyuma, ikipe yacu igufasha gutegura urugendo rwihariye mu Rwanda wizera."
+  ],
+  "Get to know our services": [
+    "Découvrez nos services",
+    "Menya serivisi zacu"
+  ],
+  "Private Rwanda journeys, local guiding, transport, stays, park planning and inclusive travel with Hillsome Trails.": [
+    "Voyages privés au Rwanda, guides locaux, transport, hébergements, visites des parcs et voyages inclusifs avec Hillsome Trails.",
+    "Ingendo zihariye mu Rwanda, abayobozi b’aho, ubwikorezi, amacumbi, gusura pariki n’ingendo zidaheza hamwe na Hillsome Trails."
+  ],
+  "LET’S BUILD IT TOGETHER": [
+    "CONSTRUISONS VOTRE VOYAGE ENSEMBLE",
+    "TUBITEGURIRE HAMWE"
+  ],
+  "A conversation first.": [
+    "Un échange pour commencer.",
+    "Kubanza kuganira."
+  ],
+  "A journey that fits.": [
+    "Un voyage qui vous correspond.",
+    "Urugendo rukubereye."
+  ],
+  "You can start with a destination, an experience or simply a question. We will help you work out the next step.": [
+    "Commencez par une destination, une expérience ou une simple question. Nous vous aiderons à définir la suite.",
+    "Ushobora gutangirira ku hantu, igikorwa cyangwa ikibazo gusa. Tuzagufasha kumenya intambwe ikurikira."
+  ],
+  "Tell us what matters": [
+    "Dites-nous ce qui compte",
+    "Tubwire ibyo wifuza"
+  ],
+  "Share your interests, dates, group, preferred comfort and any access needs.": [
+    "Partagez vos envies, vos dates, votre groupe, le confort souhaité et vos besoins d’accessibilité.",
+    "Tubwire ibyo ukunda, amatariki, abo mujyana, uburyo bwo kuruhuka wifuza n’ibikenewe mu kugerwaho."
+  ],
+  "Shape the details together": [
+    "Précisons les détails ensemble",
+    "Dutegurire hamwe imyiteguro"
+  ],
+  "Discuss your route, daily pace, guides, transport, stays and park experiences.": [
+    "Discutons de votre circuit, du rythme, des guides, du transport, des hébergements et des activités dans les parcs.",
+    "Tuganire ku nzira, umuvuduko, abayobozi, ubwikorezi, amacumbi n’ibikorwa byo muri pariki."
+  ],
+  "Review before confirming": [
+    "Vérifiez avant de confirmer",
+    "Suzuma mbere yo kwemeza"
+  ],
+  "Receive a personal proposal with clear inclusions and the steps needed to confirm your arrangements.": [
+    "Recevez une proposition personnalisée détaillant les prestations et les étapes pour confirmer votre voyage.",
+    "Akira gahunda yawe bwite igaragaza neza ibirimo n’intambwe zo kwemeza imyiteguro."
+  ],
+  "Get to know Rwanda first": [
+    "Commencez par découvrir le Rwanda",
+    "Banza umenye u Rwanda"
+  ],
+  "BEFORE WE PLAN": [
+    "AVANT DE PRÉPARER VOTRE VOYAGE",
+    "MBERE YO GUTEGURA URUGENDO"
+  ],
+  "Your questions, welcome.": [
+    "Vos questions sont les bienvenues.",
+    "Ibibazo byawe birakaza neza."
+  ],
+  "Start here, or speak directly with our local team.": [
+    "Commencez ici ou parlez directement à notre équipe locale.",
+    "Tangira hano cyangwa uvugane n’ikipe yacu."
+  ],
+  "Do I need to choose an itinerary first?": [
+    "Dois-je d’abord choisir un itinéraire ?",
+    "Ngomba kubanza guhitamo gahunda y’urugendo?"
+  ],
+  "No. Tell us the places or experiences that interest you, your available time and your preferences. The published journeys are starting points, and the team can discuss a personal route.": [
+    "Non. Indiquez les lieux ou expériences qui vous intéressent, le temps disponible et vos préférences. Les circuits publiés sont des points de départ ; l’équipe peut discuter d’un itinéraire personnalisé.",
+    "Oya. Tubwire ahantu cyangwa ibikorwa bigushimisha, igihe ufite n’ibyo wifuza. Ingendo zigaragara ni aho watangirira; ikipe ishobora kuganira nawe ku nzira yawe bwite."
+  ],
+  "Can you coordinate transport and accommodation?": [
+    "Pouvez-vous organiser le transport et l’hébergement ?",
+    "Mushobora gutegura ubwikorezi n’amacumbi?"
+  ],
+  "Yes. Guiding, transport, hotel or airport pick-ups and suitable stays can be discussed as part of your journey. The agreed arrangements and inclusions are set out in your personal quotation.": [
+    "Oui. Guides, transport, prises en charge à l’hôtel ou à l’aéroport et hébergements adaptés peuvent faire partie du voyage. Les dispositions convenues sont détaillées dans votre devis.",
+    "Yego. Abayobozi, ubwikorezi, kugufata kuri hoteli cyangwa ku kibuga cy’indege n’amacumbi bikubereye biganirwaho mu rugendo. Imyiteguro mwemeranyije n’ibirimo bigaragazwa mu kigereranyo cy’ikiguzi."
+  ],
+  "Can I request accessible arrangements?": [
+    "Puis-je demander des dispositions adaptées à mes besoins d’accès ?",
+    "Nshobora gusaba imyiteguro inyoroheye?"
+  ],
+  "Share mobility, sensory or communication requirements early. The team will discuss suitable transport, accommodation, pacing and support, and confirm what is possible for your chosen activities.": [
+    "Partagez tôt vos besoins de mobilité, sensoriels ou de communication. L’équipe discutera du transport, de l’hébergement, du rythme et du soutien adaptés, et confirmera les possibilités pour les activités choisies.",
+    "Tubwire hakiri kare ibyo ukeneye ku kugenda, ibyumviro cyangwa itumanaho. Ikipe izaganira ku bwikorezi, amacumbi, umuvuduko n’ubufasha bikubereye, yemeze ibishoboka ku bikorwa wahisemo."
+  ],
+  "Does sending an enquiry confirm a booking?": [
+    "L’envoi d’une demande confirme-t-il la réservation ?",
+    "Kohereza ikibazo byemeza kubika?"
+  ],
+  "An enquiry begins a conversation. The team checks availability and sends the agreed proposal and confirmation steps before a booking is confirmed.": [
+    "Une demande ouvre un échange. L’équipe vérifie les disponibilités et envoie la proposition convenue et les étapes de confirmation avant de confirmer la réservation.",
+    "Ikibazo gitangiza ikiganiro. Ikipe igenzura ko bishoboka, ikohereza gahunda mwemeranyije n’intambwe zo kwemeza mbere y’uko kubika byemezwa."
+  ],
+  "Destination not found": [
+    "Destination introuvable",
+    "Ahantu ntihabonetse"
+  ],
+  "Get to know this place": [
+    "Découvrez ce lieu",
+    "Menya aha hantu"
+  ],
+  "A PLACE TO UNDERSTAND": [
+    "UN LIEU À DÉCOUVRIR",
+    "AHANTU HO KUMENYA"
+  ],
+  "WHAT YOU CAN EXPERIENCE": [
+    "LES EXPÉRIENCES À DÉCOUVRIR",
+    "IBYO WAKORA"
+  ],
+  "MAKING ROOM FOR YOU": [
+    "PLACE À VOS ENVIES",
+    "GUTEGURA IBIGUKWIRIYE"
+  ],
+  "Plan your visit with local knowledge.": [
+    "Préparez votre visite avec un regard local.",
+    "Tegura urugendo rwawe hamwe n’abahazi."
+  ],
+  "More destination information from Visit Rwanda": [
+    "Plus d’informations sur Visit Rwanda",
+    "Andi makuru kuri Visit Rwanda"
+  ],
+  "Make it your own.": [
+    "Faites-en votre voyage.",
+    "Bigire urugendo rwawe bwite."
+  ],
+  "Tell us the place that interests you, your dates and your preferred pace. We will help connect the experiences into a personal journey.": [
+    "Indiquez le lieu qui vous attire, vos dates et votre rythme. Nous vous aiderons à relier les expériences dans un voyage personnalisé.",
+    "Tubwire ahantu hagushimisha, amatariki n’umuvuduko wifuza. Tuzagufasha guhuza ibikorwa mu rugendo rwawe bwite."
+  ],
+  "Talk to our local team": [
+    "Parlez à notre équipe locale",
+    "Vugana n’ikipe yacu"
+  ],
+  "See how we can help": [
+    "Découvrez comment nous pouvons vous aider",
+    "Reba uko twagufasha"
+  ],
+  "WHEN YOU’RE READY TO EXPLORE": [
+    "LORSQUE VOUS ÊTES PRÊT À PARTIR",
+    "IGIHE WITEGUYE GUTEMBERA"
+  ],
+  "Journey ideas for this place.": [
+    "Des idées de circuits pour ce lieu.",
+    "Ibitekerezo by’ingendo zo aha hantu."
+  ],
+  "Use these routes as inspiration. Each one can be discussed and personalised with our team.": [
+    "Inspirez-vous de ces circuits. Chacun peut être discuté et personnalisé avec notre équipe.",
+    "Izi nzira ziguhe ibitekerezo. Buri imwe ishobora kuganirwaho igahuzwa n’ibyo wifuza hamwe n’ikipe yacu."
+  ],
+  "ANOTHER SIDE OF RWANDA": [
+    "UNE AUTRE FACETTE DU RWANDA",
+    "INDI SURA Y’U RWANDA"
+  ],
+  "Keep your curiosity moving.": [
+    "Poursuivez vos découvertes.",
+    "Komeza kumenya byinshi."
+  ],
+  "GET TO KNOW RWANDA": [
+    "DÉCOUVREZ LE RWANDA",
+    "MENYA U RWANDA"
+  ],
+  "Find the place.": [
+    "Choisissez le lieu.",
+    "Hitamo ahantu."
+  ],
+  "Then find your trail.": [
+    "Puis composez votre voyage.",
+    "Hanyuma uhitemo inzira yawe."
+  ],
+  "Start with the places and experiences that move you. Open a guide to discover what each one offers.": [
+    "Commencez par les lieux et expériences qui vous attirent. Ouvrez un guide pour découvrir ce que chacun propose.",
+    "Tangira ku hantu n’ibikorwa bigushimisha. Reba amakuru umenye icyo buri hantu hatanga."
+  ],
+  "Explore our destination guides": [
+    "Explorez nos guides des destinations",
+    "Reba amakuru y’ahantu ho gusura"
+  ],
+  "Explore our services below": [
+    "Découvrez nos services ci-dessous",
+    "Menya serivisi zacu hepfo"
+  ],
+  "Get to know each place before choosing a route. Open a guide for experiences, planning ideas and related journeys.": [
+    "Découvrez chaque lieu avant de choisir un circuit. Ouvrez un guide pour ses expériences, conseils de préparation et voyages associés.",
+    "Menya buri hantu mbere yo guhitamo inzira. Reba amakuru y’ibikorwa, ibitekerezo byo gutegura n’ingendo zihajyana."
+  ],
+  "Discover what we offer ": [
+    "Découvrez nos prestations ",
+    "Menya ibyo dutanga "
   ]
 }

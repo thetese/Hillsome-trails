@@ -9,3 +9,5 @@ Translations are bundled locally. Visitor names, contact information, free-text 
 Search matches original and localized itinerary text. Filter values and itinerary URLs remain stable across languages. Request headers make public HTML language-specific; bundled assets keep their existing caching.
 
 Verification covers preference weighting and fallback, translation catalogue coverage, country names, request validation, all public routes and itineraries in French and Kinyarwanda, and production rendering.
+
+Services and discovery update: the services page, homepage introduction and all six destination guides use the same automatic translations. Guide navigation, experience descriptions, planning information and related journey links are included.
