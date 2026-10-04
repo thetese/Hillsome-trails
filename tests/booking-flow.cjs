@@ -92,7 +92,7 @@ async function main() {
   for (let i=0;i<60 && !startup.includes('Ready');i++) await new Promise(resolve=>setTimeout(resolve,100));
   assert.ok(startup.includes('Ready'),startup);
   const base='http://127.0.0.1:3199';
-  for (const [headers, expected, label] of [[{'accept-language':'fr-CA, en;q=0.8'},'fr','Date de départ'],[{'accept-language':'rw-RW, fr;q=0.5'},'rw','Itariki yo gutangira'],[{'accept-language':'fr',cookie:'hillsome_language=en'},'en','Start date']]) {
+  for (const [headers, expected, label] of [[{'accept-language':'fr-CA, en;q=0.8'},'fr','Date de départ'],[{'accept-language':'rw-RW, fr;q=0.5'},'rw','Itariki yo gutangira'],[{'accept-language':'fr',cookie:'hillsome_language=en'},'fr','Date de départ']]) {
     const response = await fetch(base+'/plan', {headers}); const html = await response.text();
     assert.equal(response.status,200); assert.match(html,new RegExp('<html[^>]*lang="'+expected+'"')); assert.ok(html.includes(label)); pass();
   }

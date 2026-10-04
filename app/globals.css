@@ -734,14 +734,8 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 @media(max-width:760px) { .community-feature { grid-template-columns:1fr; gap:20px; padding:35px 7%; } .community-feature:nth-child(even) .community-feature-figure { order:0; } .community-feature-image { height:340px; } .community-feature-copy h2 { font-size:40px; } .community-way-grid { grid-template-columns:1fr; gap:18px; } .community-way-grid article { padding:28px; } .community-care-panel { grid-template-columns:1fr; gap:15px; padding:27px; } .community-care-panel h3 { margin-bottom:0; } .community-focus-nav a { padding:18px 10px; gap:7px; font-size:12px; } .community-focus-nav a>svg:last-child { display:none; } }
 @media(max-width:380px) { .community-feature-image { height:265px; } .community-feature-copy h2 { font-size:35px; } .community-focus-nav { grid-template-columns:1fr; } .community-focus-nav a { border-right:0; border-bottom:1px solid #cbd2c4; font-size:14px; } .community-focus-nav a:last-child { border-bottom:0; } }
 
-/* Language selection stays visible on desktop and phones. */
-.language-selector { display:flex; flex-direction:column; gap:3px; margin-left:auto; margin-right:23px; font-size:11px; max-width:160px; }
-.language-selector select { width:100%; max-width:160px; color:var(--cream); border:1px solid #ffffff60; border-radius:0; background:transparent; font:inherit; font-size:12px; padding:7px 20px 7px 8px; min-height:38px; }
-.language-selector option { background:var(--cream); color:var(--forest); }
+/* Explain the scope of automatic translation. */
 .language-notice { margin:0; padding:13px 7%; background:#e8ecdf; color:var(--forest); font-size:13px; border-bottom:1px solid #cbd2c4; }
-@media(min-width:851px) and (max-width:1200px) { .header { padding-left:3%; padding-right:3%; } .header .nav { gap:15px; font-size:12px; } .language-selector { max-width:135px; margin-right:15px; } .header .brand img { width:120px; } }
-@media(max-width:850px) { .language-selector { margin-right:12px; max-width:150px; } .language-selector select { max-width:150px; } }
-@media(max-width:450px) { .language-selector { max-width:110px; margin-right:5px; } .language-selector select { max-width:110px; } .language-label { display:none; } .header .brand img { width:110px; } .header .brand { flex-shrink:0; } }
 
 @media(max-width:1050px) { .header {height:80px;} .menu-button {display:flex;} .header .nav {display:none;position:absolute;top:80px;left:0;right:0;background:var(--forest);padding:24px 6%;flex-direction:column;align-items:stretch;gap:20px;} .header .nav.open {display:flex;} }
-@media(max-width:380px) { .language-selector, .language-selector select {max-width:95px;} .header .brand img {width:100px;} }
+@media(max-width:380px) { .header .brand img {width:100px;} }
