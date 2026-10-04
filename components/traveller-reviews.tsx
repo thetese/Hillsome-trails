@@ -74,7 +74,7 @@ export function TravellerReviews() {
   return <section id="reviews" className="section traveller-reviews" aria-labelledby="reviews-heading">
     <div className="section-heading">
       <div><span className="eyebrow">STORIES FROM THE TRAIL</span><h2 id="reviews-heading">Journeys remembered.<br /><em>Stories shared.</em></h2></div>
-      <p>Excerpts and short summaries from {travellerReviews.length} traveller reviews on Google and Tripadvisor. Read the full stories at their source.</p>
+      <p>Excerpts and short summaries from {travellerReviews.length} traveller reviews. Read the full stories at their source.</p>
     </div>
     <div ref={carousel} className="review-carousel" role="region" aria-roledescription="carousel" aria-label="Traveller reviews"
       onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}
@@ -95,10 +95,10 @@ export function TravellerReviews() {
           onTransitionEnd={event => { if (event.target === event.currentTarget && page === pageCount) { setInstant(true); setPage(0); } }}>
           {[...pages, pages[0]].map((reviews, index) => <div className="review-carousel-page" key={index} role="group" aria-roledescription="slide" aria-label={`${index % pageCount + 1} of ${pageCount}`} aria-hidden={index !== page} inert={index !== page} style={{ gridTemplateColumns: `repeat(${cardsPerPage}, minmax(0, 1fr))` }}>
             {reviews.map(review => <figure className="traveller-review" key={`${review.platform}-${review.author}`}>
-              <span className="review-platform">{review.platform}<span>{review.quote ? 'Review excerpt' : 'Review summary'}</span></span>
+              <span className="review-platform"><img className={`review-platform-logo ${review.platform.toLowerCase()}`} src={`/review-platforms/${review.platform.toLowerCase()}.svg`} alt={review.platform} width={review.platform === 'Google' ? 74 : 118} height={25} /><span>{review.quote ? 'Review excerpt' : 'Review summary'}</span></span>
               {review.quote ? <blockquote>“{review.quote}”</blockquote> : <p className="review-summary">{review.summary}</p>}
               <figcaption><strong>{review.author}</strong>{review.date && <time dateTime={review.date}>{review.dateLabel}</time>}</figcaption>
-              <a className="text-link" href={review.source} target="_blank" rel="noopener noreferrer" aria-label={`Read ${review.author}’s review on ${review.platform} (opens in a new tab)`}>Read on {review.platform} <ArrowUpRight size={16} /></a>
+              <a className="text-link" href={review.source} target="_blank" rel="noopener noreferrer" aria-label={`Read ${review.author}’s review on ${review.platform} (opens in a new tab)`}>Read full review <ArrowUpRight size={16} /></a>
             </figure>)}
           </div>)}
         </div>
@@ -108,8 +108,8 @@ export function TravellerReviews() {
       </div>
     </div>
     <div className="review-source-links">
-      <a className="text-link" href={reviewSources.google} target="_blank" rel="noopener noreferrer">See Google reviews <ArrowUpRight size={16} /></a>
-      <a className="text-link" href={reviewSources.tripadvisor} target="_blank" rel="noopener noreferrer">See Tripadvisor reviews <ArrowUpRight size={16} /></a>
+      <a className="text-link" href={reviewSources.google} target="_blank" rel="noopener noreferrer" aria-label="See more Google reviews (opens in a new tab)"><img className="review-platform-logo google" src="/review-platforms/google.svg" alt="Google" width={74} height={25} /> More reviews <ArrowUpRight size={16} /></a>
+      <a className="text-link" href={reviewSources.tripadvisor} target="_blank" rel="noopener noreferrer" aria-label="See more Tripadvisor reviews (opens in a new tab)"><img className="review-platform-logo tripadvisor" src="/review-platforms/tripadvisor.svg" alt="Tripadvisor" width={118} height={25} /> More reviews <ArrowUpRight size={16} /></a>
     </div>
   </section>;
 }

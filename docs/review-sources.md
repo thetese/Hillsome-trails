@@ -19,3 +19,12 @@ Source: https://www.tripadvisor.com/Attraction_Review-g293829-d32709802-Reviews-
 The slider shows three cards on desktop, two on tablet and one on phones, advancing every seven seconds while visible. It loops through the full selection. Hover pauses playback temporarily; keyboard focus, manual navigation or touch interaction stops automatic playback until the visitor chooses Play. It offers arrows, slide selectors and swipe navigation. Reduced-motion preferences disable autoplay and animation. Offscreen slides are inert and hidden from assistive technology.
 
 Maintain the original wording and attribution when updating excerpts. Summaries must remain labelled and must never be presented in quotation marks as a traveller's own words. Recheck source availability and review text; do not silently substitute another business or display stale aggregate ratings as a live feed.
+
+## Platform logos
+
+Locally hosted, unmodified platform wordmarks from Trustindex’s review widget assets replace the platform text labels. Retrieved 4 October 2026:
+
+- https://cdn.trustindex.io/assets/platform/Google/logo.svg
+- https://cdn.trustindex.io/assets/platform/Tripadvisor/logo.svg
+
+Compact cards preserve the full selected excerpt or summary, reviewer attribution, dates and source links.
