@@ -631,3 +631,60 @@ label small { font-size: 12px; }
 @media (max-width: 1000px) { .review-carousel-page { gap: 20px; } .traveller-review { padding: 22px; } }
 @media (max-width: 700px) { .review-page-count > span { display: block; font-size: 12px; margin-top: 5px; } .review-carousel-toolbar { gap: 12px; } .review-carousel .traveller-review { min-height: 260px; } }
 @media (prefers-reduced-motion: reduce) { .review-carousel-track, .review-carousel-dots button > span { transition: none; } }
+
+/* Enquiry operations and complete public guidance. */
+.utility-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 7%; align-items: start; }
+.utility-layout h1, .staff-page h1 { font-size: clamp(44px, 5vw, 72px); }
+.utility-layout > div > p { max-width: 490px; }
+.status-panel { padding: 30px; border: 1px solid var(--line); background: white; }
+.status-panel h2 { margin-bottom: 15px; }
+.status-badge { display: inline-block; padding: 6px 10px; background: var(--sand); color: var(--forest); font-size: 13px; text-transform: capitalize; }
+.status-result { border-top: 1px solid var(--line); margin-top: 30px; padding-top: 25px; }
+.status-result h2 { font-size: 30px; margin: 20px 0 12px; }
+.status-result h3 { margin-top: 25px; }
+.tracking-code { font-family: monospace; overflow-wrap: anywhere; font-size: 14px; }
+.preserve-lines { white-space: pre-wrap; overflow-wrap: anywhere; }
+.request-receipt p { margin: 20px 0; }
+.direct-submit { margin: 20px 0 30px; padding-bottom: 25px; border-bottom: 1px solid var(--line); }
+.direct-submit .button { width: 100%; }
+.form-honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(100%); }
+button:disabled { opacity: .6; cursor: not-allowed; }
+.contact-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 35px; padding-top: 25px; }
+.contact-grid article { border-top: 1px solid var(--line); padding-top: 30px; }
+.contact-grid h2 { font-size: 35px; margin: 20px 0; }
+.contact-grid .text-link { margin: 0 0 20px; overflow-wrap: anywhere; }
+.contact-grid p { line-height: 1.7; }
+.booking-process { max-width: 850px; }
+.booking-process h2 { font-size: 34px; margin-bottom: 12px; }
+.policy-page { max-width: 1000px; margin: auto; }
+.policy-page h1 { font-size: clamp(48px, 6vw, 80px); }
+.policy-page h2 { font-size: 32px; margin: 40px 0 16px; }
+.policy-page p { line-height: 1.8; margin-bottom: 18px; }
+.policy-page a:not(.button), .fine-print a { text-decoration: underline; text-underline-offset: 3px; }
+.participation-steps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 30px; padding: 0; list-style-position: inside; margin-top: 35px; }
+.participation-steps h3 { margin: 15px 0; font-size: 27px; }
+.participation-steps p { line-height: 1.7; }
+.about-process .text-link { margin-top: 25px; }
+.staff-page h1 { margin-bottom: 35px; }
+.staff-page > .status-panel { max-width: 550px; }
+.staff-toolbar, .staff-toolbar > div, .staff-filters { display: flex; align-items: center; gap: 15px; }
+.staff-toolbar { justify-content: space-between; padding: 20px 0; border-block: 1px solid var(--line); }
+.staff-filters { margin: 25px 0; align-items: end; }
+.staff-filters label { flex: 1; }
+.staff-workspace { display: grid; grid-template-columns: minmax(250px, .7fr) minmax(0, 1.3fr); gap: 30px; }
+.staff-inbox { min-width: 0; }
+.staff-request { display: flex; flex-direction: column; align-items: start; gap: 9px; width: 100%; text-align: left; border: 1px solid var(--line); background: white; padding: 20px; margin-bottom: 12px; color: var(--forest); cursor: pointer; overflow-wrap: anywhere; }
+.staff-request.selected { border-color: var(--forest); background: var(--sand); }
+.staff-request strong { font-size: 18px; }
+.staff-request > span:not(.status-badge) { font-size: 14px; }
+.staff-detail { padding: 30px; background: white; border: 1px solid var(--line); }
+.staff-detail h2 { font-size: 36px; margin: 20px 0; }
+.staff-empty { min-height: 250px; display: flex; flex-direction: column; justify-content: center; }
+.inbox-pagination { display: flex; gap: 12px; margin-top: 20px; }
+.page-loading { min-height: 60vh; }
+.loading-line { height: 4px; max-width: 250px; background: var(--sand); position: relative; overflow: hidden; margin-top: 25px; }
+.loading-line:after { content: ''; position: absolute; inset: 0; background: var(--olive); animation: trail-loading 1.2s infinite; }
+@keyframes trail-loading { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@media(max-width: 850px) { .utility-layout, .staff-workspace { grid-template-columns: 1fr; gap: 35px; } .contact-grid, .participation-steps { grid-template-columns: 1fr; gap: 25px; } .staff-toolbar { align-items: start; flex-direction: column; } }
+@media(max-width: 600px) { .status-panel, .staff-detail { padding: 22px 18px; } .staff-filters { flex-direction: column; align-items: stretch; } .staff-toolbar > div { flex-wrap: wrap; } .review-details dd { overflow-wrap: anywhere; } .planner-progress li { min-width: 0; } .contact-grid .text-link { font-size: 14px; } .booking-process h2 { font-size: 29px; } }
+@media(prefers-reduced-motion:reduce) { .loading-line:after { animation: none; } }

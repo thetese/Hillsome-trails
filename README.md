@@ -25,3 +25,7 @@ Node.js 22 or newer. Run `npm ci`, then `npm run dev`. Validate with `npm run ty
 The planner prepares a message for the visitor to send in their email/WhatsApp app. It does not persist enquiries, submit them automatically, confirm availability or collect payments. It never displays a false booking confirmation. Direct submissions, a staff dashboard, transactional messages, confirmed inventory, payments and donations are the next backend phase and require agreed providers.
 
 Tour content is paraphrased from the original published pages and the public inline itinerary data in its group portal. See [the itinerary migration audit](docs/itinerary-migration.md) for the complete source mapping, excluded placeholders, duplicate routes and source inconsistencies requiring owner review. Quotation-dependent package details are not silently filled in. No prices, capacity or impact metrics have been invented. Community descriptions are based on https://hillsometrails.com/index.php/community-impact/. Imagery was retrieved from hillsometrails.com for the owner's redesign; the original brand SVG is retained.
+
+## Enquiry operations
+
+See [booking-backend.md](docs/booking-backend.md) for the database, staff setup, private tracking and quotation workflow. Run `npm run build` then `npm test` for the Postgres and API verification suite. Production submission is enabled only when server configuration is complete.
