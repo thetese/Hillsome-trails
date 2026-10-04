@@ -15,7 +15,7 @@ const { validateRequest } = require('../lib/request-validation.ts');
 const { tours } = require('../lib/tours.ts');
 const hash = s => createHash('sha256').update(s).digest('hex');
 const staffId = '10000000-0000-4000-8000-000000000001';
-const travel = { kind: 'travel', mode: 'reservation', tour: 'gorilla-trekking', start: '2027-03-04', end: '2027-03-05', guests: 2, name: 'Local test visitor', email: 'local-test@example.com', phone: '', country: 'RW', preferences: 'Local verification only', organisation: '', focus: 'general', interests: ['Primates'], consent: true };
+const travel = { kind: 'travel', mode: 'reservation', tour: 'gorilla-trekking', start: '2027-03-04', end: '2027-03-05', guests: 2, name: 'Local test visitor', email: 'local-test@example.com', phone: '', country: 'RW', language: 'fr', preferences: 'Local verification only', organisation: '', focus: 'general', interests: ['Primates'], consent: true };
 const signature = {
   hillsome_rate_limit: ['text','integer','integer'],
   hillsome_submit_request: ['uuid','text','text','text','jsonb','text'],
@@ -24,12 +24,14 @@ const signature = {
 let db, fixture, app; let checks = 0;
 function pass() { checks++; }
 async function main() {
-  for (const changed of [{ consent: false },{ country: 'ZZ' },{ country: 'Rwanda' },{ country: 123 },{ email: 'invalid' },{ guests: 0 },{ guests: 1.5 },{ guests: 51 },{ start: '2020-01-01' },{ start: '' },{ end: '2027-03-03' },{ tour: 'unknown' },{ interests: ['unknown'] },{ start: '2027-02-30' }]) { assert.throws(() => validateRequest({ ...travel, ...changed }, tours.map(t => t.slug), '2026-10-04')); pass(); }
+  for (const changed of [{ language: 'de' },{ language: 123 },{ consent: false },{ country: 'ZZ' },{ country: 'Rwanda' },{ country: 123 },{ email: 'invalid' },{ guests: 0 },{ guests: 1.5 },{ guests: 51 },{ start: '2020-01-01' },{ start: '' },{ end: '2027-03-03' },{ tour: 'unknown' },{ interests: ['unknown'] },{ start: '2027-02-30' }]) { assert.throws(() => validateRequest({ ...travel, ...changed }, tours.map(t => t.slug), '2026-10-04')); pass(); }
   assert.equal(validateRequest(travel, tours.map(t => t.slug), '2026-10-04').mode, 'reservation'); pass();
   assert.equal(validateRequest({ ...travel, country: undefined }, tours.map(t => t.slug), '2026-10-04').country, ''); pass();
   assert.equal(validateRequest({ ...travel, country: 'ke' }, tours.map(t => t.slug), '2026-10-04').country, 'KE'); pass();
   assert.equal(validateRequest({ ...travel, mode: 'enquiry', country: '' }, tours.map(t => t.slug), '2026-10-04').country, ''); pass();
   assert.equal(validateRequest({ ...travel, kind: 'community', focus: 'education', country: 'GB' }, tours.map(t => t.slug), '2026-10-04').country, 'GB'); pass();
+  assert.equal(validateRequest({ ...travel, language: undefined }, tours.map(t => t.slug), '2026-10-04').language, 'en'); pass();
+  assert.equal(validateRequest({ ...travel, kind: 'community', language: 'rw' }, tours.map(t => t.slug), '2026-10-04').language, 'rw'); pass();
   assert.equal(tours.length, 27); assert.equal(new Set(tours.map(t => t.slug)).size, 27);
   for (const tour of tours) { assert.ok(fs.existsSync(`public/images/${tour.image}`)); assert.ok(tour.itinerary.length); if (!tour.sample && tour.days > 1) assert.equal(tour.itinerary.length, tour.days); } pass();
   db = new PGlite();
@@ -90,6 +92,10 @@ async function main() {
   for (let i=0;i<60 && !startup.includes('Ready');i++) await new Promise(resolve=>setTimeout(resolve,100));
   assert.ok(startup.includes('Ready'),startup);
   const base='http://127.0.0.1:3199';
+  for (const [headers, expected, label] of [[{'accept-language':'fr-CA, en;q=0.8'},'fr','Date de départ'],[{'accept-language':'rw-RW, fr;q=0.5'},'rw','Itariki yo gutangira'],[{'accept-language':'fr',cookie:'hillsome_language=en'},'en','Start date']]) {
+    const response = await fetch(base+'/plan', {headers}); const html = await response.text();
+    assert.equal(response.status,200); assert.match(html,new RegExp('<html[^>]*lang="'+expected+'"')); assert.ok(html.includes(label)); pass();
+  }
   async function send(path, body, cookie, method='POST', origin=base, ip='127.0.0.1') {
     const response=await fetch(base+path,{method,headers:{origin,'Content-Type':'application/json','x-vercel-forwarded-for':ip,...(cookie?{cookie}:{})},...(method==='GET'?{}:{body:JSON.stringify(body)})});
     const data=await response.json(); return {response,data};
@@ -108,7 +114,7 @@ async function main() {
   result=await send('/api/staff/session',{email:'staff@example.com',password:'wrong'}); assert.equal(result.response.status,401); pass();
   result=await send('/api/staff/session',{email:'staff@example.com',password:'local-fixture-password'}); assert.equal(result.response.status,200); const cookie=result.response.headers.get('set-cookie').split(';')[0]; assert.match(result.response.headers.get('set-cookie'),/HttpOnly/i); pass();
   async function row(){const r=await send('/api/staff/requests',{},cookie,'GET'); assert.equal(r.response.status,200);return r.data.rows.find(r=>r.id===submissionId);}
-  let selected=await row(); assert.equal(selected.payload.country,'RW'); pass();
+  let selected=await row(); assert.equal(selected.payload.country,'RW'); assert.equal(selected.payload.language,'fr'); pass();
   result=await send('/api/staff/requests',{...selected,status:'confirmed'},cookie,'PATCH'); assert.equal(result.response.status,400); pass();
   result=await send('/api/staff/requests',{...selected,status:'reviewing'},cookie,'PATCH'); assert.equal(result.response.status,200); pass();
   result=await send('/api/staff/requests',{...selected,status:'cancelled'},cookie,'PATCH'); assert.equal(result.response.status,409); pass();

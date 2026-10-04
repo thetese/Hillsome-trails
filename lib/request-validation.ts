@@ -1,8 +1,9 @@
 import { isCountryCode } from './countries';
+import { isLanguage, type Language } from './i18n/language';
 
 export const requestStatuses = ['new', 'reviewing', 'quoted', 'confirmed', 'completed', 'cancelled'] as const;
 export type RequestStatus = typeof requestStatuses[number];
-export type RequestDraft = { kind: 'travel' | 'community'; mode: 'enquiry' | 'reservation'; tour: string; start: string; end: string; guests: number; name: string; email: string; phone: string; country: string; preferences: string; organisation: string; focus: string; interests: string[]; consent: true };
+export type RequestDraft = { kind: 'travel' | 'community'; mode: 'enquiry' | 'reservation'; tour: string; start: string; end: string; guests: number; name: string; email: string; phone: string; country: string; language: Language; preferences: string; organisation: string; focus: string; interests: string[]; consent: true };
 export class RequestValidationError extends Error { constructor(message: string) { super(message); this.name = 'RequestValidationError'; } }
 const fail = (message: string): never => { throw new RequestValidationError(message); };
 function text(value: unknown, label: string, max: number, required = false) {
@@ -29,12 +30,14 @@ export function validateRequest(value: unknown, tourSlugs: string[], today: stri
   const phone = text(v.phone, 'your phone number', 40);
   const country = v.country === undefined ? '' : text(v.country, 'your country', 2).toUpperCase();
   if (country && !isCountryCode(country)) return fail('Please select a country from the list.');
+  const language = v.language === undefined ? 'en' : v.language;
+  if (!isLanguage(language)) return fail('Please choose a supported language.');
   const preferences = text(v.preferences, 'your preferences', 1500);
   const organisation = text(v.organisation, 'your organisation', 150);
   const focus = text(v.focus, 'your area of interest', 60);
   if (v.kind === 'community') {
     if (!['education', 'inclusive-livelihoods', 'teen-mothers', 'food-security', 'partnership', 'general'].includes(focus)) return fail('Please choose a community topic.');
-    return { kind: 'community', mode: 'enquiry', tour: '', start: '', end: '', guests: 0, name, email, phone, country, preferences, organisation, focus, interests: [], consent: true };
+    return { kind: 'community', mode: 'enquiry', tour: '', start: '', end: '', guests: 0, name, email, phone, country, language, preferences, organisation, focus, interests: [], consent: true };
   }
   const tour = text(v.tour, 'your journey', 100);
   if (tour && !tourSlugs.includes(tour)) return fail('Please select an available journey.');
@@ -44,5 +47,5 @@ export function validateRequest(value: unknown, tourSlugs: string[], today: stri
   if (end && end < start) return fail('Your end date must be on or after your start date.');
   if (!Number.isInteger(v.guests) || Number(v.guests) < 1 || Number(v.guests) > 50) return fail('Please enter between 1 and 50 travellers.');
   if (!Array.isArray(v.interests) || v.interests.length > 4 || v.interests.some(i => !['Wildlife', 'Primates', 'Culture & food', 'Lake & relaxation'].includes(i))) return fail('Please check your selected interests.');
-  return { kind: 'travel', mode: v.mode, tour, start, end, guests: Number(v.guests), name, email, phone, country, preferences, organisation: '', focus: 'general', interests: [...new Set(v.interests)] as string[], consent: true };
+  return { kind: 'travel', mode: v.mode, tour, start, end, guests: Number(v.guests), name, email, phone, country, language, preferences, organisation: '', focus: 'general', interests: [...new Set(v.interests)] as string[], consent: true };
 }
