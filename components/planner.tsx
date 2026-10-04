@@ -7,14 +7,15 @@ import type { FormEvent } from 'react';
 import { ArrowRight, ArrowLeft, Check, Mail, MessageCircle, Copy, Minus, Plus } from 'lucide-react';
 import { collections, type TourSummary } from '@/lib/tour-types';
 import { communityAreas } from '@/lib/community';
+import { countries, countryName } from '@/lib/countries';
 
-type Draft = { mode: string; tour: string; start: string; end: string; guests: string; name: string; email: string; phone: string; preferences: string; organisation: string; focus: string; interests: string[]; consent: boolean };
+type Draft = { mode: string; tour: string; start: string; end: string; guests: string; name: string; email: string; phone: string; country: string; preferences: string; organisation: string; focus: string; interests: string[]; consent: boolean };
 const interests = ['Wildlife', 'Primates', 'Culture & food', 'Lake & relaxation'];
 const communityTopics = [...communityAreas.map(area => ({ id: area.id, title: area.title })), { id: 'partnership', title: 'Organisation partnership' }, { id: 'general', title: 'I would like to discuss an idea' }];
 
 export function Planner({ journeys: tours, initialTour = '', initialMode = 'enquiry', initialFocus = 'general', community = false, today, online = false }: { journeys: TourSummary[]; initialTour?: string; initialMode?: string; initialFocus?: string; community?: boolean; today: string; online?: boolean }) {
   const [step, setStep] = useState(1);
-  const [draft, setDraft] = useState<Draft>({ mode: initialMode === 'reservation' ? 'reservation' : 'enquiry', tour: tours.some(tour => tour.slug === initialTour) ? initialTour : '', start: '', end: '', guests: '2', name: '', email: '', phone: '', preferences: '', organisation: '', focus: communityTopics.some(topic => topic.id === initialFocus) ? initialFocus : 'general', interests: [], consent: false });
+  const [draft, setDraft] = useState<Draft>({ mode: initialMode === 'reservation' ? 'reservation' : 'enquiry', tour: tours.some(tour => tour.slug === initialTour) ? initialTour : '', start: '', end: '', guests: '2', name: '', email: '', phone: '', country: '', preferences: '', organisation: '', focus: communityTopics.some(topic => topic.id === initialFocus) ? initialFocus : 'general', interests: [], consent: false });
   const [error, setError] = useState('');
   const [copyStatus, setCopyStatus] = useState('');
   const [sending, setSending] = useState(false);
@@ -48,14 +49,14 @@ export function Planner({ journeys: tours, initialTour = '', initialMode = 'enqu
 
   const subject = community ? `Community enquiry: ${focusName}` : `${draft.mode === 'reservation' ? 'Reservation request' : 'Travel enquiry'}: ${tourName}`;
   const message = community
-    ? `Hello Hillsome Trails,\n\nI would like to discuss Seeds of Love / ${focusName}.\nOrganisation: ${draft.organisation.trim() || 'Individual enquiry'}\nMy idea: ${draft.preferences.trim() || 'I would like to learn how to get involved.'}\n\nName: ${draft.name.trim()}\nEmail: ${draft.email.trim()}\nPhone: ${draft.phone.trim() || 'Not provided'}\n\nPlease share current needs and the next steps.`
-    : `Hello Hillsome Trails,\n\nI would like to ${draft.mode === 'reservation' ? 'request a reservation for' : 'enquire about'} ${tourName}.\nTravel dates: ${draft.start || 'Flexible'} to ${draft.end || 'Flexible'}\nTravellers: ${draft.guests}\nInterests: ${draft.interests.join(', ') || 'Open to suggestions'}\nPreferences: ${draft.preferences.trim() || 'None specified'}\n\nName: ${draft.name.trim()}\nEmail: ${draft.email.trim()}\nPhone: ${draft.phone.trim() || 'Not provided'}\n\nPlease confirm availability and provide a quotation.`;
+    ? `Hello Hillsome Trails,\n\nI would like to discuss Seeds of Love / ${focusName}.\nOrganisation: ${draft.organisation.trim() || 'Individual enquiry'}\nMy idea: ${draft.preferences.trim() || 'I would like to learn how to get involved.'}\n\nName: ${draft.name.trim()}\nEmail: ${draft.email.trim()}\nCountry: ${countryName(draft.country)}\nPhone: ${draft.phone.trim() || 'Not provided'}\n\nPlease share current needs and the next steps.`
+    : `Hello Hillsome Trails,\n\nI would like to ${draft.mode === 'reservation' ? 'request a reservation for' : 'enquire about'} ${tourName}.\nTravel dates: ${draft.start || 'Flexible'} to ${draft.end || 'Flexible'}\nTravellers: ${draft.guests}\nInterests: ${draft.interests.join(', ') || 'Open to suggestions'}\nPreferences: ${draft.preferences.trim() || 'None specified'}\n\nName: ${draft.name.trim()}\nEmail: ${draft.email.trim()}\nCountry: ${countryName(draft.country)}\nPhone: ${draft.phone.trim() || 'Not provided'}\n\nPlease confirm availability and provide a quotation.`;
   const emailLink = `mailto:info@hillsometrails.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
   const whatsApp = `https://wa.me/250788320805?text=${encodeURIComponent(message)}`;
   const review = community
     ? [['Topic', focusName], ['Organisation', draft.organisation.trim() || 'Individual enquiry'], ['Your idea', draft.preferences.trim() || 'Discuss ways to get involved']]
     : [['Request', draft.mode === 'reservation' ? 'Reservation request' : 'Enquiry'], ['Journey', tourName], ['Dates', `${draft.start || 'Flexible'} / ${draft.end || 'Flexible'}`], ['Travellers', draft.guests], ['Interests', draft.interests.join(', ') || 'Open to suggestions'], ['Preferences', draft.preferences.trim() || 'None specified']];
-  review.push(['Name', draft.name.trim()], ['Email', draft.email.trim()], ['Phone', draft.phone.trim() || 'Not provided']);
+  review.push(['Name', draft.name.trim()], ['Email', draft.email.trim()], ['Country', countryName(draft.country)], ['Phone', draft.phone.trim() || 'Not provided']);
 
   async function copyRequest() {
     try { await navigator.clipboard.writeText(message); setCopyStatus('Request copied. Paste it into your preferred messaging app.'); }
@@ -93,6 +94,7 @@ export function Planner({ journeys: tours, initialTour = '', initialMode = 'enqu
         <fieldset className="interest-picker"><legend>What draws you here? <small>(optional)</small></legend>{interests.map(interest => <button key={interest} type="button" aria-pressed={draft.interests.includes(interest)} className={draft.interests.includes(interest) ? 'selected' : ''} onClick={() => toggleInterest(interest)}>{interest}</button>)}</fieldset>
       </> : <>
         <div className="form-grid"><label>Your name<input autoComplete="name" required maxLength={100} value={draft.name} onChange={event => update('name', event.target.value)} /></label><label>Email address<input type="email" autoComplete="email" required maxLength={200} value={draft.email} onChange={event => update('email', event.target.value)} /></label></div>
+        <label>Country / region <small>(optional)</small><select name="country" autoComplete="country" value={draft.country} onChange={event => update('country', event.target.value)}><option value="">Select your country or region</option>{countries.map(country => <option key={country.code} value={country.code}>{country.name}</option>)}</select></label>
         <label>Phone / WhatsApp <small>(optional)</small><input type="tel" autoComplete="tel" maxLength={40} value={draft.phone} onChange={event => update('phone', event.target.value)} /></label>
         {!community && <label>Anything else we should know? <small>(optional)</small><textarea maxLength={1500} rows={4} placeholder="Accommodation preferences, budget range, accessibility needs or a special occasion…" value={draft.preferences} onChange={event => update('preferences', event.target.value)} /></label>}
         <label className="checkbox-label"><input type="checkbox" required checked={draft.consent} onChange={event => update('consent', event.target.checked)} />I agree to share these details with Hillsome Trails so the team can respond to my request.</label><p className="fine-print"><Link href="/privacy">How we use your details</Link> · <Link href="/booking-guide">How requests become confirmed bookings</Link></p>
