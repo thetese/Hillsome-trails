@@ -21,4 +21,4 @@ Owner-supplied project photography can replace these context images when availab
 
 ## Validation
 
-Next.js production build and TypeScript compilation pass. All four image assets decode correctly. Browser verification is recorded after deployment.
+Next.js production build and TypeScript compilation pass. All four image assets decode correctly. Live production browser checks passed: all four new photos loaded; the four programme sections rendered; focus anchors worked; the Inclusive livelihoods enquiry link selected the correct topic; FAQ and credit disclosures opened. Phone-width iframe checks at 320px and 390px showed no document horizontal overflow. The temporary unlinked layout-check page was removed after verification.
