@@ -10,7 +10,7 @@ const { PGlite } = require('@electric-sql/pglite');
 const ts = require('typescript');
 const vm = require('node:vm');
 let edgeHandler;
-require.extensions['.ts'] = (module, file) => module._compile(ts.transpileModule(fs.readFileSync(file, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText, file);
+require.extensions['.ts'] = (module, file) => module._compile(ts.transpileModule(fs.readFileSync(file, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, esModuleInterop: true, target: ts.ScriptTarget.ES2022 } }).outputText, file);
 const { validateRequest } = require('../lib/request-validation.ts');
 const { tours } = require('../lib/tours.ts');
 const hash = s => createHash('sha256').update(s).digest('hex');
@@ -83,7 +83,7 @@ async function main() {
   fixture.listen(0, '127.0.0.1'); await once(fixture,'listening');
   const fixturePort = fixture.address().port;
   await db.query('insert into hillsome_backend_access(secret_hash) values($1)', [hash('local-test-only-secret-'.repeat(3))]);
-  const edgeSource = ts.transpileModule(fs.readFileSync('supabase/functions/hillsome-request-store/index.ts','utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
+  const edgeSource = ts.transpileModule(fs.readFileSync('supabase/functions/hillsome-request-store/index.ts','utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, esModuleInterop: true, target: ts.ScriptTarget.ES2022 } }).outputText;
   vm.runInNewContext(edgeSource, { exports: {}, Deno: { env: { get: name => name === 'SUPABASE_URL' ? `http://127.0.0.1:${fixturePort}` : 'local-service-fixture' }, serve: handler => edgeHandler = handler }, crypto: require('node:crypto').webcrypto, TextEncoder, fetch, Response, Request, Uint8Array });
   assert.equal((await edgeHandler(new Request('http://fixture', { method:'POST', headers:{'x-hillsome-key':'wrong'} }))).status,401); pass();
   assert.equal((await edgeHandler(new Request('http://fixture', { method:'POST', headers:{'x-hillsome-key':'local-test-only-secret-'.repeat(3)}, body:JSON.stringify({path:'auth/users',method:'GET'}) }))).status,403); pass();

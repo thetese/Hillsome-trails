@@ -1,7 +1,6 @@
 'use client';
 
 import { createContext, useContext, useEffect, useState } from 'react';
-import { usePathname } from 'next/navigation';
 import { detectLanguage, languageCookie, type Language } from '@/lib/i18n/language';
 import { translate } from '@/lib/i18n/translate';
 
@@ -18,8 +17,8 @@ export function LanguageProvider({ children, initialLanguage }: { children: Reac
   return <LanguageContext.Provider value={{ language, t: text => translate(text, language) }}>{children}</LanguageContext.Provider>;
 }
 export function useLanguage() { return useContext(LanguageContext); }
-export function Text({ children }: { children: string }) { const { t } = useLanguage(); return t(children); }
+export function Text({ children }: { children: React.ReactNode }) { const { t } = useLanguage(); return typeof children === 'string' ? t(children) : children; }
 export function LocalizedMain({ children }: { children: React.ReactNode }) {
-  const { language, t } = useLanguage(); const path = usePathname(); const localized = path === '/plan';
-  return <><main id="main" lang={localized ? language : 'en'}>{language !== 'en' && <p className="language-notice" lang={language}>{t('Navigation and enquiry forms are available in this language. Detailed itineraries and policies are currently in English.')}</p>}{children}</main></>;
+  const { language } = useLanguage();
+  return <main id="main" lang={language}>{children}</main>;
 }

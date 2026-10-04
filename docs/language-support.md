@@ -1,15 +1,11 @@
 # Visitor language preferences
 
-English, French and Kinyarwanda are supported for navigation, shared controls, the travel/reservation planner and community enquiry form. Detailed itinerary, destination, community editorial and policy text remains English; a notice explains this on translated views. Translations should receive native-speaker editorial review before expanding to the full catalogue.
+Public pages automatically use English, French or Kinyarwanda according to browser preferences. Translation covers page copy, all 27 itineraries, community programmes, booking guidance, privacy information, navigation, filters, forms, image descriptions, accessibility labels and page metadata. There is no language selector or English-only notice.
 
-The initial response reads Accept-Language, selecting the highest-preference supported language. The browser then uses navigator.languages. Unsupported preferences fall back to English. Country selection does not determine language. The header has no language selector. Legacy explicit-choice cookies are ignored by the server and removed on hydration so visitors always follow their browser settings.
+The server reads Accept-Language; hydration follows navigator.languages. Unsupported languages fall back to English. Country selection does not determine language. Legacy choice cookies are ignored and removed. Language updates preserve enquiry drafts.
 
-React context updates without remounting the enquiry form. No third-party translation service or form data transmission is used for translation. Country labels are bundled from Intl.DisplayNames; missing localized names use full English names.
+Translations are bundled locally. Visitor names, contact information, free-text enquiries, reference codes, source links and staff-authored notes remain as provided. Review excerpts and summaries are labelled as translated when applicable and retain their original source links. Prepared email and WhatsApp messages use the detected language; requests include its validated code. The separately deferred production database setup remains unchanged.
 
-Root layout reads request headers, so public pages render dynamically instead of sharing cached HTML across languages. Images and bundled assets retain existing caching.
+Search matches original and localized itinerary text. Filter values and itinerary URLs remain stable across languages. Request headers make public HTML language-specific; bundled assets keep their existing caching.
 
-The detected language is included in enquiry handoff messages and validated request payloads, and shown to staff. Legacy payloads default to English. Request storage remains gated pending the separately deferred production database setup.
-
-Verification: language detection/quality ordering/cookie precedence and fallback tests; country label coverage; request validation and stored language; HTTP first-render tests in all three languages; production browser checks for switching, persistence, returning to automatic preference, preserving entered fields, email/WhatsApp language metadata and responsive widths of 320, 390 and 1050 pixels. The temporary browser verification page was removed after checking.
-
-October 4 update: removed the visible language selector at the owner’s request. Build and request tests cover automatic detection and ignoring a legacy language cookie.
+Verification covers preference weighting and fallback, translation catalogue coverage, country names, request validation, all public routes and itineraries in French and Kinyarwanda, and production rendering.
