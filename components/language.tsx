@@ -28,7 +28,9 @@ export function useLanguage() { return useContext(LanguageContext); }
 export function Text({ children }: { children: string }) { const { t } = useLanguage(); return t(children); }
 export function LanguageSelector() {
   const { preference, choose, language, t } = useLanguage();
-  return <label className="language-selector"><span className="language-label">{t('Language')}</span><select aria-label="Language / Langue / Ururimi" value={preference} onChange={event => choose(event.target.value as LanguagePreference)}><option value="auto">{t('Browser preference')} · {languageNames[language]}</option><option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="rw" lang="rw">Ikinyarwanda</option></select></label>;
+  const [ready, setReady] = useState(false);
+  useEffect(() => { setReady(true); }, []);
+  return <label className="language-selector"><span className="language-label">{t('Language')}</span><select disabled={!ready} aria-label="Language / Langue / Ururimi" value={preference} onChange={event => choose(event.target.value as LanguagePreference)}><option value="auto">{t('Browser preference')} · {languageNames[language]}</option><option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="rw" lang="rw">Ikinyarwanda</option></select></label>;
 }
 export function LocalizedMain({ children }: { children: React.ReactNode }) {
   const { language, t } = useLanguage(); const path = usePathname(); const localized = path === '/plan';

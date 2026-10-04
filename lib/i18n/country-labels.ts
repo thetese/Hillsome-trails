@@ -1,575 +1,576 @@
-export const countryLabels: Record<string, { fr: string; rw: string }> = {
+// Bundled localized names; complete English names fill missing ICU translations.
+export const countryLabels: Record<string, {fr: string; rw: string}> = {
   "AD": {
     "fr": "Andorre",
-    "rw": "AD"
+    "rw": "Andorra"
   },
   "AE": {
     "fr": "Émirats arabes unis",
-    "rw": "AE"
+    "rw": "United Arab Emirates"
   },
   "AF": {
     "fr": "Afghanistan",
-    "rw": "AF"
+    "rw": "Afghanistan"
   },
   "AG": {
     "fr": "Antigua-et-Barbuda",
-    "rw": "AG"
+    "rw": "Antigua & Barbuda"
   },
   "AI": {
     "fr": "Anguilla",
-    "rw": "AI"
+    "rw": "Anguilla"
   },
   "AL": {
     "fr": "Albanie",
-    "rw": "AL"
+    "rw": "Albania"
   },
   "AM": {
     "fr": "Arménie",
-    "rw": "AM"
+    "rw": "Armenia"
   },
   "AO": {
     "fr": "Angola",
-    "rw": "AO"
+    "rw": "Angola"
   },
   "AQ": {
     "fr": "Antarctique",
-    "rw": "AQ"
+    "rw": "Antarctica"
   },
   "AR": {
     "fr": "Argentine",
-    "rw": "AR"
+    "rw": "Argentina"
   },
   "AS": {
     "fr": "Samoa américaines",
-    "rw": "AS"
+    "rw": "American Samoa"
   },
   "AT": {
     "fr": "Autriche",
-    "rw": "AT"
+    "rw": "Austria"
   },
   "AU": {
     "fr": "Australie",
-    "rw": "AU"
+    "rw": "Australia"
   },
   "AW": {
     "fr": "Aruba",
-    "rw": "AW"
+    "rw": "Aruba"
   },
   "AX": {
     "fr": "Îles Åland",
-    "rw": "AX"
+    "rw": "Åland Islands"
   },
   "AZ": {
     "fr": "Azerbaïdjan",
-    "rw": "AZ"
+    "rw": "Azerbaijan"
   },
   "BA": {
     "fr": "Bosnie-Herzégovine",
-    "rw": "BA"
+    "rw": "Bosnia & Herzegovina"
   },
   "BB": {
     "fr": "Barbade",
-    "rw": "BB"
+    "rw": "Barbados"
   },
   "BD": {
     "fr": "Bangladesh",
-    "rw": "BD"
+    "rw": "Bangladesh"
   },
   "BE": {
     "fr": "Belgique",
-    "rw": "BE"
+    "rw": "Belgium"
   },
   "BF": {
     "fr": "Burkina Faso",
-    "rw": "BF"
+    "rw": "Burkina Faso"
   },
   "BG": {
     "fr": "Bulgarie",
-    "rw": "BG"
+    "rw": "Bulgaria"
   },
   "BH": {
     "fr": "Bahreïn",
-    "rw": "BH"
+    "rw": "Bahrain"
   },
   "BI": {
     "fr": "Burundi",
-    "rw": "BI"
+    "rw": "Burundi"
   },
   "BJ": {
     "fr": "Bénin",
-    "rw": "BJ"
+    "rw": "Benin"
   },
   "BL": {
     "fr": "Saint-Barthélemy",
-    "rw": "BL"
+    "rw": "St. Barthélemy"
   },
   "BM": {
     "fr": "Bermudes",
-    "rw": "BM"
+    "rw": "Bermuda"
   },
   "BN": {
     "fr": "Brunei",
-    "rw": "BN"
+    "rw": "Brunei"
   },
   "BO": {
     "fr": "Bolivie",
-    "rw": "BO"
+    "rw": "Bolivia"
   },
   "BQ": {
     "fr": "Pays-Bas caribéens",
-    "rw": "BQ"
+    "rw": "Caribbean Netherlands"
   },
   "BR": {
     "fr": "Brésil",
-    "rw": "BR"
+    "rw": "Brazil"
   },
   "BS": {
     "fr": "Bahamas",
-    "rw": "BS"
+    "rw": "Bahamas"
   },
   "BT": {
     "fr": "Bhoutan",
-    "rw": "BT"
+    "rw": "Bhutan"
   },
   "BV": {
     "fr": "Île Bouvet",
-    "rw": "BV"
+    "rw": "Bouvet Island"
   },
   "BW": {
     "fr": "Botswana",
-    "rw": "BW"
+    "rw": "Botswana"
   },
   "BY": {
     "fr": "Biélorussie",
-    "rw": "BY"
+    "rw": "Belarus"
   },
   "BZ": {
     "fr": "Belize",
-    "rw": "BZ"
+    "rw": "Belize"
   },
   "CA": {
     "fr": "Canada",
-    "rw": "CA"
+    "rw": "Canada"
   },
   "CC": {
     "fr": "Îles Cocos",
-    "rw": "CC"
+    "rw": "Cocos (Keeling) Islands"
   },
   "CD": {
     "fr": "Congo-Kinshasa",
-    "rw": "CD"
+    "rw": "Congo - Kinshasa"
   },
   "CF": {
     "fr": "République centrafricaine",
-    "rw": "CF"
+    "rw": "Central African Republic"
   },
   "CG": {
     "fr": "Congo-Brazzaville",
-    "rw": "CG"
+    "rw": "Congo - Brazzaville"
   },
   "CH": {
     "fr": "Suisse",
-    "rw": "CH"
+    "rw": "Switzerland"
   },
   "CI": {
     "fr": "Côte d’Ivoire",
-    "rw": "CI"
+    "rw": "Côte d’Ivoire"
   },
   "CK": {
     "fr": "Îles Cook",
-    "rw": "CK"
+    "rw": "Cook Islands"
   },
   "CL": {
     "fr": "Chili",
-    "rw": "CL"
+    "rw": "Chile"
   },
   "CM": {
     "fr": "Cameroun",
-    "rw": "CM"
+    "rw": "Cameroon"
   },
   "CN": {
     "fr": "Chine",
-    "rw": "CN"
+    "rw": "China"
   },
   "CO": {
     "fr": "Colombie",
-    "rw": "CO"
+    "rw": "Colombia"
   },
   "CR": {
     "fr": "Costa Rica",
-    "rw": "CR"
+    "rw": "Costa Rica"
   },
   "CU": {
     "fr": "Cuba",
-    "rw": "CU"
+    "rw": "Cuba"
   },
   "CV": {
     "fr": "Cap-Vert",
-    "rw": "CV"
+    "rw": "Cape Verde"
   },
   "CW": {
     "fr": "Curaçao",
-    "rw": "CW"
+    "rw": "Curaçao"
   },
   "CX": {
     "fr": "Île Christmas",
-    "rw": "CX"
+    "rw": "Christmas Island"
   },
   "CY": {
     "fr": "Chypre",
-    "rw": "CY"
+    "rw": "Cyprus"
   },
   "CZ": {
     "fr": "Tchéquie",
-    "rw": "CZ"
+    "rw": "Czechia"
   },
   "DE": {
     "fr": "Allemagne",
-    "rw": "DE"
+    "rw": "Germany"
   },
   "DJ": {
     "fr": "Djibouti",
-    "rw": "DJ"
+    "rw": "Djibouti"
   },
   "DK": {
     "fr": "Danemark",
-    "rw": "DK"
+    "rw": "Denmark"
   },
   "DM": {
     "fr": "Dominique",
-    "rw": "DM"
+    "rw": "Dominica"
   },
   "DO": {
     "fr": "République dominicaine",
-    "rw": "DO"
+    "rw": "Dominican Republic"
   },
   "DZ": {
     "fr": "Algérie",
-    "rw": "DZ"
+    "rw": "Algeria"
   },
   "EC": {
     "fr": "Équateur",
-    "rw": "EC"
+    "rw": "Ecuador"
   },
   "EE": {
     "fr": "Estonie",
-    "rw": "EE"
+    "rw": "Estonia"
   },
   "EG": {
     "fr": "Égypte",
-    "rw": "EG"
+    "rw": "Egypt"
   },
   "EH": {
     "fr": "Sahara occidental",
-    "rw": "EH"
+    "rw": "Western Sahara"
   },
   "ER": {
     "fr": "Érythrée",
-    "rw": "ER"
+    "rw": "Eritrea"
   },
   "ES": {
     "fr": "Espagne",
-    "rw": "ES"
+    "rw": "Spain"
   },
   "ET": {
     "fr": "Éthiopie",
-    "rw": "ET"
+    "rw": "Ethiopia"
   },
   "FI": {
     "fr": "Finlande",
-    "rw": "FI"
+    "rw": "Finland"
   },
   "FJ": {
     "fr": "Fidji",
-    "rw": "FJ"
+    "rw": "Fiji"
   },
   "FK": {
     "fr": "Îles Malouines",
-    "rw": "FK"
+    "rw": "Falkland Islands"
   },
   "FM": {
     "fr": "Micronésie",
-    "rw": "FM"
+    "rw": "Micronesia"
   },
   "FO": {
     "fr": "Îles Féroé",
-    "rw": "FO"
+    "rw": "Faroe Islands"
   },
   "FR": {
     "fr": "France",
-    "rw": "FR"
+    "rw": "France"
   },
   "GA": {
     "fr": "Gabon",
-    "rw": "GA"
+    "rw": "Gabon"
   },
   "GB": {
     "fr": "Royaume-Uni",
-    "rw": "GB"
+    "rw": "United Kingdom"
   },
   "GD": {
     "fr": "Grenade",
-    "rw": "GD"
+    "rw": "Grenada"
   },
   "GE": {
     "fr": "Géorgie",
-    "rw": "GE"
+    "rw": "Georgia"
   },
   "GF": {
     "fr": "Guyane française",
-    "rw": "GF"
+    "rw": "French Guiana"
   },
   "GG": {
     "fr": "Guernesey",
-    "rw": "GG"
+    "rw": "Guernsey"
   },
   "GH": {
     "fr": "Ghana",
-    "rw": "GH"
+    "rw": "Ghana"
   },
   "GI": {
     "fr": "Gibraltar",
-    "rw": "GI"
+    "rw": "Gibraltar"
   },
   "GL": {
     "fr": "Groenland",
-    "rw": "GL"
+    "rw": "Greenland"
   },
   "GM": {
     "fr": "Gambie",
-    "rw": "GM"
+    "rw": "Gambia"
   },
   "GN": {
     "fr": "Guinée",
-    "rw": "GN"
+    "rw": "Guinea"
   },
   "GP": {
     "fr": "Guadeloupe",
-    "rw": "GP"
+    "rw": "Guadeloupe"
   },
   "GQ": {
     "fr": "Guinée équatoriale",
-    "rw": "GQ"
+    "rw": "Equatorial Guinea"
   },
   "GR": {
     "fr": "Grèce",
-    "rw": "GR"
+    "rw": "Greece"
   },
   "GS": {
     "fr": "Géorgie du Sud-et-les Îles Sandwich du Sud",
-    "rw": "GS"
+    "rw": "South Georgia & South Sandwich Islands"
   },
   "GT": {
     "fr": "Guatemala",
-    "rw": "GT"
+    "rw": "Guatemala"
   },
   "GU": {
     "fr": "Guam",
-    "rw": "GU"
+    "rw": "Guam"
   },
   "GW": {
     "fr": "Guinée-Bissau",
-    "rw": "GW"
+    "rw": "Guinea-Bissau"
   },
   "GY": {
     "fr": "Guyana",
-    "rw": "GY"
+    "rw": "Guyana"
   },
   "HK": {
     "fr": "R.A.S. chinoise de Hong Kong",
-    "rw": "HK"
+    "rw": "Hong Kong SAR China"
   },
   "HM": {
     "fr": "Îles Heard-et-MacDonald",
-    "rw": "HM"
+    "rw": "Heard & McDonald Islands"
   },
   "HN": {
     "fr": "Honduras",
-    "rw": "HN"
+    "rw": "Honduras"
   },
   "HR": {
     "fr": "Croatie",
-    "rw": "HR"
+    "rw": "Croatia"
   },
   "HT": {
     "fr": "Haïti",
-    "rw": "HT"
+    "rw": "Haiti"
   },
   "HU": {
     "fr": "Hongrie",
-    "rw": "HU"
+    "rw": "Hungary"
   },
   "ID": {
     "fr": "Indonésie",
-    "rw": "ID"
+    "rw": "Indonesia"
   },
   "IE": {
     "fr": "Irlande",
-    "rw": "IE"
+    "rw": "Ireland"
   },
   "IL": {
     "fr": "Israël",
-    "rw": "IL"
+    "rw": "Israel"
   },
   "IM": {
     "fr": "Île de Man",
-    "rw": "IM"
+    "rw": "Isle of Man"
   },
   "IN": {
     "fr": "Inde",
-    "rw": "IN"
+    "rw": "India"
   },
   "IO": {
     "fr": "Territoire britannique de l’océan Indien",
-    "rw": "IO"
+    "rw": "British Indian Ocean Territory"
   },
   "IQ": {
     "fr": "Irak",
-    "rw": "IQ"
+    "rw": "Iraq"
   },
   "IR": {
     "fr": "Iran",
-    "rw": "IR"
+    "rw": "Iran"
   },
   "IS": {
     "fr": "Islande",
-    "rw": "IS"
+    "rw": "Iceland"
   },
   "IT": {
     "fr": "Italie",
-    "rw": "IT"
+    "rw": "Italy"
   },
   "JE": {
     "fr": "Jersey",
-    "rw": "JE"
+    "rw": "Jersey"
   },
   "JM": {
     "fr": "Jamaïque",
-    "rw": "JM"
+    "rw": "Jamaica"
   },
   "JO": {
     "fr": "Jordanie",
-    "rw": "JO"
+    "rw": "Jordan"
   },
   "JP": {
     "fr": "Japon",
-    "rw": "JP"
+    "rw": "Japan"
   },
   "KE": {
     "fr": "Kenya",
-    "rw": "KE"
+    "rw": "Kenya"
   },
   "KG": {
     "fr": "Kirghizstan",
-    "rw": "KG"
+    "rw": "Kyrgyzstan"
   },
   "KH": {
     "fr": "Cambodge",
-    "rw": "KH"
+    "rw": "Cambodia"
   },
   "KI": {
     "fr": "Kiribati",
-    "rw": "KI"
+    "rw": "Kiribati"
   },
   "KM": {
     "fr": "Comores",
-    "rw": "KM"
+    "rw": "Comoros"
   },
   "KN": {
     "fr": "Saint-Christophe-et-Niévès",
-    "rw": "KN"
+    "rw": "St. Kitts & Nevis"
   },
   "KP": {
     "fr": "Corée du Nord",
-    "rw": "KP"
+    "rw": "North Korea"
   },
   "KR": {
     "fr": "Corée du Sud",
-    "rw": "KR"
+    "rw": "South Korea"
   },
   "KW": {
     "fr": "Koweït",
-    "rw": "KW"
+    "rw": "Kuwait"
   },
   "KY": {
     "fr": "Îles Caïmans",
-    "rw": "KY"
+    "rw": "Cayman Islands"
   },
   "KZ": {
     "fr": "Kazakhstan",
-    "rw": "KZ"
+    "rw": "Kazakhstan"
   },
   "LA": {
     "fr": "Laos",
-    "rw": "LA"
+    "rw": "Laos"
   },
   "LB": {
     "fr": "Liban",
-    "rw": "LB"
+    "rw": "Lebanon"
   },
   "LC": {
     "fr": "Sainte-Lucie",
-    "rw": "LC"
+    "rw": "St. Lucia"
   },
   "LI": {
     "fr": "Liechtenstein",
-    "rw": "LI"
+    "rw": "Liechtenstein"
   },
   "LK": {
     "fr": "Sri Lanka",
-    "rw": "LK"
+    "rw": "Sri Lanka"
   },
   "LR": {
     "fr": "Liberia",
-    "rw": "LR"
+    "rw": "Liberia"
   },
   "LS": {
     "fr": "Lesotho",
-    "rw": "LS"
+    "rw": "Lesotho"
   },
   "LT": {
     "fr": "Lituanie",
-    "rw": "LT"
+    "rw": "Lithuania"
   },
   "LU": {
     "fr": "Luxembourg",
-    "rw": "LU"
+    "rw": "Luxembourg"
   },
   "LV": {
     "fr": "Lettonie",
-    "rw": "LV"
+    "rw": "Latvia"
   },
   "LY": {
     "fr": "Libye",
-    "rw": "LY"
+    "rw": "Libya"
   },
   "MA": {
     "fr": "Maroc",
-    "rw": "MA"
+    "rw": "Morocco"
   },
   "MC": {
     "fr": "Monaco",
-    "rw": "MC"
+    "rw": "Monaco"
   },
   "MD": {
     "fr": "Moldavie",
-    "rw": "MD"
+    "rw": "Moldova"
   },
   "ME": {
     "fr": "Monténégro",
-    "rw": "ME"
+    "rw": "Montenegro"
   },
   "MF": {
     "fr": "Saint-Martin",
-    "rw": "MF"
+    "rw": "St. Martin"
   },
   "MG": {
     "fr": "Madagascar",
-    "rw": "MG"
+    "rw": "Madagascar"
   },
   "MH": {
     "fr": "Îles Marshall",
-    "rw": "MH"
+    "rw": "Marshall Islands"
   },
   "MK": {
     "fr": "Macédoine du Nord",
@@ -577,191 +578,191 @@ export const countryLabels: Record<string, { fr: string; rw: string }> = {
   },
   "ML": {
     "fr": "Mali",
-    "rw": "ML"
+    "rw": "Mali"
   },
   "MM": {
     "fr": "Myanmar (Birmanie)",
-    "rw": "MM"
+    "rw": "Myanmar (Burma)"
   },
   "MN": {
     "fr": "Mongolie",
-    "rw": "MN"
+    "rw": "Mongolia"
   },
   "MO": {
     "fr": "R.A.S. chinoise de Macao",
-    "rw": "MO"
+    "rw": "Macao SAR China"
   },
   "MP": {
     "fr": "Îles Mariannes du Nord",
-    "rw": "MP"
+    "rw": "Northern Mariana Islands"
   },
   "MQ": {
     "fr": "Martinique",
-    "rw": "MQ"
+    "rw": "Martinique"
   },
   "MR": {
     "fr": "Mauritanie",
-    "rw": "MR"
+    "rw": "Mauritania"
   },
   "MS": {
     "fr": "Montserrat",
-    "rw": "MS"
+    "rw": "Montserrat"
   },
   "MT": {
     "fr": "Malte",
-    "rw": "MT"
+    "rw": "Malta"
   },
   "MU": {
     "fr": "Maurice",
-    "rw": "MU"
+    "rw": "Mauritius"
   },
   "MV": {
     "fr": "Maldives",
-    "rw": "MV"
+    "rw": "Maldives"
   },
   "MW": {
     "fr": "Malawi",
-    "rw": "MW"
+    "rw": "Malawi"
   },
   "MX": {
     "fr": "Mexique",
-    "rw": "MX"
+    "rw": "Mexico"
   },
   "MY": {
     "fr": "Malaisie",
-    "rw": "MY"
+    "rw": "Malaysia"
   },
   "MZ": {
     "fr": "Mozambique",
-    "rw": "MZ"
+    "rw": "Mozambique"
   },
   "NA": {
     "fr": "Namibie",
-    "rw": "NA"
+    "rw": "Namibia"
   },
   "NC": {
     "fr": "Nouvelle-Calédonie",
-    "rw": "NC"
+    "rw": "New Caledonia"
   },
   "NE": {
     "fr": "Niger",
-    "rw": "NE"
+    "rw": "Niger"
   },
   "NF": {
     "fr": "Île Norfolk",
-    "rw": "NF"
+    "rw": "Norfolk Island"
   },
   "NG": {
     "fr": "Nigeria",
-    "rw": "NG"
+    "rw": "Nigeria"
   },
   "NI": {
     "fr": "Nicaragua",
-    "rw": "NI"
+    "rw": "Nicaragua"
   },
   "NL": {
     "fr": "Pays-Bas",
-    "rw": "NL"
+    "rw": "Netherlands"
   },
   "NO": {
     "fr": "Norvège",
-    "rw": "NO"
+    "rw": "Norway"
   },
   "NP": {
     "fr": "Népal",
-    "rw": "NP"
+    "rw": "Nepal"
   },
   "NR": {
     "fr": "Nauru",
-    "rw": "NR"
+    "rw": "Nauru"
   },
   "NU": {
     "fr": "Niue",
-    "rw": "NU"
+    "rw": "Niue"
   },
   "NZ": {
     "fr": "Nouvelle-Zélande",
-    "rw": "NZ"
+    "rw": "New Zealand"
   },
   "OM": {
     "fr": "Oman",
-    "rw": "OM"
+    "rw": "Oman"
   },
   "PA": {
     "fr": "Panama",
-    "rw": "PA"
+    "rw": "Panama"
   },
   "PE": {
     "fr": "Pérou",
-    "rw": "PE"
+    "rw": "Peru"
   },
   "PF": {
     "fr": "Polynésie française",
-    "rw": "PF"
+    "rw": "French Polynesia"
   },
   "PG": {
     "fr": "Papouasie-Nouvelle-Guinée",
-    "rw": "PG"
+    "rw": "Papua New Guinea"
   },
   "PH": {
     "fr": "Philippines",
-    "rw": "PH"
+    "rw": "Philippines"
   },
   "PK": {
     "fr": "Pakistan",
-    "rw": "PK"
+    "rw": "Pakistan"
   },
   "PL": {
     "fr": "Pologne",
-    "rw": "PL"
+    "rw": "Poland"
   },
   "PM": {
     "fr": "Saint-Pierre-et-Miquelon",
-    "rw": "PM"
+    "rw": "St. Pierre & Miquelon"
   },
   "PN": {
     "fr": "Îles Pitcairn",
-    "rw": "PN"
+    "rw": "Pitcairn Islands"
   },
   "PR": {
     "fr": "Porto Rico",
-    "rw": "PR"
+    "rw": "Puerto Rico"
   },
   "PS": {
     "fr": "Territoires palestiniens",
-    "rw": "PS"
+    "rw": "Palestinian Territories"
   },
   "PT": {
     "fr": "Portugal",
-    "rw": "PT"
+    "rw": "Portugal"
   },
   "PW": {
     "fr": "Palaos",
-    "rw": "PW"
+    "rw": "Palau"
   },
   "PY": {
     "fr": "Paraguay",
-    "rw": "PY"
+    "rw": "Paraguay"
   },
   "QA": {
     "fr": "Qatar",
-    "rw": "QA"
+    "rw": "Qatar"
   },
   "RE": {
     "fr": "La Réunion",
-    "rw": "RE"
+    "rw": "Réunion"
   },
   "RO": {
     "fr": "Roumanie",
-    "rw": "RO"
+    "rw": "Romania"
   },
   "RS": {
     "fr": "Serbie",
-    "rw": "RS"
+    "rw": "Serbia"
   },
   "RU": {
     "fr": "Russie",
-    "rw": "RU"
+    "rw": "Russia"
   },
   "RW": {
     "fr": "Rwanda",
@@ -769,127 +770,127 @@ export const countryLabels: Record<string, { fr: string; rw: string }> = {
   },
   "SA": {
     "fr": "Arabie saoudite",
-    "rw": "SA"
+    "rw": "Saudi Arabia"
   },
   "SB": {
     "fr": "Îles Salomon",
-    "rw": "SB"
+    "rw": "Solomon Islands"
   },
   "SC": {
     "fr": "Seychelles",
-    "rw": "SC"
+    "rw": "Seychelles"
   },
   "SD": {
     "fr": "Soudan",
-    "rw": "SD"
+    "rw": "Sudan"
   },
   "SE": {
     "fr": "Suède",
-    "rw": "SE"
+    "rw": "Sweden"
   },
   "SG": {
     "fr": "Singapour",
-    "rw": "SG"
+    "rw": "Singapore"
   },
   "SH": {
     "fr": "Sainte-Hélène",
-    "rw": "SH"
+    "rw": "St. Helena"
   },
   "SI": {
     "fr": "Slovénie",
-    "rw": "SI"
+    "rw": "Slovenia"
   },
   "SJ": {
     "fr": "Svalbard et Jan Mayen",
-    "rw": "SJ"
+    "rw": "Svalbard & Jan Mayen"
   },
   "SK": {
     "fr": "Slovaquie",
-    "rw": "SK"
+    "rw": "Slovakia"
   },
   "SL": {
     "fr": "Sierra Leone",
-    "rw": "SL"
+    "rw": "Sierra Leone"
   },
   "SM": {
     "fr": "Saint-Marin",
-    "rw": "SM"
+    "rw": "San Marino"
   },
   "SN": {
     "fr": "Sénégal",
-    "rw": "SN"
+    "rw": "Senegal"
   },
   "SO": {
     "fr": "Somalie",
-    "rw": "SO"
+    "rw": "Somalia"
   },
   "SR": {
     "fr": "Suriname",
-    "rw": "SR"
+    "rw": "Suriname"
   },
   "SS": {
     "fr": "Soudan du Sud",
-    "rw": "SS"
+    "rw": "South Sudan"
   },
   "ST": {
     "fr": "Sao Tomé-et-Principe",
-    "rw": "ST"
+    "rw": "São Tomé & Príncipe"
   },
   "SV": {
     "fr": "Salvador",
-    "rw": "SV"
+    "rw": "El Salvador"
   },
   "SX": {
     "fr": "Saint-Martin (partie néerlandaise)",
-    "rw": "SX"
+    "rw": "Sint Maarten"
   },
   "SY": {
     "fr": "Syrie",
-    "rw": "SY"
+    "rw": "Syria"
   },
   "SZ": {
     "fr": "Eswatini",
-    "rw": "SZ"
+    "rw": "Eswatini"
   },
   "TC": {
     "fr": "Îles Turques-et-Caïques",
-    "rw": "TC"
+    "rw": "Turks & Caicos Islands"
   },
   "TD": {
     "fr": "Tchad",
-    "rw": "TD"
+    "rw": "Chad"
   },
   "TF": {
     "fr": "Terres australes françaises",
-    "rw": "TF"
+    "rw": "French Southern Territories"
   },
   "TG": {
     "fr": "Togo",
-    "rw": "TG"
+    "rw": "Togo"
   },
   "TH": {
     "fr": "Thaïlande",
-    "rw": "TH"
+    "rw": "Thailand"
   },
   "TJ": {
     "fr": "Tadjikistan",
-    "rw": "TJ"
+    "rw": "Tajikistan"
   },
   "TK": {
     "fr": "Tokelau",
-    "rw": "TK"
+    "rw": "Tokelau"
   },
   "TL": {
     "fr": "Timor oriental",
-    "rw": "TL"
+    "rw": "Timor-Leste"
   },
   "TM": {
     "fr": "Turkménistan",
-    "rw": "TM"
+    "rw": "Turkmenistan"
   },
   "TN": {
     "fr": "Tunisie",
-    "rw": "TN"
+    "rw": "Tunisia"
   },
   "TO": {
     "fr": "Tonga",
@@ -897,106 +898,106 @@ export const countryLabels: Record<string, { fr: string; rw: string }> = {
   },
   "TR": {
     "fr": "Turquie",
-    "rw": "TR"
+    "rw": "Türkiye"
   },
   "TT": {
     "fr": "Trinité-et-Tobago",
-    "rw": "TT"
+    "rw": "Trinidad & Tobago"
   },
   "TV": {
     "fr": "Tuvalu",
-    "rw": "TV"
+    "rw": "Tuvalu"
   },
   "TW": {
     "fr": "Taïwan",
-    "rw": "TW"
+    "rw": "Taiwan"
   },
   "TZ": {
     "fr": "Tanzanie",
-    "rw": "TZ"
+    "rw": "Tanzania"
   },
   "UA": {
     "fr": "Ukraine",
-    "rw": "UA"
+    "rw": "Ukraine"
   },
   "UG": {
     "fr": "Ouganda",
-    "rw": "UG"
+    "rw": "Uganda"
   },
   "UM": {
     "fr": "Îles mineures éloignées des États-Unis",
-    "rw": "UM"
+    "rw": "U.S. Outlying Islands"
   },
   "US": {
     "fr": "États-Unis",
-    "rw": "US"
+    "rw": "United States"
   },
   "UY": {
     "fr": "Uruguay",
-    "rw": "UY"
+    "rw": "Uruguay"
   },
   "UZ": {
     "fr": "Ouzbékistan",
-    "rw": "UZ"
+    "rw": "Uzbekistan"
   },
   "VA": {
     "fr": "État de la Cité du Vatican",
-    "rw": "VA"
+    "rw": "Vatican City"
   },
   "VC": {
     "fr": "Saint-Vincent-et-les Grenadines",
-    "rw": "VC"
+    "rw": "St. Vincent & Grenadines"
   },
   "VE": {
     "fr": "Venezuela",
-    "rw": "VE"
+    "rw": "Venezuela"
   },
   "VG": {
     "fr": "Îles Vierges britanniques",
-    "rw": "VG"
+    "rw": "British Virgin Islands"
   },
   "VI": {
     "fr": "Îles Vierges des États-Unis",
-    "rw": "VI"
+    "rw": "U.S. Virgin Islands"
   },
   "VN": {
     "fr": "Viêt Nam",
-    "rw": "VN"
+    "rw": "Vietnam"
   },
   "VU": {
     "fr": "Vanuatu",
-    "rw": "VU"
+    "rw": "Vanuatu"
   },
   "WF": {
     "fr": "Wallis-et-Futuna",
-    "rw": "WF"
+    "rw": "Wallis & Futuna"
   },
   "WS": {
     "fr": "Samoa",
-    "rw": "WS"
+    "rw": "Samoa"
   },
   "YE": {
     "fr": "Yémen",
-    "rw": "YE"
+    "rw": "Yemen"
   },
   "YT": {
     "fr": "Mayotte",
-    "rw": "YT"
+    "rw": "Mayotte"
   },
   "ZA": {
     "fr": "Afrique du Sud",
-    "rw": "ZA"
+    "rw": "South Africa"
   },
   "ZM": {
     "fr": "Zambie",
-    "rw": "ZM"
+    "rw": "Zambia"
   },
   "ZW": {
     "fr": "Zimbabwe",
-    "rw": "ZW"
+    "rw": "Zimbabwe"
   },
   "XK": {
     "fr": "Kosovo",
-    "rw": "XK"
+    "rw": "Kosovo"
   }
 };

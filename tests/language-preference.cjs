@@ -15,5 +15,5 @@ assert.equal(translate('Country / region','en'),'Country / region');checks++;
 assert.equal(translate('Country / region','fr'),'Pays / région');checks++;
 assert.equal(translate('Unknown itinerary title','rw'),'Unknown itinerary title');checks++;
 assert.equal(translate(' Name ','fr'),' Nom ');checks++;
-for (const country of countries) {assert.ok(countryLabels[country.code]?.fr);assert.ok(countryLabels[country.code]?.rw);}checks++;
+for (const country of countries) {assert.ok(countryLabels[country.code]?.fr);assert.ok(countryLabels[country.code]?.rw);assert.notEqual(countryLabels[country.code].rw,country.code);}checks++;
 console.log(`${checks} language checks passed: detection, weighting, fallback, explicit preference, translation and country labels.`);
