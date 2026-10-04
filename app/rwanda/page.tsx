@@ -8,8 +8,8 @@ const destinations = [
   { title: 'Volcanoes', subtitle: 'Into the mist', text: 'Forested foothills, mountain gorillas and a remarkable encounter with the wild.', image: 'rwanda-hills.webp', alt: 'Green volcanic mountains in Rwanda', slug: 'gorilla-trekking', tag: 'PRIMATES & MOUNTAINS' },
   { title: 'Akagera', subtitle: 'The open savannah', text: 'Slow down, look closer. Wildlife, lakes and the unexpected around every bend.', image: 'Igihe-103.webp', alt: 'Rhinoceros in the vegetation of Akagera', slug: 'akagera-in-a-day', tag: 'WILDLIFE & SAFARI' },
   { title: 'Kigali', subtitle: 'A city with stories', text: 'Art, markets and local perspectives. Your introduction to the Rwanda of today.', image: 'StoryKast2.webp', alt: 'Kigali Convention Centre and the surrounding city', slug: 'kigali-discovery', tag: 'CULTURE & CITY LIFE' },
-  { title: 'Nyungwe', subtitle: 'Beneath the canopy', text: 'Rainforest trails and green horizons. Add time in the forest to a fuller Rwanda journey.', image: 'nyungwe-canopy.webp', alt: 'Visitors on the canopy walkway in Nyungwe forest', slug: 'best-of-rwanda', tag: 'RAINFOREST & DISCOVERY' },
-  { title: 'Lake Kivu', subtitle: 'A gentler rhythm', text: 'Lake shores, quiet islands and a little time to breathe. Ask us to weave Kivu into your itinerary.', image: 'lake-kivu.webp', alt: 'Green islands and blue water on Lake Kivu', slug: 'best-of-rwanda', tag: 'LAKE & RELAXATION' },
+  { title: 'Nyungwe', subtitle: 'Beneath the canopy', text: 'Rainforest trails and green horizons. Find your own way beneath the canopy.', image: 'nyungwe-canopy.webp', alt: 'Visitors on the canopy walkway in Nyungwe forest', slug: 'nyungwe-adventure', tag: 'RAINFOREST & DISCOVERY' },
+  { title: 'Lake Kivu', subtitle: 'A gentler rhythm', text: 'Lake shores, quiet islands and a little time to breathe. Explore the experiences along Kivu’s shores.', image: 'lake-kivu.webp', alt: 'Green islands and blue water on Lake Kivu', slug: 'best-of-lake-kivu', tag: 'LAKE & RELAXATION' },
 ];
 
 export default function Page() {
