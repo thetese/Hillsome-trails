@@ -825,3 +825,66 @@ button:disabled { opacity: .6; cursor: not-allowed; }
   .discovery-card { min-height: 245px; }
 }
 @media (prefers-reduced-motion: reduce) { .discovery-card img { transition: none; } }
+
+/* A visual invitation to Rwanda; itinerary listings belong to the catalogue. */
+.home-welcome { display: grid; grid-template-columns: 1.05fr 1fr; gap: 8%; padding: 85px 7%; background: #eeeee4; align-items: center; }
+.home-welcome-photos { position: relative; min-height: 570px; }
+.home-welcome-landscape { position: absolute; left: 0; top: 0; width: 84%; height: 440px; }
+.home-welcome-landscape img { object-position: 45% center; }
+.home-welcome-detail { position: absolute; right: 0; bottom: 42px; width: 53%; height: 250px; border: 8px solid #eeeee4; }
+.home-welcome-photos .image-caption { left: 0; bottom: 0; color: var(--forest); font-size: 10px; }
+.home-welcome-copy h2 { font-size: clamp(40px, 4vw, 58px); }
+.home-welcome-copy p { max-width: 520px; }
+.home-welcome-copy ul { list-style: none; padding: 0; margin: 28px 0; }
+.home-welcome-copy li { display: flex; align-items: start; gap: 12px; font-size: 15px; margin-bottom: 13px; }
+.home-welcome-copy li svg { margin-top: 4px; }
+.home-moments { background: var(--deep); color: var(--cream); }
+.home-moments-heading { text-align: center; padding-top: 72px; padding-bottom: 45px; }
+.home-moments-heading .eyebrow { color: var(--gold); }
+.home-moments-heading p { color: #dbe3d8; margin-bottom: 0; }
+.home-moment-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); }
+.home-moment { position: relative; min-height: 570px; overflow: hidden; border-right: 1px solid #ffffff45; }
+.home-moment:last-child { border-right: 0; }
+.home-moment::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, #09271ef5, #09271e10 90%); }
+.home-moment img { transition: transform .6s; }
+.home-moment:hover img { transform: scale(1.025); }
+.home-moment > div { position: absolute; z-index: 1; left: 9%; right: 9%; bottom: 38px; }
+.home-moment h3 { font-size: 43px; margin-bottom: 18px; }
+.home-moment p { color: #f0f2e9; font-size: 16px; }
+.home-moment span { display: inline-flex; gap: 14px; align-items: center; font-size: 15px; border-bottom: 1px solid #ffffff75; padding-bottom: 8px; }
+.home-community { display: grid; grid-template-columns: 1fr 1fr; background: var(--sand); }
+.home-community-photo { position: relative; min-height: 560px; }
+.home-community-copy { padding: 70px 14%; align-self: center; }
+.home-community-copy h2 { font-size: clamp(40px, 4vw, 58px); }
+.home-community-copy small { display: block; color: var(--muted); font-size: 12px; margin-top: 24px; }
+@media (max-width:1000px) {
+  .home-welcome { gap: 5%; }
+  .home-welcome-photos { min-height: 540px; }
+  .home-welcome-landscape { height: 410px; }
+  .home-moment { min-height: 540px; }
+  .home-moment h3 { font-size: 35px; }
+  .home-community-copy { padding: 55px 10%; }
+}
+@media (max-width:700px) {
+  .home-welcome { grid-template-columns: 1fr; gap: 25px; padding: 45px 7% 55px; }
+  .home-welcome-photos { min-height: 410px; }
+  .home-welcome-landscape { height: 320px; }
+  .home-welcome-detail { height: 185px; bottom: 36px; border-width: 6px; }
+  .home-welcome-copy h2 { font-size: 43px; }
+  .home-welcome-copy li { font-size: 16px; }
+  .home-moments-heading { padding: 54px 7% 38px; }
+  .home-moment-grid { grid-template-columns: 1fr; }
+  .home-moment { min-height: 470px; border-right: 0; border-bottom: 1px solid #ffffff45; }
+  .home-moment > div { left: 7%; right: 7%; bottom: 32px; }
+  .home-moment h3 { font-size: 42px; }
+  .home-community { grid-template-columns: 1fr; }
+  .home-community-photo { min-height: 330px; }
+  .home-community-copy { padding: 42px 7% 54px; }
+}
+@media (max-width:380px) {
+  .home-welcome-photos { min-height: 350px; }
+  .home-welcome-landscape { height: 275px; }
+  .home-welcome-detail { height: 160px; }
+  .home-welcome-copy h2, .home-community-copy h2 { font-size: 38px; }
+}
+@media (prefers-reduced-motion:reduce) { .home-moment img { transition: none; } }
