@@ -18,12 +18,26 @@ export function TravellerReviews() {
   const [reducedMotion, setReducedMotion] = useState(false);
   const [inView, setInView] = useState(false);
   const [documentVisible, setDocumentVisible] = useState(true);
+  const [viewportHeight, setViewportHeight] = useState<number>();
   const carousel = useRef<HTMLDivElement>(null);
-  const touchStart = useRef<number | null>(null);
+  const track = useRef<HTMLDivElement>(null);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
   const pageCount = Math.ceil(travellerReviews.length / cardsPerPage);
   const currentPage = page % pageCount;
   const rotating = playing && !hovered && !reducedMotion && inView && documentVisible;
   const pages = Array.from({ length: pageCount }, (_, index) => travellerReviews.slice(index * cardsPerPage, (index + 1) * cardsPerPage));
+  const firstDot = Math.max(0, Math.min(currentPage - 2, pageCount - 5));
+  const visibleDots = pages.slice(firstDot, firstDot + 5);
+
+  useEffect(() => {
+    const activePage = track.current?.children[page];
+    if (!(activePage instanceof HTMLElement)) return;
+    const measure = () => setViewportHeight(Math.ceil(activePage.getBoundingClientRect().height));
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(activePage);
+    return () => observer.disconnect();
+  }, [page, cardsPerPage, language]);
 
   useEffect(() => {
     const phone = window.matchMedia('(max-width: 700px)');
@@ -85,8 +99,9 @@ export function TravellerReviews() {
       onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}
       onFocusCapture={(event: React.FocusEvent<HTMLElement>) => { if (!(event.target instanceof Element && event.target.closest('[data-rotation-control]'))) setPlaying(false); }}
       onKeyDown={(event: React.KeyboardEvent<HTMLElement>) => { if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') { event.preventDefault(); navigate(currentPage + (event.key === 'ArrowRight' ? 1 : -1)); } }}
-      onTouchStart={(event: React.TouchEvent<HTMLElement>) => { touchStart.current = event.touches[0].clientX; setPlaying(false); }}
-      onTouchEnd={(event: React.TouchEvent<HTMLElement>) => { const start = touchStart.current; touchStart.current = null; if (start !== null && Math.abs(start - event.changedTouches[0].clientX) > 40) navigate(currentPage + (start > event.changedTouches[0].clientX ? 1 : -1)); }}>
+      onTouchStart={(event: React.TouchEvent<HTMLElement>) => { touchStart.current = { x: event.touches[0].clientX, y: event.touches[0].clientY }; }}
+      onTouchCancel={() => { touchStart.current = null; }}
+      onTouchEnd={(event: React.TouchEvent<HTMLElement>) => { const start = touchStart.current; touchStart.current = null; if (!start) return; const dx = start.x - event.changedTouches[0].clientX; const dy = start.y - event.changedTouches[0].clientY; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) navigate(currentPage + (dx > 0 ? 1 : -1)); }}>
       <div className="review-carousel-toolbar">
         <span className="review-page-count" aria-live={playing ? 'off' : 'polite'}>{<Text>{currentPage + 1}</Text>}<Text>{" / "}</Text>{<Text>{pageCount}</Text>}<span><Text>{" · "}</Text>{<Text>{travellerReviews.length}</Text>}<Text>{" traveller stories"}</Text></span></span>
         <div className="review-carousel-buttons">
@@ -95,8 +110,8 @@ export function TravellerReviews() {
           <LocalizedTag as="button" type="button" aria-label="Next reviews" onClick={() => navigate(currentPage + 1)}><ArrowRight size={19} /></LocalizedTag>
         </div>
       </div>
-      <div className="review-carousel-viewport" id="review-slides" aria-live={rotating ? 'off' : 'polite'}>
-        <div className={`review-carousel-track${instant || reducedMotion ? ' instant' : ''}`} style={{ transform: `translateX(-${page * 100}%)` }}
+      <div className="review-carousel-viewport" id="review-slides" aria-live={rotating ? 'off' : 'polite'} style={{ height: viewportHeight }}>
+        <div ref={track} className={`review-carousel-track${instant || reducedMotion ? ' instant' : ''}`} style={{ transform: `translateX(-${page * 100}%)` }}
           onTransitionEnd={event => { if (event.target === event.currentTarget && page === pageCount) { setInstant(true); setPage(0); } }}>
           {<Text>{[...pages, pages[0]].map((reviews, index) => <LocalizedTag as="div" className="review-carousel-page" key={index} role="group" aria-roledescription="slide" aria-label={`${index % pageCount + 1} of ${pageCount}`} aria-hidden={index !== page} inert={index !== page} style={{ gridTemplateColumns: `repeat(${cardsPerPage}, minmax(0, 1fr))` }}>
             {<Text>{reviews.map(review => <figure className="traveller-review" key={`${review.platform}-${review.author}`}>
@@ -109,7 +124,7 @@ export function TravellerReviews() {
         </div>
       </div>
       <LocalizedTag as="div" className="review-carousel-dots" aria-label="Choose review slide">
-        {<Text>{pages.map((_, index) => <LocalizedTag as="button" key={index} type="button" aria-label={`Show review slide ${index + 1}`} aria-current={index === currentPage ? 'true' : undefined} onClick={() => navigate(index)}><span /></LocalizedTag>)}</Text>}
+        {visibleDots.map((_, offset) => { const index = firstDot + offset; return <LocalizedTag as="button" key={index} type="button" aria-label={`Show review slide ${index + 1}`} aria-current={index === currentPage ? 'true' : undefined} onClick={() => navigate(index)}><span /></LocalizedTag>; })}
       </LocalizedTag>
     </LocalizedTag>
     <div className="review-source-links">

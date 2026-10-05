@@ -598,8 +598,8 @@ label small { font-size: 12px; }
 #reviews { scroll-margin-top: 115px; }
 .traveller-review { display: flex; flex-direction: column; margin: 0; padding: 22px; background: white; border: 1px solid var(--line); }
 .review-platform { font-size: 13px; color: var(--forest); letter-spacing: .04em; }
-.traveller-review blockquote { font-family: var(--font-serif), Georgia, serif; font-size: 22px; line-height: 1.35; margin: 18px 0 20px; }
-.traveller-review figcaption { margin-top: auto; display: grid; gap: 4px; font-size: 13px; }
+.traveller-review blockquote { font-family: var(--font-serif), Georgia, serif; font-size: 20px; line-height: 1.4; margin: 16px 0 18px; }
+.traveller-review figcaption { margin-top: 0; display: grid; gap: 4px; font-size: 13px; }
 .traveller-review time { color: var(--muted); font-size: 13px; }
 .traveller-review .text-link { font-size: 13px; align-self: start; margin-top: 14px; }
 .review-source-links { display: flex; flex-wrap: wrap; gap: 18px 30px; margin-top: 30px; }
@@ -614,22 +614,22 @@ label small { font-size: 12px; }
 .review-carousel-buttons button:disabled { cursor: default; color: var(--muted); }
 .review-carousel button:focus-visible { outline: 2px solid var(--forest); outline-offset: 4px; }
 .review-carousel-viewport { overflow: hidden; touch-action: pan-y; }
-.review-carousel-track { display: flex; transition: transform 650ms cubic-bezier(.22, .61, .36, 1); }
+.review-carousel-track { display: flex; align-items: flex-start; transition: transform 650ms cubic-bezier(.22, .61, .36, 1); }
 .review-carousel-track.instant { transition: none; }
 .review-carousel-page { flex: 0 0 100%; min-width: 0; display: grid; gap: 24px; }
-.review-carousel .traveller-review { min-height: 260px; }
+.review-carousel .traveller-review { min-height: 0; }
 .review-platform { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .review-platform-logo { display: block; object-fit: contain; object-position: left center; flex-shrink: 0; }
 .review-platform-logo.google { width: 74px; height: 25px; }
 .review-platform-logo.tripadvisor { width: 118px; height: 25px; }
 .review-platform > span { font-size: 11px; color: var(--muted); letter-spacing: 0; }
-.review-summary { font-family: var(--font-serif), Georgia, serif; font-size: 22px; line-height: 1.35; color: var(--ink); margin: 18px 0 20px; }
-.review-carousel-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 0; margin-top: 20px; }
-.review-carousel-dots button { display: grid; place-items: center; width: 36px; height: 44px; padding: 0; border: 0; background: transparent; cursor: pointer; }
-.review-carousel-dots button > span { width: 7px; height: 7px; border-radius: 50%; background: #a2aba2; transition: width .2s, background .2s; }
+.review-summary { font-family: var(--font-serif), Georgia, serif; font-size: 20px; line-height: 1.4; color: var(--ink); margin: 16px 0 18px; }
+.review-carousel-dots { display: flex; flex-wrap: nowrap; justify-content: center; gap: 0; margin-top: 20px; }
+.review-carousel-dots button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.review-carousel-dots button > span { width: 6px; height: 6px; border-radius: 50%; background: #a2aba2; transition: width .2s, background .2s; }
 .review-carousel-dots button[aria-current] > span { width: 22px; border-radius: 5px; background: var(--forest); }
 @media (max-width: 1000px) { .review-carousel-page { gap: 20px; } .traveller-review { padding: 22px; } }
-@media (max-width: 700px) { .review-page-count > span { display: block; font-size: 12px; margin-top: 5px; } .review-carousel-toolbar { gap: 12px; } .review-carousel .traveller-review { min-height: 260px; } }
+@media (max-width: 700px) { .review-page-count > span { display: block; font-size: 12px; margin-top: 5px; } .review-carousel-toolbar { gap: 12px; } .review-carousel .traveller-review { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .review-carousel-track, .review-carousel-dots button > span { transition: none; } }
 
 /* Enquiry operations and complete public guidance. */
@@ -890,3 +890,41 @@ button:disabled { opacity: .6; cursor: not-allowed; }
   .home-welcome-copy h2, .home-community-copy h2 { font-size: 38px; }
 }
 @media (prefers-reduced-motion:reduce) { .home-moment img { transition: none; } }
+
+/* Compact review cards and footer, especially on phones. */
+.footer-grid .footer-social { display: inline-flex; align-items: center; gap: 8px; }
+.footer-bottom { align-items: center; flex-wrap: wrap; gap: 12px 24px; }
+.footer-bottom > span { max-width: none; }
+@media (max-width: 700px) {
+  .traveller-reviews { padding-top: 40px; padding-bottom: 40px; }
+  .traveller-reviews .section-heading { gap: 18px; margin-bottom: 24px; }
+  .review-carousel-toolbar { gap: 12px; margin-bottom: 16px; }
+  .review-page-count { white-space: nowrap; font-size: 15px; }
+  .review-page-count > span { display: none; }
+  .review-carousel-buttons button { width: 44px; padding: 8px; }
+  .review-carousel-buttons button:first-child { padding-inline: 8px; }
+  .review-carousel-buttons button:first-child > span { display: none; }
+  .review-carousel .traveller-review { padding: 18px; }
+  .traveller-review blockquote, .review-summary { font-size: 20px; line-height: 1.4; margin: 16px 0; }
+  .traveller-review figcaption { font-size: 14px; gap: 3px; }
+  .traveller-review .text-link { font-size: 14px; margin-top: 14px; }
+  .review-carousel-dots { margin-top: 8px; }
+  .review-source-links { gap: 12px; margin-top: 16px; }
+  .review-source-links .text-link { font-size: 14px; }
+  .review-source-links .review-platform-logo.google { width: 60px; height: 22px; }
+  .review-source-links .review-platform-logo.tripadvisor { width: 92px; height: 22px; }
+  footer { padding: 34px 7% 24px; }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 24px; }
+  .footer-intro, .footer-contact { grid-column: 1 / -1; }
+  .footer-intro { order: 0; }
+  .footer-contact { order: 1; }
+  .footer-links { order: 2; }
+  .footer-help { order: 3; }
+  .footer-grid h4 { margin: 0 0 10px; font-size: 15px; }
+  .footer-grid p { font-size: 14px; line-height: 1.5; margin: 8px 0 0; }
+  .footer-grid a { font-size: 14px; line-height: 1.5; margin-bottom: 0; padding: 10px 0; }
+  .footer-contact { display: flex; flex-wrap: wrap; column-gap: 24px; align-items: center; }
+  .footer-contact h4 { flex-basis: 100%; margin-bottom: 2px; }
+  .footer-contact > span { flex-basis: 100%; margin: 0; font-size: 14px; }
+  .footer-bottom { margin-top: 24px; padding-top: 16px; flex-direction: column; align-items: flex-start; gap: 8px; font-size: 12px; line-height: 1.5; }
+}
