@@ -10,13 +10,13 @@ import { getLanguagePreference } from '@/lib/i18n/server';
 
 export async function generateMetadata() {
   const { language } = await getLanguagePreference();
-  return localizeMetadata({ title: 'Our services', description: 'Private Rwanda journeys, local guiding, transport, stays, park planning and inclusive travel with Hillsome Trails.' }, language);
+  return localizeMetadata({ title: 'Rwanda Gorilla Trekking, Safaris & Hotels', description: 'Plan Rwanda gorilla trekking, Akagera Big Five safaris, lodges and hotels, private guides and airport transfers with Hillsome Trails, your local team in Kigali.' }, language);
 }
 
 export default function ServicesPage() {
   return <>
     <section className="editorial-intro services-intro">
-      <div className="editorial-copy"><span className="eyebrow"><Text>WHAT WE OFFER</Text></span><h1><Text>Your Rwanda.</Text><br /><em><Text>Our local care.</Text></em></h1><p><Text>From your first idea to the final details, our local team helps you plan a personal Rwanda experience with confidence.</Text></p><a href="#services" className="text-link"><Text>Get to know our services</Text><ArrowUpRight size={18} /></a></div>
+      <div className="editorial-copy"><span className="eyebrow"><Text>WHAT WE OFFER</Text></span><h1><Text>Rwanda travel services.</Text><br /><em><Text>Planned with local care.</Text></em></h1><p><Text>From gorilla trekking and Big Five safaris to lodges, hotels and airport transfers, our Kigali-based team helps you plan your Rwanda holiday with confidence.</Text></p><a href="#services" className="text-link"><Text>Get to know our services</Text><ArrowUpRight size={18} /></a></div>
       <div className="editorial-photo"><Image src="/images/rwanda-hills.webp" alt="A road leading towards Rwanda’s volcanic mountains" fill priority sizes="(max-width:700px) 100vw, 50vw" /><span className="image-caption"><Text>LOCALLY ROOTED. PERSONALLY CRAFTED.</Text></span></div>
     </section>
     <ServiceOverview full />
@@ -24,7 +24,7 @@ export default function ServicesPage() {
       <div className="section-heading"><div><span className="eyebrow"><Text>LET’S BUILD IT TOGETHER</Text></span><h2><Text>A conversation first.</Text><br /><em><Text>A journey that fits.</Text></em></h2></div><p><Text>You can start with a destination, an experience or simply a question. We will help you work out the next step.</Text></p></div>
       <ol className="service-process-grid">
         <li><span>01</span><h3><Text>Tell us what matters</Text></h3><p><Text>Share your interests, dates, group, preferred comfort and any access needs.</Text></p></li>
-        <li><span>02</span><h3><Text>Shape the details together</Text></h3><p><Text>Discuss your route, daily pace, guides, transport, stays and park experiences.</Text></p></li>
+        <li><span>02</span><h3><Text>Shape the details together</Text></h3><p><Text>Discuss your Rwanda tour, daily pace, private guides, airport transfers, lodges and hotels, gorilla trekking permits and safari activities.</Text></p></li>
         <li><span>03</span><h3><Text>Review before confirming</Text></h3><p><Text>Receive a personal proposal with clear inclusions and the steps needed to confirm your arrangements.</Text></p></li>
       </ol><Link className="text-link" href="/rwanda"><Text>Get to know Rwanda first</Text><ArrowUpRight size={18} /></Link>
     </section>

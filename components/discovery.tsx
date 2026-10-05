@@ -10,8 +10,8 @@ const icons = { compass: Compass, car: CarFront, leaf: Leaf, heart: Heart, bed: 
 export function ServiceOverview({ full = false }: { full?: boolean }) {
   return <section className={`section service-overview ${full ? 'service-overview-full' : ''}`} id="services">
     <div className="section-heading">
-      <div><span className="eyebrow"><Text>OUR SERVICES</Text></span><h2><Text>More than an itinerary.</Text><br /><em><Text>A journey, taken care of.</Text></em></h2></div>
-      <div><p><Text>We help you discover Rwanda, then bring the people, places and practical details together around you.</Text></p>{!full && <Link href="/services" className="text-link"><Text>Discover what we offer</Text><ArrowUpRight size={18} /></Link>}</div>
+      <div><span className="eyebrow"><Text>OUR SERVICES</Text></span><h2><Text>Trekking. Safaris. Stays.</Text><br /><em><Text>Every detail, taken care of.</Text></em></h2></div>
+      <div><p><Text>Explore Rwanda with gorilla trekking, Big Five safaris, cultural tours and lodges or hotels arranged around your interests.</Text></p>{!full && <Link href="/services" className="text-link"><Text>Discover what we offer</Text><ArrowUpRight size={18} /></Link>}</div>
     </div>
     <div className="service-grid">{services.map(service => {
       const Icon = icons[service.icon as keyof typeof icons];

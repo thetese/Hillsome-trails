@@ -8,7 +8,7 @@ import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { CTA } from '@/components/ui';
 
-export async function generateMetadata() { const {language} = await getLanguagePreference(); return localizeMetadata({ title: 'Discover Rwanda', description: 'Explore Rwanda’s volcanic mountains, savannah, rainforest, Kigali and the shores of Lake Kivu.' },language); }
+export async function generateMetadata() { const {language} = await getLanguagePreference(); return localizeMetadata({ title: 'Rwanda Destinations: Gorillas, Safari & Lake Kivu', description: 'Discover Rwanda gorilla trekking in Volcanoes, Big Five safaris in Akagera, Nyungwe chimpanzee trekking, Lake Kivu boat tours and Kigali cultural experiences.' },language); }
 export default function Page() {
   return <>
     <section className="editorial-intro discovery-intro"><div className="editorial-copy"><span className="eyebrow"><Text>{"THE LAND OF A THOUSAND HILLS"}</Text></span><h1><Text>{"One country."}</Text><br /><Text>{"So many "}</Text><em><Text>{"worlds."}</Text></em></h1><p><Text>{"Follow the landscape from volcanic mountains to open savannah, rainforest and quiet lake shores."}</Text></p><a className="text-link" href="#destinations"><Text>{"Find a place that moves you "}</Text><ArrowUpRight size={18} /></a></div><div className="editorial-photo"><Image src="/images/kivu-shore.webp" alt="An island surrounded by the calm waters of Lake Kivu" fill priority sizes="(max-width:700px) 100vw, 50vw" /><span className="image-caption"><Text>{"LAKE KIVU, RWANDA"}</Text></span></div></section>

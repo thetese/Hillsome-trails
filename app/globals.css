@@ -837,7 +837,9 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 .home-welcome-copy p { max-width: 520px; }
 .home-welcome-copy ul { list-style: none; padding: 0; margin: 28px 0; }
 .home-welcome-copy li { display: flex; align-items: start; gap: 12px; font-size: 15px; margin-bottom: 13px; }
-.home-welcome-copy li svg { margin-top: 4px; }
+.home-welcome-copy li svg { margin-top: 4px; flex-shrink: 0; }
+.home-welcome-copy li a { text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.home-welcome-copy li a:hover, .home-welcome-copy li a:focus-visible { text-decoration-line: underline; }
 .home-moments { background: var(--deep); color: var(--cream); }
 .home-moments-heading { text-align: center; padding-top: 72px; padding-bottom: 45px; }
 .home-moments-heading .eyebrow { color: var(--gold); }

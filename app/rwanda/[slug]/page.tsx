@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const destination = destinationFor(slug);
   const { language } = await getLanguagePreference();
-  return localizeMetadata({ title: destination?.name ?? 'Destination not found', description: destination?.summary }, language);
+  return localizeMetadata({ title: destination?.seoTitle ?? 'Destination not found', description: destination?.summary }, language);
 }
 
 export default async function DestinationPage({ params }: { params: Promise<{ slug: string }> }) {
