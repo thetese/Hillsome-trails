@@ -10,7 +10,7 @@ import { getLanguagePreference } from '@/lib/i18n/server';
 
 export async function generateMetadata() {
   const { language } = await getLanguagePreference();
-  return localizeMetadata({ title: 'Rwanda Gorilla Trekking, Safaris & Hotels', description: 'Plan Rwanda gorilla trekking, Akagera Big Five safaris, lodges and hotels, private guides and airport transfers with Hillsome Trails, your local team in Kigali.' }, language);
+  return localizeMetadata({ title: 'Rwanda Gorilla Trekking, Safaris & Hotels', description: 'Plan Rwanda gorilla trekking, Akagera Big Five safaris, lodges and hotels, private guides and airport transfers with Hillsome Trails, your local team in Kigali.' }, language,'/services');
 }
 
 export default function ServicesPage() {
@@ -34,6 +34,6 @@ export default function ServicesPage() {
       { question: 'Can I request accessible arrangements?', answer: 'Share mobility, sensory or communication requirements early. The team will discuss suitable transport, accommodation, pacing and support, and confirm what is possible for your chosen activities.' },
       { question: 'Does sending an enquiry confirm a booking?', answer: 'An enquiry begins a conversation. The team checks availability and sends the agreed proposal and confirmation steps before a booking is confirmed.' },
     ]} /></section>
-    <CTA />
+    <section className="section centered"><h2><Text>Plan the budget as well as the route.</Text></h2><p><Text>Explore official permit and park fees, then ask for a complete quotation around your budget.</Text></p><Link className="button outline" href="/pricing"><Text>Budgets & park fees</Text><ArrowUpRight size={18}/></Link></section><CTA />
   </>;
 }

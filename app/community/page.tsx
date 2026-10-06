@@ -11,7 +11,7 @@ import { communityAreas } from '@/lib/community';
 import { communityProgrammes } from '@/lib/community-programmes';
 import { FAQ } from '@/components/faq';
 
-export async function generateMetadata() { const {language} = await getLanguagePreference(); return localizeMetadata({ title: 'Community & Giving — Seeds of Love', description: 'Explore educational discovery, school support, inclusive artisan livelihoods, young mothers’ empowerment and family food security. Find a thoughtful way to participate with Hillsome Trails.' },language); }
+export async function generateMetadata() { const {language} = await getLanguagePreference(); return localizeMetadata({ title: 'Community & Giving — Seeds of Love', description: 'Explore educational discovery, school support, inclusive artisan livelihoods, young mothers’ empowerment and family food security. Find a thoughtful way to participate with Hillsome Trails.' },language,'/community'); }
 const icons = { education: GraduationCap, people: Users, heart: Heart, leaf: Leaf };
 const ways = [
   { icon: Heart, title: 'As an individual', text: 'Choose a cause that matters to you. Ask about current needs and discuss support that fits your interests and circumstances.', focus: 'general', action: 'Explore ways to support' },

@@ -1,0 +1,10 @@
+'use client';
+import { useState } from 'react';
+import Link from 'next/link';
+import Image from '@/components/localized-image';
+import { ArrowUpRight } from 'lucide-react';
+import { destinations } from '@/lib/discovery';
+import outline from '@/lib/rwanda-map.json';
+import { useLanguage } from './language';
+const pins=[{slug:'volcanoes',x:230,y:136},{slug:'akagera',x:510,y:205},{slug:'nyungwe',x:160,y:367},{slug:'lake-kivu',x:183,y:263},{slug:'culture',x:286,y:333},{slug:'kigali',x:361,y:240}];
+export function RwandaMap(){const {t}=useLanguage();const [selected,setSelected]=useState('volcanoes');const destination=destinations.find(d=>d.slug===selected)!;return <section className="section map-section" id="map"><div className="section-heading"><div><span className="eyebrow">{t('FIND YOUR CORNER OF RWANDA')}</span><h2>{t('Six places. Endless possibilities.')}</h2></div><p>{t('Select a place to open its guide. Pins show approximate locations.')}</p></div><div className="map-layout"><div className="map-canvas"><svg viewBox="0 0 600 480" aria-hidden="true"><path d={outline.path}/><text x="310" y="160">RWANDA</text></svg>{pins.map(pin=><button key={pin.slug} className="map-pin" type="button" aria-pressed={pin.slug===selected} style={{left:`${pin.x/6}%`,top:`${pin.y/4.8}%`}} onClick={()=>setSelected(pin.slug)}><span/><b>{t(destinations.find(d=>d.slug===pin.slug)!.title)}</b></button>)}</div><article className="map-detail" aria-live="polite"><div className="map-photo"><Image src={`/images/${destination.image}`} alt={destination.imageAlt} fill sizes="(max-width:700px) 100vw, 40vw"/></div><div><span className="eyebrow">{t(destination.tag)}</span><h3>{t(destination.title)}</h3><p>{t(destination.summary)}</p><Link className="text-link" href={`/rwanda/${destination.slug}`}>{t('Open destination guide')}<ArrowUpRight size={17}/></Link></div></article></div><nav className="map-destination-links" aria-label={t('Destination guides')}>{destinations.map(d=><Link key={d.slug} href={`/rwanda/${d.slug}`}>{t(d.title)}</Link>)}</nav></section>;}

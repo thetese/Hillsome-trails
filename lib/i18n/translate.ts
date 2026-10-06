@@ -1,7 +1,8 @@
 import { messages } from './messages';
 import content from './content.json';
+import auditContent from './audit-content.json';
 import type { Language } from './language';
-const catalogue: Record<string, readonly string[]> = { ...content, ...messages };
+const catalogue: Record<string, readonly string[]> = { ...content, ...auditContent, ...messages };
 export function translate(text: string, language: Language): string {
   if (language === 'en') return text;
   const key = text.trim().replace(/\s+/g, ' ');

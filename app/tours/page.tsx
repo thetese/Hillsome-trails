@@ -10,7 +10,7 @@ import { CTA } from '@/components/ui';
 import { FAQ } from '@/components/faq';
 import { tours, tourSummary } from '@/lib/tours';
 
-export async function generateMetadata() { const {language} = await getLanguagePreference(); return localizeMetadata({ title: 'Our journeys', description: 'Find a private Rwanda journey: gorilla encounters, wildlife safaris, Kigali discoveries and longer adventures.' },language); }
+export async function generateMetadata() { const {language} = await getLanguagePreference(); return localizeMetadata({ title: 'Our journeys', description: 'Find a private Rwanda journey: gorilla encounters, wildlife safaris, Kigali discoveries and longer adventures.' },language,'/tours'); }
 
 export default async function Page({ searchParams }: { searchParams: Promise<{ collection?: string }> }) {
   const { collection } = await searchParams;

@@ -6,6 +6,7 @@ import { Text, useLanguage } from '@/components/language';
 
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from 'lucide-react';
+import { ReviewScore } from '@/components/travel-support';
 import { reviewSources, travellerReviews } from '@/lib/reviews';
 
 export function TravellerReviews() {
@@ -95,6 +96,7 @@ export function TravellerReviews() {
       <div><span className="eyebrow"><Text>{"STORIES FROM THE TRAIL"}</Text></span><h2 id="reviews-heading"><Text>{"Journeys remembered."}</Text><br /><em><Text>{"Stories shared."}</Text></em></h2></div>
       <p><Text>{"Excerpts and short summaries from "}</Text>{<Text>{travellerReviews.length}</Text>}<Text>{" traveller reviews. Read the full stories at their source."}</Text></p>
     </div>
+    <ReviewScore/>
     <LocalizedTag as="div" ref={carousel} className="review-carousel" role="region" aria-roledescription="carousel" aria-label="Traveller reviews"
       onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}
       onFocusCapture={(event: React.FocusEvent<HTMLElement>) => { if (!(event.target instanceof Element && event.target.closest('[data-rotation-control]'))) setPlaying(false); }}

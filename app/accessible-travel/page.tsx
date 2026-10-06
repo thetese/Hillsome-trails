@@ -9,7 +9,7 @@ import { tours } from '@/lib/tours';
 import { TourCard } from '@/components/ui';
 import { FAQ } from '@/components/faq';
 
-export async function generateMetadata() { const {language} = await getLanguagePreference(); return localizeMetadata({ title: 'Accessible travel', description: 'Explore four inclusive Rwanda sample programmes, with personal pacing, access arrangements and interpretation discussed before travel.' },language); }
+export async function generateMetadata() { const {language} = await getLanguagePreference(); return localizeMetadata({ title: 'Accessible travel', description: 'Explore four inclusive Rwanda sample programmes, with personal pacing, access arrangements and interpretation discussed before travel.' },language,'/accessible-travel'); }
 
 export default function AccessibleTravel() {
   return <>
