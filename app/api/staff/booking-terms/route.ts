@@ -1,0 +1,6 @@
+import {database,requireStaff,jsonBody,sameOrigin,rpc,errorResponse,ServiceError} from '@/lib/requests-server';import {validUUID,realDate,today} from '@/lib/booking-features';
+export async function GET(request:Request){try{await requireStaff();const id=new URL(request.url).searchParams.get('request');if(!validUUID(id))throw new ServiceError('Please select a request.',400);const rows=await database(`hillsome_booking_terms?request_id=eq.${id}&select=version,deposit,terms,due,accepted_version`);return Response.json(rows,{headers:{'Cache-Control':'no-store'}});}catch(e){return errorResponse(e);}}
+export async function POST(request:Request){try{sameOrigin(request);const staff=await requireStaff(),b=await jsonBody(request);
+ if(!validUUID(b.request_id)||typeof b.deposit!=='number'||!Number.isFinite(b.deposit)||b.deposit<=0||b.deposit>9999999999.99||typeof b.terms!=='string'||b.terms.trim().length<20||b.terms.length>6000||!realDate(b.due)||b.due<today()||(b.expected!==null&&!validUUID(b.expected)))throw new ServiceError('Please check the deposit, due date and booking terms.',400);
+ await rpc('hillsome_save_terms',{p_actor:staff.id,p_request:b.request_id,p_deposit:b.deposit,p_terms:b.terms.trim(),p_due:b.due,p_expected:b.expected});return Response.json({saved:true});
+}catch(e){return errorResponse(e);}}

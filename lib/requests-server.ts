@@ -20,6 +20,8 @@ export async function database<T>(path: string, options: RequestInit = {}): Prom
     const error = await response.json().catch(() => ({}));
     if (error.message === 'rate_limit') throw new ServiceError('Too many attempts. Please wait before trying again.', 429);
     if (error.message === 'request_conflict') throw new ServiceError('This request has changed. Refresh and try again.', 409);
+    const publicErrors:Record<string,[string,number]>={departure_full:['This departure no longer has enough capacity.',409],capacity_below_bookings:['Capacity cannot be less than confirmed travellers.',409],payment_in_progress:['A pending or paid deposit locks this quotation and its terms.',409],payment_not_ready:['The booking must be confirmed with current accepted terms before payment.',409],deposit_already_paid:['Your deposit has already been received.',409],payment_mismatch:['The verified payment does not match the agreed deposit.',400],invalid_terms:['Check the quotation, deposit and deadline.',400],newsletter_token_invalid:['This email link is invalid. Request a new one.',400],newsletter_token_expired:['This email link has expired. Request a new one.',400]};
+    if(publicErrors[error.message])throw new ServiceError(...publicErrors[error.message]);
     if (error.message === 'invalid_transition') throw new ServiceError('Check the status, quotation and availability confirmation.', 400);
     console.error('request_database_error', { status: response.status, code: error.code });
     throw new ServiceError('We could not complete this request. Please try again or contact the team.');

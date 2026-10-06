@@ -1108,3 +1108,29 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 .footer-resources summary { cursor:pointer; padding-block:5px; }
 .footer-resources a { margin-top:7px; }
 .footer-resources[open] { padding-bottom:10px; }
+
+/* Booking, subscription and discovery tools. */
+.availability-calendar{margin:22px 0;padding:18px;border:1px solid var(--line);background:var(--cream)}
+.calendar-toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;gap:12px}
+.calendar-nav{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);background:transparent;color:var(--forest);cursor:pointer}
+.calendar-week,.calendar-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.calendar-week span{text-align:center;font-size:12px;padding:8px 0;overflow:hidden}
+.calendar-days button{position:relative;min-width:0;min-height:44px;padding:8px 0;background:transparent;border:1px solid transparent;color:var(--forest);cursor:pointer}
+.calendar-days button.available{border-color:#b5c9b9}.calendar-days button.selected{background:var(--forest);color:white}.calendar-days button:disabled{opacity:.32;cursor:not-allowed}
+.calendar-days button span{position:absolute;width:5px;height:5px;bottom:4px;left:calc(50% - 2.5px);border-radius:50%;background:currentColor}
+.travel-tools,.platform-feeds,.social-feeds,.staff-departures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
+.travel-tools article,.platform-feeds article,.social-feeds article{padding:30px;border:1px solid var(--line);background:white;min-width:0}
+.travel-tools label,.staff-terms label,.staff-departures label,.newsletter label{display:flex;flex-direction:column;gap:8px;margin:18px 0}
+.travel-tools input,.travel-tools select,.staff-terms input,.staff-terms textarea,.staff-departures input,.staff-departures select,.newsletter input{width:100%;padding:13px 14px;border:1px solid var(--line);background:var(--cream);font:inherit;color:var(--forest);min-width:0}
+.travel-tools h2,.social-feeds h2,.platform-feeds h2{font-size:clamp(30px,3vw,44px);margin:18px 0}
+.travel-tools p,.social-feeds p,.platform-feeds p{line-height:1.65}
+.travel-tools output,.conversion-result strong{display:block;font-family:var(--font-serif),serif;font-size:38px;margin:20px 0 8px}.conversion-result small{display:block;margin-bottom:20px}
+.platform-feeds iframe{display:block;width:100%;height:510px;border:0;margin:24px 0}.social-feeds iframe{display:block;width:100%;max-width:340px;height:560px;border:0;margin:24px auto}
+.platform-feeds .text-link,.social-feeds .text-link{margin-top:22px}.platform-feeds .button,.social-feeds .button{margin-top:14px}
+.social-feeds>.fine-print{grid-column:1/-1}.live-review{padding:22px 0;border-bottom:1px solid var(--line)}.live-review>span{color:#b88524;display:block;margin:8px 0}.google-rating{margin-top:25px}.google-rating strong{font-size:28px}.google-rating small{display:block;margin:10px 0}
+.booking-actions,.staff-terms{margin:28px 0;padding:24px;background:var(--cream);border:1px solid var(--line)}.booking-actions .checkbox-label,.staff-terms .checkbox-label,.newsletter .checkbox-label,.staff-departures .checkbox-label{flex-direction:row;align-items:flex-start}.booking-actions .checkbox-label input,.newsletter .checkbox-label input,.staff-departures .checkbox-label input{width:18px;flex-shrink:0;margin-top:4px}
+.tourism-membership>a{display:flex;gap:35px;align-items:center;color:inherit;text-decoration:none;padding:28px;background:white;border:1px solid var(--line)}.tourism-membership img{object-fit:contain}.tourism-membership h3{font-size:28px;margin:8px 0}.tourism-membership p{margin:10px 0}
+@media(max-width:700px){.travel-tools,.platform-feeds,.social-feeds,.staff-departures{grid-template-columns:1fr;gap:20px}.travel-tools article,.platform-feeds article,.social-feeds article{padding:20px}.availability-calendar{padding:10px}.calendar-week{gap:0}.tourism-membership>a{flex-direction:column;align-items:flex-start;gap:16px}.booking-actions,.staff-terms{padding:18px}.platform-feeds iframe{height:530px}.social-feeds iframe{max-width:100%}}
+@media print{.availability-calendar,.platform-feeds,.social-feeds,.booking-actions,.newsletter{display:none}}
+
+.review-author{display:flex;align-items:center;gap:12px}.review-author img{border-radius:50%}

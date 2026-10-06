@@ -1,0 +1,510 @@
+{
+  "A little clarity.": [
+    "Un peu de clarté.",
+    "Amakuru afasha."
+  ],
+  "Before you travel.": [
+    "Avant votre voyage.",
+    "Mbere y’urugendo."
+  ],
+  "PRACTICAL TRAVEL TOOLS": [
+    "OUTILS PRATIQUES DE VOYAGE",
+    "IBIKORESHO BIFASHA MU NGENDO"
+  ],
+  "REFERENCE EXCHANGE RATES": [
+    "TAUX DE CHANGE INDICATIFS",
+    "IGIPIMO NGENDERWAHO CY’IVUNJISHA"
+  ],
+  "Convert your travel budget.": [
+    "Convertissez votre budget de voyage.",
+    "Vunja ingengo y’imari y’urugendo."
+  ],
+  "Compare currencies using dated reference rates. Your bank or payment provider may use a different rate and charge fees.": [
+    "Comparez les devises avec des taux de référence datés. Votre banque ou prestataire de paiement peut appliquer un autre taux et des frais.",
+    "Gereranya amafaranga ukoresheje ibipimo ngenderwaho bifite itariki. Banki cyangwa utanga serivisi yo kwishyura ashobora gukoresha ikindi gipimo no kwaka amafaranga ya serivisi."
+  ],
+  "Amount": [
+    "Montant",
+    "Amafaranga"
+  ],
+  "From currency": [
+    "Devise de départ",
+    "Amafaranga uvunjisha"
+  ],
+  "To currency": [
+    "Devise d’arrivée",
+    "Amafaranga wifuza"
+  ],
+  "Convert": [
+    "Convertir",
+    "Vunja"
+  ],
+  "Reference date": [
+    "Date de référence",
+    "Itariki y’igipimo"
+  ],
+  "Exchange-rate source": [
+    "Source des taux de change",
+    "Inkomoko y’ibipimo by’ivunjisha"
+  ],
+  "DISTANCE & WEATHER": [
+    "DISTANCE ET MÉTÉO",
+    "INTERA N’IKIRERE"
+  ],
+  "Make the numbers familiar.": [
+    "Des chiffres plus familiers.",
+    "Imibare yoroshye kumva."
+  ],
+  "Kilometres": [
+    "Kilomètres",
+    "Ibirometero"
+  ],
+  "miles": [
+    "miles",
+    "mayili"
+  ],
+  "Temperature in Celsius": [
+    "Température en Celsius",
+    "Ubushyuhe muri Celsius"
+  ],
+  "These tools help with planning; they do not change your quotation currency or predict the weather.": [
+    "Ces outils facilitent la préparation ; ils ne changent pas la devise de votre devis et ne prédisent pas la météo.",
+    "Ibi bikoresho bifasha gutegura urugendo; ntibihindura amafaranga ari mu nyandiko y’igiciro cyangwa ngo bihanure ikirere."
+  ],
+  "Choose a departure date": [
+    "Choisissez une date de départ",
+    "Hitamo itariki yo gutangira"
+  ],
+  "Previous month": [
+    "Mois précédent",
+    "Ukwezi gushize"
+  ],
+  "Next month": [
+    "Mois suivant",
+    "Ukwezi gukurikira"
+  ],
+  "Full / closed": [
+    "Complet / fermé",
+    "Huzuye / hafunze"
+  ],
+  "Published availability": [
+    "Disponibilité publiée",
+    "Imyanya yatangajwe"
+  ],
+  "Request this date": [
+    "Demander cette date",
+    "Saba iyi tariki"
+  ],
+  "Checking departure dates…": [
+    "Vérification des dates…",
+    "Turagenzura amatariki…"
+  ],
+  "Green dots show staff-published capacity for your group. Other dates can be requested; permits and suppliers still need confirmation.": [
+    "Les points verts indiquent la capacité publiée pour votre groupe. Les autres dates peuvent être demandées ; permis et prestataires restent à confirmer.",
+    "Utudomo tw’icyatsi twerekana imyanya yatangajwe yakira itsinda ryanyu. Andi matariki ashobora gusabwa; impushya n’abatanga serivisi biracyakeneye kwemezwa."
+  ],
+  "Availability could not be checked. You can still request a date.": [
+    "La disponibilité n’a pas pu être vérifiée. Vous pouvez toujours demander une date.",
+    "Ntitwashoboye kugenzura imyanya. Ushobora gusaba itariki."
+  ],
+  "MORE STORIES, OCCASIONALLY": [
+    "DES NOUVELLES, DE TEMPS EN TEMPS",
+    "AMAKURU RIMWE NA RIMWE"
+  ],
+  "Rwanda, in your inbox.": [
+    "Le Rwanda, dans votre boîte mail.",
+    "U Rwanda muri imeli yawe."
+  ],
+  "Travel ideas, new experiences and community news. Confirm your email to join; unsubscribe whenever you wish.": [
+    "Idées de voyage, nouvelles expériences et actualités communautaires. Confirmez votre e-mail pour vous inscrire ; désinscrivez-vous quand vous le souhaitez.",
+    "Ibitekerezo by’ingendo, ibikorwa bishya n’amakuru y’abaturage. Emeza imeli kugira ngo wiyandikishe; ushobora kubihagarika igihe ubishakiye."
+  ],
+  "Email address": [
+    "Adresse e-mail",
+    "Aderesi ya imeli"
+  ],
+  "I would like occasional travel updates from Hillsome Trails.": [
+    "Je souhaite recevoir occasionnellement des nouvelles de voyage de Hillsome Trails.",
+    "Ndifuza kubona amakuru y’ingendo ya Hillsome Trails rimwe na rimwe."
+  ],
+  "Subscribe to travel updates": [
+    "Recevoir les nouvelles de voyage",
+    "Iyandikishe ku makuru y’ingendo"
+  ],
+  "Online subscriptions are awaiting activation. You can request updates from the team by email.": [
+    "L’inscription en ligne attend son activation. Vous pouvez demander des nouvelles à l’équipe par e-mail.",
+    "Kwiyandikisha kuri uru rubuga biracyategereje gufungurwa. Ushobora gusaba ikipe amakuru kuri imeli."
+  ],
+  "Travel updates request": [
+    "Demande de nouvelles de voyage",
+    "Gusaba amakuru y’ingendo"
+  ],
+  "Please send me occasional Rwanda travel ideas and community news. I consent to receiving these emails and understand that I can unsubscribe by replying.": [
+    "Merci de m’envoyer occasionnellement des idées de voyage au Rwanda et des nouvelles communautaires. J’accepte ces e-mails et sais que je peux me désinscrire en répondant.",
+    "Munyohereze rimwe na rimwe ibitekerezo by’ingendo mu Rwanda n’amakuru y’abaturage. Nemeye izi meli kandi nzi ko nshobora kubihagarika mbasubije."
+  ],
+  "Request email updates": [
+    "Demander des nouvelles par e-mail",
+    "Saba amakuru kuri imeli"
+  ],
+  "Confirm your travel updates.": [
+    "Confirmez vos nouvelles de voyage.",
+    "Emeza amakuru y’ingendo."
+  ],
+  "Manage your travel updates.": [
+    "Gérez vos nouvelles de voyage.",
+    "Genzura amakuru y’ingendo wakira."
+  ],
+  "Confirm that you would like to receive occasional Rwanda travel ideas and community news.": [
+    "Confirmez que vous souhaitez recevoir occasionnellement des idées de voyage au Rwanda et des nouvelles communautaires.",
+    "Emeza ko wifuza kubona rimwe na rimwe ibitekerezo by’ingendo mu Rwanda n’amakuru y’abaturage."
+  ],
+  "You can stop receiving travel updates at any time.": [
+    "Vous pouvez arrêter de recevoir ces nouvelles à tout moment.",
+    "Ushobora guhagarika amakuru y’ingendo igihe cyose."
+  ],
+  "Confirm subscription": [
+    "Confirmer l’inscription",
+    "Emeza kwiyandikisha"
+  ],
+  "Unsubscribe": [
+    "Se désinscrire",
+    "Hagarika kwiyandikisha"
+  ],
+  "Open the private link from your email to update your subscription.": [
+    "Ouvrez le lien privé de votre e-mail pour modifier votre inscription.",
+    "Fungura ihuza ry’ibanga riri muri imeli kugira ngo uhindure kwiyandikisha."
+  ],
+  "Check your inbox for a confirmation email. If you already subscribe, you do not need to confirm again.": [
+    "Consultez votre boîte mail pour confirmer. Si vous êtes déjà inscrit, aucune nouvelle confirmation n’est nécessaire.",
+    "Reba muri imeli ubutumwa bwo kwemeza. Niba usanzwe wanditse, ntukeneye kongera kwemeza."
+  ],
+  "Your travel updates are confirmed.": [
+    "Votre inscription est confirmée.",
+    "Kwiyandikisha kwawe kwemejwe."
+  ],
+  "You have been unsubscribed.": [
+    "Vous avez été désinscrit.",
+    "Kwiyandikisha kwawe byahagaritswe."
+  ],
+  "Please try again.": [
+    "Veuillez réessayer.",
+    "Ongera ugerageze."
+  ],
+  "Your deposit & booking terms": [
+    "Votre acompte et vos conditions de réservation",
+    "Avansi n’amabwiriza yo gutumiza urugendo"
+  ],
+  "Payment due": [
+    "Échéance de paiement",
+    "Itariki ntarengwa yo kwishyura"
+  ],
+  "Deposit received.": [
+    "Acompte reçu.",
+    "Avansi yakiriwe."
+  ],
+  "I have reviewed and accept this quotation and its payment and cancellation terms.": [
+    "J’ai lu et j’accepte ce devis et ses conditions de paiement et d’annulation.",
+    "Nasomye kandi nemeye iyi nyandiko y’igiciro n’amabwiriza yayo yo kwishyura no guhagarika urugendo."
+  ],
+  "Accept quotation & terms": [
+    "Accepter le devis et les conditions",
+    "Emeza igiciro n’amabwiriza"
+  ],
+  "Opening secure checkout…": [
+    "Ouverture du paiement sécurisé…",
+    "Turafungura uburyo bwo kwishyura bwizewe…"
+  ],
+  "Pay agreed deposit": [
+    "Payer l’acompte convenu",
+    "Ishyura avansi mwumvikanyeho"
+  ],
+  "You have accepted this version of the booking terms.": [
+    "Vous avez accepté cette version des conditions de réservation.",
+    "Wemeye iyi nyandiko y’amabwiriza yo gutumiza urugendo."
+  ],
+  "The team must confirm supplier availability before your deposit checkout opens.": [
+    "L’équipe doit confirmer la disponibilité des prestataires avant d’ouvrir le paiement de l’acompte.",
+    "Ikipe igomba kwemeza ko abatanga serivisi bahari mbere y’uko ufungurirwa kwishyura avansi."
+  ],
+  "Online deposits are awaiting activation. Contact the team for your agreed payment method.": [
+    "Les acomptes en ligne attendent leur activation. Contactez l’équipe pour le moyen de paiement convenu.",
+    "Kwishyura avansi kuri uru rubuga biracyategereje gufungurwa. Vugana n’ikipe ku buryo bwo kwishyura mwumvikanyeho."
+  ],
+  "Check your payment.": [
+    "Vérifiez votre paiement.",
+    "Genzura ubwishyu bwawe."
+  ],
+  "A return from checkout is not proof of payment. Enter your private booking details to verify the transaction with the provider.": [
+    "Le retour du paiement ne prouve pas son succès. Saisissez vos codes privés de réservation pour vérifier la transaction auprès du prestataire.",
+    "Kugaruka nyuma yo kwishyura ntibyemeza ko ubwishyu bwakozwe. Shyiramo amakode yawe y’ibanga kugira ngo ugenzure ubwishyu ku mutanga serivisi."
+  ],
+  "Verify payment": [
+    "Vérifier le paiement",
+    "Genzura ubwishyu"
+  ],
+  "FROM PEOPLE WHO HAVE BEEN HERE": [
+    "PAR CEUX QUI ONT DÉCOUVERT LE RWANDA",
+    "ABASUYE U RWANDA"
+  ],
+  "In their words.": [
+    "Avec leurs mots.",
+    "Mu magambo yabo."
+  ],
+  "Traveller stories on Tripadvisor.": [
+    "Témoignages sur Tripadvisor.",
+    "Ibitekerezo by’abagenzi kuri Tripadvisor."
+  ],
+  "Open the existing review widget from Hillsome Trails. Its selection and scores follow the owner’s published feed.": [
+    "Ouvrez le widget d’avis existant de Hillsome Trails. Sa sélection et ses notes suivent le flux publié par le propriétaire.",
+    "Fungura igice cy’ibitekerezo bya Hillsome Trails. Ibitekerezo n’amanota bikurikiza amakuru yatangajwe na nyir’urubuga."
+  ],
+  "Tripadvisor traveller review widget": [
+    "Widget d’avis de voyageurs Tripadvisor",
+    "Igice cy’ibitekerezo by’abagenzi kuri Tripadvisor"
+  ],
+  "Load Tripadvisor widget": [
+    "Charger le widget Tripadvisor",
+    "Fungura ibitekerezo bya Tripadvisor"
+  ],
+  "Read current Tripadvisor reviews": [
+    "Lire les avis actuels sur Tripadvisor",
+    "Soma ibitekerezo biri kuri Tripadvisor"
+  ],
+  "Traveller stories on Google.": [
+    "Témoignages sur Google.",
+    "Ibitekerezo by’abagenzi kuri Google."
+  ],
+  "See current ratings and the most relevant reviews from the Google business listing.": [
+    "Consultez les notes actuelles et les avis les plus pertinents de la fiche Google.",
+    "Reba amanota n’ibitekerezo by’ingenzi ku rutonde rwa Google."
+  ],
+  "Load Google reviews": [
+    "Charger les avis Google",
+    "Fungura ibitekerezo bya Google"
+  ],
+  "Google reviews are not loading here right now. Open the listing for its current rating.": [
+    "Les avis Google ne se chargent pas ici pour le moment. Ouvrez la fiche pour sa note actuelle.",
+    "Ibitekerezo bya Google ntibiri gufunguka hano. Fungura urutonde kugira ngo urebe amanota ahari."
+  ],
+  "Most relevant reviews, supplied by Google. Original review language is retained.": [
+    "Avis les plus pertinents fournis par Google. La langue d’origine est conservée.",
+    "Ibitekerezo by’ingenzi bitangwa na Google. Ururimi byanditswemo ruragumana."
+  ],
+  "Read current Google reviews": [
+    "Lire les avis actuels sur Google",
+    "Soma ibitekerezo biri kuri Google"
+  ],
+  "reviews": [
+    "avis",
+    "ibitekerezo"
+  ],
+  "Google reviewer": [
+    "Auteur de l’avis Google",
+    "Uwanditse igitekerezo kuri Google"
+  ],
+  "FOLLOW OUR RWANDA STORIES": [
+    "SUIVEZ NOS RÉCITS DU RWANDA",
+    "KURIKIRA INKURU ZACU Z’U RWANDA"
+  ],
+  "A trail of moments.": [
+    "Un fil de moments.",
+    "Ibihe byiza by’urugendo."
+  ],
+  "Stay connected.": [
+    "Restons en contact.",
+    "Komeza kutubona."
+  ],
+  "Follow Rwanda journeys, wildlife encounters and moments from our local team.": [
+    "Suivez nos voyages au Rwanda, rencontres animalières et moments avec notre équipe locale.",
+    "Kurikira ingendo mu Rwanda, gusura inyamaswa n’ibihe by’ikipe yacu."
+  ],
+  "Read our latest public stories, photographs and videos on Facebook.": [
+    "Découvrez nos derniers récits, photos et vidéos publics sur Facebook.",
+    "Reba inkuru, amafoto n’amashusho duheruka gushyira kuri Facebook."
+  ],
+  "Hillsome Trails Instagram profile": [
+    "Profil Instagram de Hillsome Trails",
+    "Urubuga rwa Hillsome Trails kuri Instagram"
+  ],
+  "Hillsome Trails Facebook stories": [
+    "Actualités Facebook de Hillsome Trails",
+    "Inkuru za Hillsome Trails kuri Facebook"
+  ],
+  "Load Instagram profile": [
+    "Charger le profil Instagram",
+    "Fungura urubuga rwa Instagram"
+  ],
+  "Load Facebook stories": [
+    "Charger les actualités Facebook",
+    "Fungura inkuru za Facebook"
+  ],
+  "Open Hillsome Trails on Facebook": [
+    "Ouvrir Hillsome Trails sur Facebook",
+    "Fungura Hillsome Trails kuri Facebook"
+  ],
+  "Social embeds load only when you choose. The platforms may require sign-in or block an embed; the profile links remain available.": [
+    "Les contenus sociaux ne se chargent qu’à votre demande. Les plateformes peuvent exiger une connexion ou bloquer un contenu intégré ; les liens restent disponibles.",
+    "Amakuru y’imbuga nkoranyambaga afunguka iyo ubihisemo. Imbuga zishobora kugusaba kwinjira cyangwa zikabuza amakuru gufunguka hano; amahuza yazo aracyakora."
+  ],
+  "TOURISM MEMBERSHIP": [
+    "ADHÉSION TOURISTIQUE",
+    "UBUNYAMURYANGO MU BUKERARUGENDO"
+  ],
+  "Hillsome Trails is listed in the association’s public member directory.": [
+    "Hillsome Trails figure dans l’annuaire public des membres de l’association.",
+    "Hillsome Trails iri ku rutonde rusange rw’abanyamuryango b’ishyirahamwe."
+  ],
+  "View the member listing": [
+    "Voir la fiche du membre",
+    "Reba urutonde rw’umunyamuryango"
+  ],
+  "Email preferences": [
+    "Préférences e-mail",
+    "Ibyifuzo by’imeli"
+  ],
+  "Check your payment": [
+    "Vérifier votre paiement",
+    "Genzura ubwishyu bwawe"
+  ],
+  "Rwanda Travel Currency & Unit Converters": [
+    "Convertisseurs de devises et d’unités pour le Rwanda",
+    "Ibikoresho by’ivunjisha n’ibipimo by’ingendo mu Rwanda"
+  ],
+  "Convert travel budgets between USD, RWF, EUR and other currencies with dated reference rates, plus kilometres and Celsius.": [
+    "Convertissez votre budget entre USD, RWF, EUR et d’autres devises avec des taux datés, ainsi que kilomètres et Celsius.",
+    "Vunja ingengo y’imari hagati ya USD, RWF, EUR n’andi mafaranga ukoresheje ibipimo bifite itariki; hindura ibirometero na Celsius."
+  ],
+  "Hillsome Trails Reviews on Google & Tripadvisor": [
+    "Avis Hillsome Trails sur Google et Tripadvisor",
+    "Ibitekerezo bya Hillsome Trails kuri Google na Tripadvisor"
+  ],
+  "Read attributed traveller stories and open Hillsome Trails review feeds and original Google and Tripadvisor listings.": [
+    "Lisez les témoignages attribués et ouvrez les flux d’avis Hillsome Trails et les fiches Google et Tripadvisor.",
+    "Soma ibitekerezo by’abagenzi bifite abanditsi kandi ufungure ibitekerezo bya Hillsome Trails kuri Google na Tripadvisor."
+  ],
+  "Hillsome Trails Rwanda Stories, Photos & Social Updates": [
+    "Récits, photos et actualités sociales de Hillsome Trails au Rwanda",
+    "Inkuru, amafoto n’amakuru bya Hillsome Trails mu Rwanda"
+  ],
+  "Follow Hillsome Trails on its official Instagram and Facebook profiles, with public travel stories, photographs and videos.": [
+    "Suivez Hillsome Trails sur ses profils officiels Instagram et Facebook : récits de voyage, photos et vidéos publics.",
+    "Kurikira Hillsome Trails ku mbuga zayo za Instagram na Facebook; inkuru z’ingendo, amafoto n’amashusho rusange."
+  ],
+  "Exchange rates are temporarily unavailable.": [
+    "Les taux de change sont temporairement indisponibles.",
+    "Ibipimo by’ivunjisha ntibiboneka muri aka kanya."
+  ],
+  "Please enter your email and agree to receive updates.": [
+    "Saisissez votre e-mail et acceptez de recevoir des nouvelles.",
+    "Shyiramo imeli kandi wemere kubona amakuru."
+  ],
+  "Email updates are not yet enabled. Please request updates by email.": [
+    "Les nouvelles par e-mail ne sont pas encore activées. Faites la demande par e-mail.",
+    "Amakuru kuri imeli ntarafungurwa. Yisabe kuri imeli."
+  ],
+  "This email link is invalid. Please request a new one.": [
+    "Ce lien e-mail n’est pas valide. Demandez-en un nouveau.",
+    "Iri huza rya imeli ntirikora. Saba irishya."
+  ],
+  "We could not update your email preferences. Please try again.": [
+    "Vos préférences e-mail n’ont pas pu être mises à jour. Veuillez réessayer.",
+    "Ntitwashoboye guhindura ibyifuzo bya imeli. Ongera ugerageze."
+  ],
+  "Email updates are not yet available. Please contact the team.": [
+    "Les nouvelles par e-mail ne sont pas encore disponibles. Contactez l’équipe.",
+    "Amakuru kuri imeli ntaraboneka. Vugana n’ikipe."
+  ],
+  "Online deposits are not yet enabled. Contact the team for the agreed payment method.": [
+    "Les acomptes en ligne ne sont pas encore activés. Contactez l’équipe pour le paiement convenu.",
+    "Kwishyura avansi kuri uru rubuga ntibirafungurwa. Vugana n’ikipe ku buryo mwumvikanyeho."
+  ],
+  "Could not open secure checkout.": [
+    "Le paiement sécurisé n’a pas pu être ouvert.",
+    "Ntitwashoboye gufungura uburyo bwo kwishyura bwizewe."
+  ],
+  "The payment provider could not complete this step. Please try again or contact our team.": [
+    "Le prestataire de paiement n’a pas pu terminer cette étape. Réessayez ou contactez notre équipe.",
+    "Utanga serivisi yo kwishyura ntiyashoboye kurangiza iyi ntambwe. Ongera ugerageze cyangwa uvugane n’ikipe."
+  ],
+  "Travel updates and payments": [
+    "Nouvelles de voyage et paiements",
+    "Amakuru y’ingendo n’ubwishyu"
+  ],
+  "Review and social platforms": [
+    "Plateformes d’avis et réseaux sociaux",
+    "Imbuga z’ibitekerezo n’imbuga nkoranyambaga"
+  ],
+  "Last updated: 6 October 2026": [
+    "Dernière mise à jour : 6 octobre 2026",
+    "Byavuguruwe: 6 Ukwakira 2026"
+  ],
+  "Newsletter subscriptions require email confirmation. Resend delivers confirmation emails and stores confirmed subscriber details; each confirmation includes an unsubscribe link. Deposit checkout uses Flutterwave when enabled. Payment details are entered on the provider’s secure checkout, while Hillsome stores the transaction reference and verified payment status.": [
+    "L’inscription aux nouvelles nécessite une confirmation par e-mail. Resend envoie ces e-mails et conserve les coordonnées des abonnés confirmés ; chaque confirmation comprend un lien de désinscription. Les acomptes utilisent Flutterwave lorsqu’ils sont activés. Les données de paiement sont saisies sur le site sécurisé du prestataire ; Hillsome conserve la référence et le statut vérifié.",
+    "Kwiyandikisha ku makuru bisaba kwemeza kuri imeli. Resend yohereza imeli zo kwemeza kandi ibika amakuru y’abemeje; buri kwemeza harimo ihuza ryo kubihagarika. Avansi yishyurwa kuri Flutterwave iyo yafunguwe. Amakuru yo kwishyura yinjizwa ku rubuga rwizewe rw’umutanga serivisi; Hillsome ibika kode y’ubwishyu n’uko bwagenzuwe."
+  ],
+  "Google, Tripadvisor review widgets, Instagram and Facebook may receive your connection information when you load their content. Social and review embeds load after you choose; their providers have their own privacy and cookie practices. Currency conversion uses dated public reference rates without sending enquiry details.": [
+    "Google, les widgets d’avis Tripadvisor, Instagram et Facebook peuvent recevoir vos informations de connexion lorsque vous chargez leur contenu. Vous choisissez de charger ces contenus ; leurs prestataires ont leurs propres règles de confidentialité et cookies. Le convertisseur utilise des taux publics datés sans transmettre vos demandes.",
+    "Google, ibitekerezo bya Tripadvisor, Instagram na Facebook bishobora kwakira amakuru y’ihuzanzira ryawe iyo ufunguye amakuru yabyo. Amakuru afunguka iyo ubihisemo; abayatanga bafite amabwiriza yabo y’ibanga na cookies. Ivunjisha rikoresha ibipimo rusange bifite itariki ritohereje amakuru y’ubusabe bwawe."
+  ],
+  "Submitting an enquiry does not confirm a booking or collect payment. Where online deposits are enabled, secure checkout opens only after you accept your written quotation and terms and the team confirms availability. Payment is verified with the payment provider. Discuss travel insurance and cancellation cover with your chosen provider.": [
+    "Une demande ne confirme pas une réservation et ne prélève aucun paiement. Si les acomptes en ligne sont activés, le paiement sécurisé s’ouvre après votre acceptation du devis et des conditions et la confirmation des disponibilités par l’équipe. Le paiement est vérifié auprès du prestataire. Discutez des assurances voyage et annulation avec votre assureur.",
+    "Gutanga ubusabe ntibyemeza gutumiza urugendo cyangwa ngo bigusabe kwishyura. Iyo avansi zishyurwa kuri uru rubuga zafunguwe, kwishyura gufunguka umaze kwemera igiciro n’amabwiriza kandi ikipe yemeje imyanya. Ubwishyu bugenzurwa ku mutanga serivisi. Vugana n’utanga ubwishingizi ku rugendo no ku kuruhagarika."
+  ],
+  "Currency & unit converters": [
+    "Convertisseurs de devises et d’unités",
+    "Ibikoresho by’ivunjisha n’ibipimo"
+  ],
+  "Platform review feeds": [
+    "Flux d’avis des plateformes",
+    "Ibitekerezo byo ku mbuga"
+  ],
+  "Follow our Rwanda stories": [
+    "Suivre nos récits du Rwanda",
+    "Kurikira inkuru zacu z’u Rwanda"
+  ],
+  "Choose a supported currency.": [
+    "Choisissez une devise prise en charge.",
+    "Hitamo amafaranga yemerewe."
+  ],
+  "This departure no longer has enough capacity.": [
+    "Ce départ n’a plus assez de places.",
+    "Iyi tariki ntigifite imyanya ihagije."
+  ],
+  "The booking must be confirmed with current accepted terms before payment.": [
+    "La réservation et les conditions actuelles doivent être confirmées avant le paiement.",
+    "Urugendo n’amabwiriza yemejwe bigomba kubanza kwemezwa mbere yo kwishyura."
+  ],
+  "Your deposit has already been received.": [
+    "Votre acompte a déjà été reçu.",
+    "Avansi yawe yamaze kwakirwa."
+  ],
+  "The verified payment does not match the agreed deposit.": [
+    "Le paiement vérifié ne correspond pas à l’acompte convenu.",
+    "Ubwishyu bwagenzuwe ntibuhuye na avansi mwumvikanyeho."
+  ],
+  "This email link is invalid. Request a new one.": [
+    "Ce lien e-mail n’est pas valide. Demandez-en un nouveau.",
+    "Iri huza rya imeli ntirikora. Saba irishya."
+  ],
+  "This email link has expired. Request a new one.": [
+    "Ce lien e-mail a expiré. Demandez-en un nouveau.",
+    "Iri huza rya imeli ryarangiye. Saba irishya."
+  ],
+  "Please check payment status with the team.": [
+    "Veuillez vérifier le statut du paiement avec l’équipe.",
+    "Genzura uko ubwishyu buhagaze uvugana n’ikipe."
+  ],
+  "Payment does not match this booking.": [
+    "Le paiement ne correspond pas à cette réservation.",
+    "Ubwishyu ntibuhuye n’uru rugendo."
+  ],
+  "Payment is not yet verified.": [
+    "Le paiement n’est pas encore vérifié.",
+    "Ubwishyu ntiburagenzurwa."
+  ],
+  "The journeys.": [
+    "Les voyages.",
+    "Ingendo."
+  ]
+}

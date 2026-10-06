@@ -29,3 +29,5 @@ Tour content is paraphrased from the original published pages and the public inl
 ## Enquiry operations
 
 See [booking-backend.md](docs/booking-backend.md) for the database, staff setup, private tracking and quotation workflow. Run `npm run build` then `npm test` for the Postgres and API verification suite. Production submission is enabled only when server configuration is complete.
+
+Additional implemented features: a staff-published departure calendar with database capacity checks; versioned quote/terms acceptance and Flutterwave deposit verification; double-opt-in Resend newsletter preferences; optional current Google Places reviews; the original Tripadvisor widget; verified Facebook/Instagram profile embeds and RTTA membership attribution; currency and unit converters. See `docs/booking-backend.md` for activation requirements. Package rates are deliberately not populated. Credentials and the dedicated database are still required for live bookings, deposits and subscriptions.

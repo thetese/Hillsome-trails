@@ -3,6 +3,8 @@
 declare const Deno: { env: { get(name: string): string | undefined }; serve(handler: (request: Request) => Promise<Response>): void };
 const allowed: Record<string, string[]> = {
   hillsome_requests: ['GET'], hillsome_staff: ['GET'], hillsome_staff_sessions: ['GET','POST','DELETE'],
+  hillsome_departures:['GET'],hillsome_booking_terms:['GET'],hillsome_payments:['GET','PATCH'],hillsome_subscribers:['PATCH'],
+  'rpc/hillsome_departure_capacity':['POST'],'rpc/hillsome_save_departure':['POST'],'rpc/hillsome_save_terms':['POST'],'rpc/hillsome_accept_terms':['POST'],'rpc/hillsome_begin_payment':['POST'],'rpc/hillsome_settle_payment':['POST'],'rpc/hillsome_subscribe':['POST'],'rpc/hillsome_newsletter_action':['POST'],
   'rpc/hillsome_rate_limit': ['POST'], 'rpc/hillsome_submit_request': ['POST'], 'rpc/hillsome_update_request': ['POST'],
 };
 const digest = async (value: string) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value)))].map(b => b.toString(16).padStart(2,'0')).join('');
