@@ -1,0 +1,171 @@
+/* Shared type hierarchy. Screen rules preserve the itinerary's print sizes. */
+@media screen {
+  :root {
+    --type-display: clamp(44px, 2rem + 4vw, 86px);
+    --type-title: clamp(40px, 1.5rem + 3.5vw, 68px);
+    --type-section: clamp(30px, 1.25rem + 2vw, 46px);
+    --type-card: clamp(24px, 1.25rem + .65vw, 29px);
+    --type-body: 17px;
+    --type-detail: 14px;
+    --type-caption: 13px;
+  }
+
+  body { font-size: var(--type-body); line-height: 1.7; }
+  h1, h2, h3 {
+    letter-spacing: -.025em;
+    text-wrap: balance;
+    overflow-wrap: break-word;
+  }
+  h1 { font-size: var(--type-title); line-height: 1.15; }
+  h2 { font-size: var(--type-section); line-height: 1.22; }
+  h3 { font-size: var(--type-card); font-weight: 500; line-height: 1.3; letter-spacing: -.015em; }
+  h1 em, h2 em { font-weight: 400; }
+  p, li { overflow-wrap: break-word; }
+
+  /* Editorial headings use one scale across all page templates. */
+  .hero h1 { font-size: var(--type-display); line-height: 1.12; }
+  .page-intro h1, .tour-hero h1, .community-hero h1,
+  .destination-hero h1, .plan-intro h1, .utility-layout h1,
+  .staff-page h1, .policy-page h1 { font-size: var(--type-title); line-height: 1.15; }
+  .editorial-copy h1 { font-size: clamp(38px, 1rem + 3.5vw, 62px); line-height: 1.18; }
+  .section-heading h2, .home-welcome-copy h2, .home-community-copy h2,
+  .story-content h2, .community-teaser h2, .community-invitation h2,
+  .community-callout h2, .community-feature-copy h2, .catalogue-heading h2,
+  .cta h2 { font-size: var(--type-section); line-height: 1.22; }
+  .tour-detail h2, .resource-body h2, .contact-requests h2,
+  .travel-tools h2, .social-feeds h2, .platform-feeds h2,
+  .staff-detail h2, .park-budget h2 { font-size: clamp(28px, 1.25rem + 1.5vw, 38px); line-height: 1.25; }
+  .planner h2, .contact-grid h2, .booking-process h2, .policy-page h2,
+  .guide-grid h2, .status-result h2 { font-size: clamp(27px, 1.25rem + 1vw, 34px); line-height: 1.25; }
+  .card-copy h3, .service-card h3, .experience-card h3, .impact-card h3,
+  .values-grid h3, .community-way-grid h3, .community-care-panel h3,
+  .participation-steps h3, .service-process-grid h3, .tourism-membership h3,
+  .booking-card h3, .destination-planning h3, .destination-practical .note h3,
+  .price-grid h3 { font-size: var(--type-card); line-height: 1.3; }
+  .home-moment h3, .discovery-card h3, .destination-card h2,
+  .destination-card h3 { font-size: clamp(25px, 1.25rem + 1.25vw, 38px); line-height: 1.2; }
+  .booking-next h3 { font-size: 28px; line-height: 1.3; }
+  .booking-next.compact h3 { font-size: 24px; }
+  .community-feature-copy h3 {
+    font-family: var(--font-sans), Arial, sans-serif;
+    font-size: 15px; font-weight: 600; line-height: 1.5; letter-spacing: 0;
+  }
+  .community-photo-credits h2 { font-size: 26px; line-height: 1.3; }
+
+  /* Reading text stays comfortable without enlarging compact controls. */
+  .hero-content p, .editorial-copy p, .page-intro p, .plan-intro > p,
+  .story-content p, .home-welcome-copy p, .home-community-copy p,
+  .community-hero p, .destination-hero p,
+  .section-heading > div:last-child, .section-heading > p, .cta p {
+    font-size: var(--type-body); line-height: 1.7;
+  }
+  .hero-content p { max-width: 58ch; }
+  .page-intro p, .resource-body > p, .tour-detail > div > p { max-width: 65ch; }
+  .card-copy p, .service-card p, .service-card ul, .experience-card p,
+  .impact-card p, .values-grid p, .community-feature-copy p,
+  .community-feature-copy li, .community-way-grid p, .community-care-panel p,
+  .team-grid p, .home-welcome-copy li, .booking-card p,
+  .practical-info > p, .practical-info article p, .map-detail p,
+  .guide-grid p, .price-grid p, .park-budget aside p, .step-description {
+    font-size: 16px; line-height: 1.7;
+  }
+  .traveller-review blockquote, .review-summary {
+    font-size: 20px; font-weight: 400; line-height: 1.55; letter-spacing: -.01em;
+  }
+  .quote-section blockquote { font-size: clamp(26px, 1.25rem + 1.5vw, 38px); line-height: 1.45; }
+
+  /* Navigation, forms and helpful details share a clearer sans-serif rhythm. */
+  .eyebrow, .hero .eyebrow, .card-copy .eyebrow,
+  .discovery-card .eyebrow, .destination-card .eyebrow {
+    font-size: 12px; font-weight: 600; line-height: 1.6; letter-spacing: .11em;
+  }
+  .nav { font-size: 14px; line-height: 1.45; }
+  .button, .button.small, .nav .button, .booking-card .button,
+  .send-actions .button, .text-link, .hero-secondary {
+    font-size: 15px; font-weight: 500; line-height: 1.5; letter-spacing: 0;
+  }
+  .nav > a { text-wrap: balance; }
+  .nav .button { flex-shrink: 0; }
+  label, .duration-filter, .budget-fields label,
+  .contact-requests label:not(.checkbox-label) { font-size: 14px; line-height: 1.5; }
+  input, select, textarea { font-size: 16px; line-height: 1.5; }
+  .checkbox-label, .contact-requests .checkbox-label { font-size: 14px; line-height: 1.65; }
+  .mode-picker button { font-size: 15px; line-height: 1.5; }
+  .mode-picker small, label small, .selected-journey small,
+  .interest-picker legend small { font-size: 13px; line-height: 1.6; }
+  .interest-picker button { font-size: 14px; }
+  .planner-progress > li { font-size: 13px; line-height: 1.4; }
+  .faq-list summary { font-weight: 500; line-height: 1.5; }
+  .faq-list p { font-size: 16px; line-height: 1.75; }
+  .fine-print { font-size: 13px !important; line-height: 1.65; }
+  .image-caption, .editorial-photo .image-caption,
+  .home-welcome-photos .image-caption, .community-feature-figure figcaption,
+  .photo-gallery > button > span, .gallery-toolbar p {
+    font-size: var(--type-caption); line-height: 1.6; letter-spacing: .02em;
+  }
+  .hero-foot { font-size: 12px; line-height: 1.5; letter-spacing: .03em; }
+  .badge, .access-badge, .fee-hint small, .review-platform > span,
+  .review-score small, .booking-card small, .mobile-journey-bar span {
+    font-size: 13px; line-height: 1.5;
+  }
+  .review-score strong, .fee-hint strong, .trust-bar,
+  .card-bottom, .journey-facts span, .practical-info dt,
+  .practical-info dd, .calendar-week span, .booking-next li span {
+    font-size: 14px; line-height: 1.6;
+  }
+  .journey-facts strong { font-size: 16px; line-height: 1.45; }
+  .booking-next li strong, .traveller-review figcaption { font-size: 15px; line-height: 1.5; }
+  .booking-next li:before, .traveller-review time { font-size: 13px; }
+  .footer-brand { font-size: 30px; line-height: 1.3; letter-spacing: -.02em; }
+  .footer-grid p, .footer-grid a, .footer-grid > div > span:not(.footer-brand) {
+    font-size: 14px; line-height: 1.65;
+  }
+  .footer-grid h4 { font-size: 15px; line-height: 1.5; }
+  .footer-bottom { font-size: 13px; line-height: 1.6; }
+  .travel-tools output, .conversion-result strong, .park-budget output,
+  .price-number { font-size: clamp(28px, 1.5rem + 1vw, 38px); line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .calendar-days, .review-page-count, .journey-facts { font-variant-numeric: tabular-nums; }
+}
+
+/* Give translated navigation room before its labels become cramped. */
+@media screen and (max-width: 1180px) {
+  html { scroll-padding-top: 80px; }
+  .header { height: 80px; }
+  .header .brand img { width: 140px; height: 65px; }
+  .menu-button { display: flex; }
+  .header .nav {
+    display: none; position: absolute; top: 80px; left: 0; right: 0;
+    background: var(--deep); color: var(--cream); padding: 20px 6%;
+    border-bottom: 1px solid #ffffff30; flex-direction: column;
+    align-items: stretch; gap: 0; max-height: calc(100svh - 80px); overflow-y: auto;
+  }
+  .header .nav.open { display: flex; }
+  .nav > a { font-size: 16px; padding: 13px 0; }
+  .nav > .button { margin-top: 12px; padding: 14px 20px; font-size: 16px; }
+}
+
+@media screen and (max-width: 700px) {
+  :root { --type-body: 16px; --type-section: clamp(29px, 1.1rem + 3vw, 37px); }
+  .hero { height: auto; min-height: 650px; max-height: none; }
+  .hero-content { padding: 65px 7% 115px; }
+  .hero h1 { font-size: clamp(43px, 1.75rem + 4vw, 56px); }
+  .hero-foot { font-size: 11px; }
+  .hero-foot > span:last-child { display: none; }
+  .hero-actions { flex-wrap: wrap; }
+  .hero-secondary { font-size: 14px; }
+  .community-hero { height: auto; min-height: 520px; }
+  .community-hero-copy { padding: 65px 7%; }
+  .tour-hero { height: auto; min-height: 440px; display: flex; align-items: end; }
+  .tour-hero > div:last-child { position: relative; bottom: auto; left: auto; right: auto; padding: 40px 7%; width: 100%; }
+  .tour-hero h1 { font-size: clamp(34px, 1.5rem + 3.5vw, 46px); }
+  .tour-hero p { font-size: 14px; }
+  .discovery-card h3 { font-size: clamp(22px, 1rem + 2vw, 29px); }
+  .planner-progress > li { font-size: 12px; }
+  .trust-bar { font-size: 13px; }
+  .journey-facts span { font-size: 13px; }
+  .journey-facts strong { font-size: 14px; }
+  .review-score strong { font-size: 14px; }
+  .review-score small { font-size: 12px; }
+  .image-caption, .photo-gallery > button > span { font-size: 12px; }
+  .footer-brand { font-size: 28px; }
+}
