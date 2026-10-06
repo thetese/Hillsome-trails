@@ -1009,6 +1009,7 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 .team-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
 .team-photo { position:relative; height:420px; margin-bottom:28px; background:white; }
 .team-photo img { object-position:center 35%; }
+.team-grid article:nth-child(2) .team-photo img { object-fit:contain; }
 .team-grid .eyebrow { margin-bottom:12px; }
 .team-grid p { max-width:550px; font-size:15px; }
 .contact-requests { display:grid; grid-template-columns:1.5fr 1fr; gap:10%; }
