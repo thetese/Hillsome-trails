@@ -17,7 +17,7 @@ export default function ServicesPage() {
   return <>
     <section className="editorial-intro services-intro">
       <div className="editorial-copy"><span className="eyebrow"><Text>WHAT WE OFFER</Text></span><h1><Text>Rwanda travel services.</Text><br /><em><Text>Planned with local care.</Text></em></h1><p><Text>From gorilla trekking and Big Five safaris to lodges, hotels and airport transfers, our Kigali-based team helps you plan your Rwanda holiday with confidence.</Text></p><a href="#services" className="text-link"><Text>Get to know our services</Text><ArrowUpRight size={18} /></a></div>
-      <div className="editorial-photo"><Image src="/images/rwanda-hills.webp" alt="A road leading towards Rwanda’s volcanic mountains" fill priority sizes="(max-width:700px) 100vw, 50vw" /><span className="image-caption"><Text>LOCALLY ROOTED. PERSONALLY CRAFTED.</Text></span></div>
+      <div className="editorial-photo"><Image src="/images/hillsome-safari-vehicles-savannah.webp" alt="Hillsome Trails safari vehicles on an open savannah track" fill priority sizes="(max-width:700px) 100vw, 50vw" /><span className="image-caption"><Text>LOCALLY ROOTED. PERSONALLY CRAFTED.</Text></span></div>
     </section>
     <ServiceOverview full />
     <section className="section service-process">

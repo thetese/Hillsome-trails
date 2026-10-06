@@ -1134,3 +1134,19 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 @media print{.availability-calendar,.platform-feeds,.social-feeds,.booking-actions,.newsletter{display:none}}
 
 .review-author{display:flex;align-items:center;gap:12px}.review-author img{border-radius:50%}
+
+/* Supplied photography: preserve portrait compositions and gallery proportions. */
+.photo-gallery { display:block; column-count:3; column-gap:16px; }
+.photo-gallery > button { display:block; width:100%; aspect-ratio:var(--photo-ratio, 4 / 3); break-inside:avoid; margin:0 0 16px; }
+.gallery-large img { object-fit:contain; }
+.home-community-photo.supplied-portrait { min-height:0; aspect-ratio:3 / 4; width:100%; max-width:440px; align-self:center; justify-self:center; margin:40px 0; }
+#education .community-feature-image { height:auto; aspect-ratio:3 / 4; max-width:430px; margin-inline:auto; }
+#education .community-feature-image img { object-fit:contain; }
+.destination-photo-story .photo-gallery { column-count:3; }
+.destination-photo-story .photo-gallery:has(> button:nth-child(2):last-child) { column-count:2; }
+@media(max-width:700px) {
+  .photo-gallery { column-count:2; column-gap:12px; }
+  .photo-gallery > button { margin-bottom:12px; }
+  .home-community-photo.supplied-portrait { width:86%; margin:30px 0 0; }
+  .destination-photo-story .photo-gallery { column-count:2; }
+}

@@ -1,7 +1,37 @@
 'use client';
-import { useRef, useState } from 'react';
+import { useRef, useState, type CSSProperties } from 'react';
 import Image from '@/components/localized-image';
 import { X, ArrowLeft, ArrowRight } from 'lucide-react';
 import { useLanguage } from './language';
-const photos=[{image:'hero.webp',alt:'Mountain gorilla in Rwanda’s lush forest'},{image:'D61A4530.webp',alt:'Wildlife in Akagera National Park'},{image:'nyungwe-canopy.webp',alt:'Canopy walkway above Nyungwe rainforest'},{image:'kivu-shore.webp',alt:'An island surrounded by the calm waters of Lake Kivu'},{image:'cultural-heritage.webp',alt:'Rwandan cultural heritage'},{image:'StoryKast2.webp',alt:'Kigali, the home base of Hillsome Trails'},{image:'rwanda-hills.webp',alt:'A road leading towards Rwanda’s volcanic mountains'},{image:'nyungwe-forest.webp',alt:'Mist above the green hills of Nyungwe rainforest'}];
-export function PhotoGallery(){const {t}=useLanguage();const dialog=useRef<HTMLDialogElement>(null);const [index,setIndex]=useState(0);const photo=photos[index];const move=(n:number)=>setIndex((index+n+photos.length)%photos.length);return <><div className="photo-gallery">{photos.map((p,i)=><button type="button" key={p.image} onClick={()=>{setIndex(i);dialog.current?.showModal();}} aria-label={t(p.alt)}><Image src={`/images/${p.image}`} alt={p.alt} fill sizes="(max-width:700px) 50vw, 33vw"/><span>{t(p.alt)}</span></button>)}</div><dialog ref={dialog} className="gallery-dialog" aria-labelledby="gallery-caption" onClick={e=>{if(e.target===e.currentTarget)dialog.current?.close();}} onKeyDown={e=>{if(e.key==='ArrowRight'){e.preventDefault();move(1);}if(e.key==='ArrowLeft'){e.preventDefault();move(-1);}}}><button className="gallery-close" type="button" aria-label={t('Close gallery')} onClick={()=>dialog.current?.close()}><X/></button><div className="gallery-large"><Image src={`/images/${photo.image}`} alt={photo.alt} fill sizes="90vw"/></div><div className="gallery-toolbar"><button type="button" aria-label={t('Previous photo')} onClick={()=>move(-1)}><ArrowLeft/></button><p id="gallery-caption">{t(photo.alt)} · {index+1}/{photos.length}</p><button type="button" aria-label={t('Next photo')} onClick={()=>move(1)}><ArrowRight/></button></div></dialog></>;}
+import { galleryPhotos, type TrailPhoto } from '@/lib/trail-photos';
+
+export function PhotoGallery({ photos = galleryPhotos }: { photos?: readonly TrailPhoto[] }) {
+  const { t } = useLanguage();
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [index, setIndex] = useState(0);
+  const photo = photos[index];
+  const move = (direction: number) => setIndex(current => (current + direction + photos.length) % photos.length);
+  if (!photo) return null;
+  return <>
+    <div className="photo-gallery">{photos.map((item, position) => <button type="button" key={item.image}
+      style={{ '--photo-ratio': `${item.width} / ${item.height}` } as CSSProperties}
+      onClick={() => { setIndex(position); dialog.current?.showModal(); }} aria-label={t(item.alt)}>
+      <Image src={`/images/${item.image}`} alt={item.alt} fill sizes="(max-width:700px) 43vw, 29vw" />
+      <span>{t(item.alt)}</span>
+    </button>)}</div>
+    <dialog ref={dialog} className="gallery-dialog" aria-labelledby="gallery-caption"
+      onClick={event => { if (event.target === event.currentTarget) dialog.current?.close(); }}
+      onKeyDown={event => {
+        if (event.key === 'ArrowRight') { event.preventDefault(); move(1); }
+        if (event.key === 'ArrowLeft') { event.preventDefault(); move(-1); }
+      }}>
+      <button className="gallery-close" type="button" aria-label={t('Close gallery')} onClick={() => dialog.current?.close()}><X /></button>
+      <div className="gallery-large"><Image src={`/images/${photo.image}`} alt={photo.alt} fill sizes="90vw" /></div>
+      <div className="gallery-toolbar">
+        <button type="button" aria-label={t('Previous photo')} onClick={() => move(-1)}><ArrowLeft /></button>
+        <p id="gallery-caption" aria-live="polite">{t(photo.alt)} · {index + 1}/{photos.length}</p>
+        <button type="button" aria-label={t('Next photo')} onClick={() => move(1)}><ArrowRight /></button>
+      </div>
+    </dialog>
+  </>;
+}
