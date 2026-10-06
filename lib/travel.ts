@@ -37,5 +37,8 @@ export function tourPlaces(tour: TourSummary): PracticalKey[] {
   return places;
 }
 export function calculateParkFees(input: { travellers: number; gorilla: number; akagera: number; nyungwe: boolean; chimpanzee: boolean; canopy: boolean }) {
-  return input.travellers * (input.gorilla * parkFees.gorilla + input.akagera * parkFees.akagera + (input.nyungwe || input.chimpanzee || input.canopy ? parkFees.nyungwe : 0) + (input.chimpanzee ? parkFees.chimpanzee : 0) + (input.canopy ? parkFees.canopy : 0));
+  const entryAndTrekking = input.travellers * (input.gorilla * parkFees.gorilla + input.akagera * parkFees.akagera + (input.nyungwe || input.chimpanzee || input.canopy ? parkFees.nyungwe : 0) + (input.chimpanzee ? parkFees.chimpanzee : 0));
+  // Nyungwe's published tariff charges a solo canopy visitor for two participants.
+  const canopyCharge = input.canopy ? Math.max(2, input.travellers) * parkFees.canopy : 0;
+  return entryAndTrekking + canopyCharge;
 }

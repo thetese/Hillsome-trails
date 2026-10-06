@@ -827,10 +827,6 @@
     "Entrée au parc de Nyungwe",
     "Kwinjira muri pariki ya Nyungwe"
   ],
-  "Chimpanzee trekking adds USD 150; a canopy activity adds USD 40. Published tariff: 2025–2026. Confirm validity for your travel date.": [
-    "Le trek des chimpanzés ajoute 150 USD ; la canopée ajoute 40 USD. Tarif publié : 2025–2026. Confirmez sa validité pour votre date.",
-    "Gusura chimpanzees byongeraho USD 150; ikiraro cyo hejuru mu biti cyongeraho USD 40. Ibiciro byatangajwe: 2025–2026. Emeza ko bikiriho ku itariki yawe."
-  ],
   "Nyungwe official fee schedule": [
     "Tarifs officiels de Nyungwe",
     "Urutonde rw’ibiciro byemewe bya Nyungwe"
@@ -1018,5 +1014,13 @@
   "Travel resources": [
     "Ressources de voyage",
     "Amakuru y’ingendo"
+  ],
+  "Chimpanzee trekking adds USD 150 per person; canopy walking adds USD 40 per person with a two-person minimum charge. Published tariff: 2025–2026. Confirm validity for your travel date.": [
+    "Le suivi des chimpanzés ajoute 150 USD par personne ; la passerelle suspendue ajoute 40 USD par personne, avec une facturation minimale de deux participants. Tarif publié : 2025–2026. Vérifiez sa validité pour vos dates.",
+    "Gusura impundu byongeraho USD 150 ku muntu; kugenda ku kiraro cyo hejuru byongeraho USD 40 ku muntu, ariko hishyurwa nibura abantu babiri. Ibiciro byatangajwe: 2025–2026. Banza wemeze ko bikiriho ku matariki yawe."
+  ],
+  "The canopy walk has a minimum charge for two participants, included here for solo travellers.": [
+    "La passerelle suspendue impose une facturation minimale de deux participants, prise en compte ici pour les voyageurs seuls.",
+    "Kugenda ku kiraro cyo hejuru byishyuzwa nibura abantu babiri; ibyo byabariwe hano ku muntu ugenda wenyine."
   ]
 }
