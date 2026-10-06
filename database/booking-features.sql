@@ -114,7 +114,7 @@ language plpgsql security invoker set search_path='' as $$
 declare p public.hillsome_payments;
 begin
  select * into p from public.hillsome_payments where id=p_id for update;
- if not found or p.amount<>p_amount or p.currency<>p_currency then raise exception 'payment_mismatch'; end if;
+ if not found or p.amount is distinct from p_amount or p.currency is distinct from p_currency or p_provider is null or length(p_provider)=0 then raise exception 'payment_mismatch'; end if;
  if p.status='paid' then
   if p.provider_id<>p_provider then raise exception 'payment_mismatch'; end if;
   return;
@@ -142,7 +142,7 @@ begin
  if not found or s.nonce<>p_nonce then raise exception 'newsletter_token_invalid'; end if;
  if p_action='confirm' then
   if s.status='unsubscribed' then raise exception 'newsletter_token_invalid'; end if;
-  if s.expires_at<now() and s.status<>'active' then raise exception 'newsletter_token_expired'; end if;
+  if s.expires_at<now() then raise exception 'newsletter_token_expired'; end if;
   update public.hillsome_subscribers set status='active',confirmed_at=coalesce(confirmed_at,now()) where id=p_id returning * into s;
  elsif p_action='unsubscribe' then
   update public.hillsome_subscribers set status='unsubscribed',provider_synced=false where id=p_id returning * into s;
