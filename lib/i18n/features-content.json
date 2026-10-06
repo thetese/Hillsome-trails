@@ -506,5 +506,13 @@
   "The journeys.": [
     "Les voyages.",
     "Ingendo."
+  ],
+  "Open Facebook stories": [
+    "Ouvrir les actualités Facebook",
+    "Fungura inkuru za Facebook"
+  ],
+  "Facebook stories open on Facebook. This profile does not provide a reliable embedded timeline.": [
+    "Les actualités s’ouvrent sur Facebook. Ce profil ne fournit pas de fil intégré fiable.",
+    "Inkuru za Facebook zifunguka kuri Facebook. Uru rubuga ntirutanga amakuru yizewe afungukira hano."
   ]
 }
