@@ -29,5 +29,5 @@ export const travelFAQs=[
   {question:'Does sending an enquiry confirm a booking?',answer:'An enquiry begins a conversation. The team checks availability and sends the agreed proposal and confirmation steps before a booking is confirmed.'},
   {question:'What payment and cancellation terms apply?',answer:'Your written quotation should specify the deposit, balance date, payment method, cancellation charges and refund terms for your suppliers. Request these before accepting; sending an enquiry does not take payment.'},
   {question:'Are wildlife sightings guaranteed?',answer:'No. Gorilla, chimpanzee and safari encounters take place in natural habitats. Rangers and guides follow park rules, and sightings, timing and routes can vary.'},
-  {question:'How can I support Community & Giving?',answer:'Introduce your interests through the community enquiry. Ask about current priorities and agree the recipient, intended use and suitable participation before contributing.'},
+  {question:'How can I support Community Impact?',answer:'Introduce your interests through the community enquiry. Ask about current priorities and agree the recipient, intended use and suitable participation before contributing.'},
 ];

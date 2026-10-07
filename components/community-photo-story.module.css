@@ -1,0 +1,43 @@
+.story { padding-block: 80px; }
+.intro { max-width: 680px; margin-bottom: 40px; }
+.intro h2 { margin-bottom: 24px; }
+.intro p, .mentorship p, .supplies p, .portraitIntro p, .social p { font-size: 1rem; line-height: 1.7; }
+.journey { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 38px; }
+.journey figure, .mentorship, .supplies, .portraits figure { margin: 0; }
+.journeyImage { position: relative; aspect-ratio: 3 / 4; background: var(--sand); }
+.journeyImage img, .mentorshipImage img, .suppliesImage img { object-fit: contain; }
+.journey figcaption { display: flex; align-items: flex-start; gap: 18px; padding-top: 24px; }
+.journey h3 { font-size: clamp(28px, 3vw, 40px); line-height: 1.2; margin: 0; }
+.step { flex-shrink: 0; border-top: 1px solid var(--forest); padding-top: 8px; font-size: 1rem; color: var(--forest); }
+.mentorship { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8%; align-items: center; padding-block: 64px; margin-top: 30px; border-bottom: 1px solid var(--line); }
+.mentorshipImage { position: relative; aspect-ratio: 908 / 1080; max-width: 420px; background: var(--sand); }
+.mentorship h3 { font-size: clamp(32px, 3.5vw, 48px); line-height: 1.2; margin-bottom: 22px; }
+.supplies { margin-top: 64px; }
+.suppliesImage { position: relative; aspect-ratio: 16 / 9; background: var(--sand); }
+.supplies figcaption { padding-top: 24px; }
+.supplies h3 { font-size: clamp(28px, 3vw, 40px); line-height: 1.2; margin-bottom: 12px; }
+.portraitStory { padding: 70px 0 50px; margin-top: 40px; }
+.portraitIntro { max-width: 610px; text-align: center; margin-inline: auto; }
+.portraitIntro h2 { margin-bottom: 24px; }
+.portraits { display: flex; flex-wrap: wrap; justify-content: center; gap: 26px; margin-top: 40px; }
+.portraits figure { width: min(180px, 18%); text-align: center; }
+.portraitImage { position: relative; aspect-ratio: 1; border-radius: 50%; overflow: hidden; outline: 1px solid var(--line); outline-offset: 6px; background: var(--sand); }
+.portraitImage img { object-fit: cover; object-position: center 30%; }
+.portraits figcaption { padding-top: 22px; font-size: 1rem; line-height: 1.5; }
+.social { display: flex; align-items: center; justify-content: space-between; gap: 28px; border-top: 1px solid var(--line); padding-top: 35px; }
+.social .eyebrow { margin-bottom: 10px; }
+.social p { margin-bottom: 0; }
+.social a { flex-shrink: 0; }
+@media (max-width: 700px) {
+  .story { padding-block: 48px; }
+  .journey { grid-template-columns: 1fr; gap: 36px; }
+  .journey figcaption { padding-top: 18px; }
+  .mentorship { grid-template-columns: 1fr; gap: 28px; padding-block: 40px; margin-top: 8px; }
+  .mentorshipImage { width: 100%; max-width: none; }
+  .supplies { margin-top: 40px; }
+  .portraitStory { margin-top: 12px; padding-block: 40px; }
+  .portraits { gap: 28px 22px; }
+  .portraits figure { width: calc(50% - 16px); max-width: 180px; }
+  .portraitIntro h2 { font-size: 42px; }
+  .social { flex-direction: column; align-items: flex-start; }
+}

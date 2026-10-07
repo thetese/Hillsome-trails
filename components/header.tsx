@@ -7,7 +7,7 @@ import { Menu, X, ArrowUpRight } from 'lucide-react';
 import { useLanguage } from '@/components/language';
 import { usePathname } from 'next/navigation';
 
-const links = [['/services', 'Our services'], ['/tours', 'Our journeys'], ['/rwanda', 'Discover Rwanda'], ['/community', 'Community & Giving'], ['/about', 'Our story']];
+const links = [['/services', 'Our services'], ['/tours', 'Our journeys'], ['/rwanda', 'Discover Rwanda'], ['/community', 'Community Impact'], ['/about', 'Our story']];
 
 export function Header() {
   const { t } = useLanguage();
