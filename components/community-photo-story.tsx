@@ -4,7 +4,9 @@ import styles from './community-photo-story.module.css';
 
 const journey = [
   { image: 'journey-started', caption: 'The journey started', alt: 'Three children at a doorway with new sandals' },
+  { image: 'their-home', caption: 'We got to know their home', alt: 'Four children standing beside the earthen wall of their home' },
   { image: 'back-to-school', caption: 'They went back to school', alt: 'Four children in school uniforms with backpacks, standing in a garden' },
+  { image: 'life-changing', caption: 'Life started to change', alt: 'Four children standing together outside a home, wearing shoes and everyday clothes' },
 ] as const;
 const portraits = [
   { image: 'portrait-learning', caption: 'Learning materials', alt: 'A young person in a striped top holding learning materials' },
@@ -29,14 +31,17 @@ export function CommunityPhotoStory() {
         </figure>
       </li>)}
     </ol>
-    <figure className={styles.mentorship}>
-      <div className={styles.mentorshipImage}><Image src="/images/impact-mentorship.webp" alt="An adult sitting with two children outside a home" fill sizes="(max-width: 700px) 86vw, 35vw" /></div>
-      <figcaption><span className="eyebrow"><Text>WALKING TOGETHER</Text></span><h3><Text>Mentorship, guidance and a word of hope.</Text></h3><p><Text>Possibilities for life transformation.</Text></p></figcaption>
-    </figure>
-    <figure className={styles.supplies}>
-      <div className={styles.suppliesImage}><Image src="/images/impact-school-and-bedding.webp" alt="Children and adults gathered outdoors with backpacks and upright mattresses" fill sizes="(max-width: 700px) 86vw, 86vw" /></div>
-      <figcaption><h3><Text>School materials and bedding supplies</Text></h3><p><Text>Practical support along the way.</Text></p></figcaption>
-    </figure>
+    <div className={styles.mentorship}>
+      <figure><div className={styles.mentorshipImage}><Image src="/images/impact-mentorship.webp" alt="An adult sitting with two children outside a home" fill sizes="(max-width: 700px) 86vw, 40vw" /></div><figcaption><h3><Text>Walking together</Text></h3></figcaption></figure>
+      <figure><div className={styles.mentorshipImage}><Image src="/images/impact-word-of-hope.webp" alt="Two children standing together by the entrance of a home" fill sizes="(max-width: 700px) 86vw, 40vw" /></div><figcaption><h3><Text>Mentorship, guidance and a word of hope.</Text></h3><p><Text>Possibilities for life transformation.</Text></p></figcaption></figure>
+    </div>
+    <div className={styles.supplies}>
+      <h3><Text>School materials and bedding supplies</Text></h3><p><Text>Practical support along the way.</Text></p>
+      <div className={styles.suppliesGrid}>
+        <figure><div className={styles.suppliesImage} style={{aspectRatio:'4 / 3'}}><Image src="/images/impact-school-materials.webp" alt="Children standing together outdoors with colourful school backpacks" fill sizes="(max-width: 700px) 86vw, 40vw" /></div><figcaption><h3><Text>School materials</Text></h3></figcaption></figure>
+        <figure><div className={styles.suppliesImage}><Image src="/images/impact-school-and-bedding.webp" alt="Children and adults gathered outdoors with backpacks and upright mattresses" fill sizes="(max-width: 700px) 86vw, 40vw" /></div><figcaption><h3><Text>Bedding supplies</Text></h3></figcaption></figure>
+      </div>
+    </div>
     <div className={styles.portraitStory}>
       <div className={styles.portraitIntro}><span className="eyebrow"><Text>FACES OF THE JOURNEY</Text></span><h2><Text>One brick</Text><br /><em><Text>at a time.</Text></em></h2><p><Text>The journey may be long, but it is worth walking together, one brick at a time, towards transformation.</Text></p></div>
       <div className={styles.portraits}>{portraits.map(photo => <figure key={photo.image}>

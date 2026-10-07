@@ -1,5 +1,14 @@
 // Local interface translations. English source text is the stable key and fallback.
 export const messages: Record<string, readonly [string, string]> = {
+  'We got to know their home': ['Nous avons découvert leur foyer', 'Twamenye aho batuye'],
+  'Life started to change': ['La vie a commencé à changer', 'Ubuzima bwatangiye guhinduka'],
+  'Walking together': ['Avancer ensemble', 'Kugendana'],
+  'School materials': ['Fournitures scolaires', 'Ibikoresho by’ishuri'],
+  'Bedding supplies': ['Articles de literie', 'Ibiryamirwa'],
+  'Four children standing beside the earthen wall of their home': ['Quatre enfants devant le mur en terre de leur maison', 'Abana bane bahagaze hafi y’urukuta rw’ibitaka rw’inzu yabo'],
+  'Four children standing together outside a home, wearing shoes and everyday clothes': ['Quatre enfants ensemble devant une maison, portant des chaussures et des vêtements de tous les jours', 'Abana bane bahagaze hamwe hanze y’inzu, bambaye inkweto n’imyambaro isanzwe'],
+  'Two children standing together by the entrance of a home': ['Deux enfants ensemble à l’entrée d’une maison', 'Abana babiri bahagaze hamwe ku muryango w’inzu'],
+  'Children standing together outdoors with colourful school backpacks': ['Des enfants ensemble dehors avec des sacs scolaires colorés', 'Abana bahagaze hamwe hanze bafite ibikapu by’ishuri by’amabara'],
   "Community Impact": ["Impact communautaire", "Impinduka mu muryango"],
   "COMMUNITY IMPACT": ["IMPACT COMMUNAUTAIRE", "IMPINDUKA MU MURYANGO"],
   "Community Impact — Seeds of Love": ["Impact communautaire — Seeds of Love", "Impinduka mu muryango — Seeds of Love"],
