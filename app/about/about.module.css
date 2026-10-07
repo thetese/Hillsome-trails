@@ -1,0 +1,24 @@
+.values { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; }
+.values article { border-top: 1px solid var(--line); padding-top: 24px; }
+.values h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+.values p { margin: 18px 0; }
+.commitment { display: grid; grid-template-columns: minmax(180px, .6fr) 1.4fr; align-items: center; gap: 48px; margin-top: 52px; padding: 40px; background: var(--sand); }
+.percentage { display: flex; flex-direction: column; gap: 12px; }
+.percentage strong { font-family: var(--font-serif), Georgia, serif; font-size: clamp(4rem, 8vw, 7rem); font-weight: 400; line-height: 1; }
+.percentage span { font-size: .8rem; letter-spacing: .12em; }
+.commitment h3 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
+.commitment p { margin: 18px 0 24px; }
+.teamGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 32px; }
+.guide { min-width: 0; }
+.portrait { position: relative; aspect-ratio: 4 / 5; background: var(--sand); margin-bottom: 24px; }
+.portrait img { object-fit: contain; }
+.guide :global(.eyebrow) { margin-bottom: 12px; }
+.guide h3 { font-size: clamp(1.6rem, 2.2vw, 2rem); line-height: 1.2; overflow-wrap: anywhere; }
+.guide p { margin-top: 16px; font-size: 1rem; line-height: 1.75; }
+@media (max-width: 1000px) { .teamGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) {
+  .values, .teamGrid, .commitment { grid-template-columns: 1fr; }
+  .values { gap: 24px; }
+  .commitment { padding: 28px 24px; gap: 24px; }
+  .teamGrid { gap: 40px; }
+}
