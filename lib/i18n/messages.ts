@@ -17,7 +17,7 @@ export const messages: Record<string, readonly [string, string]> = {
   "FACES OF THE JOURNEY": ["LES VISAGES DU PARCOURS", "ABAGIZE URUGENDO"],
   "One brick": ["Une brique", "Itafari rimwe"],
   "at a time.": ["à la fois.", "ku rindi."],
-  "The journey is a little bit long, but worthy to walk together, one brick at a time, leading to transformation.": ["Le parcours est un peu long, mais mérite d’être fait ensemble, une brique à la fois, vers la transformation.", "Urugendo rurarembera gato, ariko rukwiye kugendanwa, itafari ku rindi, rugana ku mpinduka."],
+  "The journey may be long, but it is worth walking together, one brick at a time, towards transformation.": ["Le parcours est un peu long, mais mérite d’être fait ensemble, une brique à la fois, vers la transformation.", "Urugendo rurarembera gato, ariko rukwiye kugendanwa, itafari ku rindi, rugana ku mpinduka."],
   "Learning materials": ["Matériel d’apprentissage", "Ibikoresho byo kwiga"],
   "Books for the journey": ["Des livres pour le parcours", "Ibitabo mu rugendo"],
   "School supplies": ["Fournitures scolaires", "Ibikoresho by’ishuri"],

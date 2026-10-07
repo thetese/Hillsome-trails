@@ -38,7 +38,7 @@ export function CommunityPhotoStory() {
       <figcaption><h3><Text>School materials and bedding supplies</Text></h3><p><Text>Practical support along the way.</Text></p></figcaption>
     </figure>
     <div className={styles.portraitStory}>
-      <div className={styles.portraitIntro}><span className="eyebrow"><Text>FACES OF THE JOURNEY</Text></span><h2><Text>One brick</Text><br /><em><Text>at a time.</Text></em></h2><p><Text>The journey is a little bit long, but worthy to walk together, one brick at a time, leading to transformation.</Text></p></div>
+      <div className={styles.portraitIntro}><span className="eyebrow"><Text>FACES OF THE JOURNEY</Text></span><h2><Text>One brick</Text><br /><em><Text>at a time.</Text></em></h2><p><Text>The journey may be long, but it is worth walking together, one brick at a time, towards transformation.</Text></p></div>
       <div className={styles.portraits}>{portraits.map(photo => <figure key={photo.image}>
         <div className={styles.portraitImage}><Image src={`/images/impact-${photo.image}.webp`} alt={photo.alt} fill sizes="(max-width: 700px) 38vw, 180px" /></div>
         <figcaption><Text>{photo.caption}</Text></figcaption>
