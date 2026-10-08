@@ -71,7 +71,7 @@ export function HeroVideo() {
   const label = t(playing ? 'Pause background video' : 'Play background video');
   return <>
     <div className={styles.media}>
-      <Image src="/videos/hillsome-hero-poster.webp" alt="Mountain gorilla among green forest leaves in Rwanda" fill priority sizes="100vw" />
+      <Image src="/videos/hillsome-hero-poster.webp" alt="Waterfall surrounded by green forest in Rwanda" fill priority sizes="100vw" />
       {!failed && <video ref={videoRef} id="hero-background-video" className={`${styles.video} ${ready && canLoad ? styles.ready : ''}`} src={canLoad ? '/videos/hillsome-hero.mp4' : undefined} poster="/videos/hillsome-hero-poster.webp" muted playsInline loop preload="none" aria-hidden="true" tabIndex={-1}
         onPlaying={() => { setReady(true); setPlaying(true); }} onPause={() => setPlaying(false)} onError={() => { setFailed(true); setPlaying(false); }} />}
     </div>
