@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import type { JournalPost } from '@/lib/journal-shared';
-import { journalCategories, journalDate } from '@/lib/journal-shared';
+import { journalBlocks, journalCategories, journalDate } from '@/lib/journal-shared';
 
 function newArticle():JournalPost{return {slug:'',title:'',excerpt:'',body:'',category:'Travel stories',cover_image:'/images/rwanda-hills.webp',image_alt:'',author:'Hillsome Trails Editorial',status:'draft',featured:false,published_at:null,seo_title:'',seo_description:''};}
 function slugify(value:string){return value.toLowerCase().normalize('NFKD').replace(/[^a-z0-9\s-]/g,'').trim().replace(/\s+/g,'-').replace(/-+/g,'-').slice(0,100);}
@@ -42,6 +42,6 @@ export function JournalEditor({staffEmail}:{staffEmail:string}) {
     <label className="journal-admin-wide journal-check"><input type="checkbox" checked={item.featured} onChange={e=>set({featured:e.target.checked})}/> Feature this story in the Journal</label>
    </div>
    <div className="journal-admin-actions"><button className="button outline" disabled={busy} onClick={()=>void save('draft')}>Save as draft / unpublish</button><button className="button" disabled={busy} onClick={()=>void save('published')}>{busy?'Saving…':item.published_at&&new Date(item.published_at)>new Date()?'Schedule article':'Publish article'}</button><button className="button outline" type="button" onClick={()=>setPreview(p=>!p)}>{preview?'Close preview':'Preview text'}</button>{item.status==='published'&&item.published_at&&new Date(item.published_at)<=new Date()&&<Link target="_blank" className="text-link" href={'/journal/'+item.slug}>View live story ↗</Link>}</div>
-   {preview&&<div className="journal-preview"><small>{item.category} · {item.author}</small><h2>{item.title||'Untitled story'}</h2><p>{item.excerpt}</p>{item.body.split(/\n\s*\n/).map((p,i)=>p.startsWith('## ')?<h3 key={i}>{p.slice(3)}</h3>:<p key={i}>{p}</p>)}</div>}
+   {preview&&<div className="journal-preview"><small>{item.category} · {item.author}</small><h2>{item.title||'Untitled story'}</h2><p>{item.excerpt}</p>{journalBlocks(item.body).map((block,i)=>block.kind==='heading'?<h3 key={i}>{block.text}</h3>:<p key={i}>{block.text}</p>)}</div>}
   </div></div>;
 }

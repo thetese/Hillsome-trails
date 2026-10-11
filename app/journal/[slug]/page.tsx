@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { publishedJournalPost, publishedJournalPosts, journalDate } from '@/lib/journal';
 import { siteUrl } from '@/lib/site';
+import { journalBlocks } from '@/lib/journal-shared';
 import { CTA } from '@/components/ui';
 import '../journal.css';
 
@@ -14,7 +15,7 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
  return {title:post.seo_title||post.title,description:post.seo_description||post.excerpt,alternates:{canonical:'/journal/'+post.slug},openGraph:{type:'article' as const,title:post.title,description:post.excerpt,url:siteUrl+'/journal/'+post.slug,images:[{url:post.cover_image.startsWith('http')?post.cover_image:siteUrl+post.cover_image,alt:post.image_alt}],publishedTime:post.published_at||undefined,modifiedTime:post.updated_at||post.published_at||undefined}};
 }
 function StoryBody({body}:{body:string}) {
- return <div className="journal-article-body">{body.split(/\n\s*\n/).map((paragraph,i)=>paragraph.startsWith('## ')?<h2 key={i}>{paragraph.slice(3)}</h2>:<p key={i}>{paragraph}</p>)}</div>;
+ return <div className="journal-article-body">{journalBlocks(body).map((block,i)=>block.kind==='heading'?<h2 key={i}>{block.text}</h2>:<p key={i}>{block.text}</p>)}</div>;
 }
 export default async function JournalArticle({params}:{params:Promise<{slug:string}>}){
  const {slug}=await params;const post=await publishedJournalPost(slug);if(!post)notFound();
