@@ -85,3 +85,5 @@ export async function publishedJournalPost(slug: string) {
   return all.find(post => post.slug === slug) || null;
 }
 
+
+export { journalDate } from '@/lib/journal-shared';

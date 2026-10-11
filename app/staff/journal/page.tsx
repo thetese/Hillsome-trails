@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import './editor.css';
 import { currentStaff, requestsReady } from '@/lib/requests-server';
 import { StaffLogin } from '@/components/staff-dashboard';
 import { JournalEditor } from '@/components/journal-editor';
