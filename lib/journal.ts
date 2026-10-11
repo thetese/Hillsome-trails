@@ -1,14 +1,7 @@
 import 'server-only';
 import { database, requestsReady } from '@/lib/requests-server';
 
-export type JournalCategory = 'Destinations' | 'Travel stories' | 'Community & conservation' | 'Hillsome news' | 'Travel advice';
-export type JournalPost = {
-  id?: string; slug: string; title: string; excerpt: string; body: string;
-  category: JournalCategory; cover_image: string; image_alt: string; author: string;
-  status: 'draft' | 'published'; featured: boolean; published_at: string | null;
-  seo_title: string; seo_description: string; created_at?: string; updated_at?: string;
-};
-export const journalCategories: JournalCategory[] = ['Destinations', 'Travel stories', 'Community & conservation', 'Hillsome news', 'Travel advice'];
+import type { JournalPost } from '@/lib/journal-shared';
 
 // Editorial launch articles are versioned with the site. Database articles take precedence by slug.
 // These are destination features, not fabricated company announcements or first-hand trip reports.
@@ -91,7 +84,4 @@ export async function publishedJournalPost(slug: string) {
   const all = await publishedJournalPosts();
   return all.find(post => post.slug === slug) || null;
 }
-export function journalDate(value: string | null) {
-  if (!value) return '';
-  return new Intl.DateTimeFormat('en-GB', {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(value));
-}
+

@@ -3,8 +3,8 @@ import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowUpRight, Search } from 'lucide-react';
-import type { JournalPost } from '@/lib/journal';
-import { journalCategories, journalDate } from '@/lib/journal';
+import type { JournalPost } from '@/lib/journal-shared';
+import { journalCategories, journalDate } from '@/lib/journal-shared';
 
 function Cover({post,priority=false}:{post:JournalPost;priority?:boolean}) {
   const src=post.cover_image || '/images/rwanda-hills.webp';
