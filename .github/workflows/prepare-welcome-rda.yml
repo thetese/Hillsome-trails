@@ -16,7 +16,7 @@ jobs:
       - name: Download exact video from Dropbox and produce web-optimized hero
         shell: bash
         env:
-          TEMP_SOURCE_URL: "https://ucd9dab6866383e8b8fdd62d46da.dl.dropboxusercontent.com/cd/0/get/DJ1jsk9wBHQ4omPPjaeXFEveMxv8eZBDoTX2pmoYz9Z06uXVfHIZ3m-pU9bM6m3ZpjBsO5H9JPy-iIhk0yCVuXk6OttMAgXmk4a4dUEZ_Jq2QvLjFbICf513Y8eCQZ-pH1OgBCjfxFCtCHLA75bBTqQSe_HL-IfNHMxY4UMLTaJ8bw/file?c_luid=cab50916"
+          TEMP_SOURCE_URL: "https://uc9ab8169c8481dc14dbba85e7db.dl.dropboxusercontent.com/cd/0/get/DJ1wpw_oLDrqYZvAHRLcPmpzG8p390eneEAoKTn_rSwR9dnqinbD9F2UhELLO7tsSEywZBjEkgMI6wI8w9Q4wAtbieIa0EVsoryI37Ao_sP8JemPMLT-anUt94y1TuaeEhM5ie13xBgJBbb8cBDSynfJrUcg-qmsevKxmpPhTTRqnQ/file?c_luid=cab50916"
         run: |
           set -euo pipefail
           mkdir -p public/videos
@@ -40,4 +40,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/videos/welcome-rda-hero.mp4 public/videos/welcome-rda-hero-mobile.mp4 public/images/welcome-rda-poster.jpg
           git commit -m "Add optimized Welcome to RDA hero video and poster"
+          git pull --rebase origin feature/welcome-rda-hero-video-2026-10-12
           git push origin HEAD:feature/welcome-rda-hero-video-2026-10-12
