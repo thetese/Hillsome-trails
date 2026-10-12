@@ -22,7 +22,7 @@ const homeServices = [
   { title: 'Akagera Big Five safaris', href: '/rwanda/akagera' },
   { title: 'Chimpanzee trekking in Nyungwe', href: '/rwanda/nyungwe' },
   { title: 'Tailor-made Rwanda tours', href: '/services#personal-journeys' },
-  { title: 'Community, Culture & Heritage', href: '/services#culture-connections' },
+  { title: 'Community, Culture & Heritage', href: '/rwanda/culture' },
   { title: 'Inclusive & accessible travel', href: '/accessible-travel' },
 ];
 
