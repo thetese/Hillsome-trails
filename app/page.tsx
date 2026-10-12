@@ -9,6 +9,7 @@ import { QuickJourneyStart } from '@/components/quick-journey';
 import { tours } from '@/lib/tours';
 import { TrustBar, BookingSteps } from '@/components/travel-support';
 import { TravellerReviews } from '@/components/traveller-reviews';
+import { launchArticles } from '@/lib/journal';
 
 const moments = [
   { title: 'Gorilla trekking.', text: 'Meet Rwanda’s mountain gorillas on a ranger-led trek in Volcanoes National Park. A quiet forest encounter that stays with you.', image: 'Bisate-Lodge_45.webp', alt: 'Mountain gorilla and infant in Rwanda’s forest', href: '/rwanda/volcanoes', link: 'Explore gorilla trekking' },
@@ -46,6 +47,15 @@ export default function Home() {
     <section className="home-community"><div className="home-community-photo supplied-portrait"><Image src="/images/impact-back-to-school.webp" alt="Four children in school uniforms with backpacks, standing in a garden" fill sizes="(max-width:700px) 100vw, 50vw" /></div><div className="home-community-copy"><span className="eyebrow"><Text>PEOPLE AT THE HEART OF THE JOURNEY</Text></span><h2><Text>The places we love.</Text><br /><Text>The people </Text><em><Text>we care for.</Text></em></h2><p><Text>Meaningful travel begins with respect for the people who make a place special. Explore our approach to community engagement and ways to get involved.</Text></p><Link className="button outline" href="/community"><Text>Community Impact</Text><ArrowUpRight size={18} /></Link><Link className="text-link" href="/plan?interest=community"><Text>Ask how you can support</Text><ArrowUpRight size={17}/></Link><small><Text>They went back to school</Text></small></div></section>
     <TravellerReviews />
     <div className="reviews-extra-link"><Link className="text-link" href="/reviews"><Text>Explore more traveller stories</Text><ArrowUpRight size={16}/></Link></div>
+    <section className="section home-journal" aria-labelledby="home-journal-heading">
+      <div className="section-heading"><div><span className="eyebrow"><Text>THE HILLSOME JOURNAL</Text></span><h2 id="home-journal-heading"><Text>Rwanda has stories.</Text><br /><em><Text>Every journey finds its own.</Text></em></h2></div><div><p><Text>A good journey starts long before you pack. Read about the landscapes, people and slower moments that make Rwanda stay with you.</Text></p><Link className="text-link" href="/journal"><Text>Discover more stories</Text><ArrowUpRight size={18}/></Link></div></div>
+      <div className="home-journal-layout">
+        {launchArticles.slice(0,3).map((post, index) => <article className={index === 0 ? "home-journal-story lead" : "home-journal-story"} key={post.slug}><Link href={`/journal/${post.slug}`} aria-label={`Read ${post.title}`}>
+          <div className="home-journal-picture"><Image src={post.cover_image} alt={post.image_alt} fill sizes={index === 0 ? "(max-width:850px) 100vw, 55vw" : "(max-width:850px) 100vw, 19vw"} /></div>
+          <div className="home-journal-caption"><span className="eyebrow"><Text>{post.category}</Text></span><h3><Text>{post.title}</Text></h3><p><Text>{post.excerpt}</Text></p><span className="home-journal-open"><Text>Read the story</Text><ArrowUpRight size={18} aria-hidden="true"/></span></div>
+        </Link></article>)}
+      </div>
+    </section>
     <section className="section featured-home-journeys" aria-labelledby="featured-home-journeys-heading"><div className="section-heading"><div><span className="eyebrow"><Text>JOURNEYS TO INSPIRE YOU</Text></span><h2 id="featured-home-journeys-heading"><Text>Find the journey</Text><br /><em><Text>that calls to you.</Text></em></h2></div><div><p><Text>These are places to begin imagining, not fixed packages you need to choose today. Browse the ideas, take your time and follow what interests you.</Text></p><Link className="text-link" href="/tours"><Text>Browse all 27 journey ideas</Text><ArrowUpRight size={18} /></Link></div></div><div className="tour-grid">{tours.filter(tour => ['gorilla-trekking','akagera-in-a-day','best-of-rwanda'].includes(tour.slug)).map(tour => <TourCard key={tour.slug} tour={tour} />)}</div></section>
     <section className="section home-destinations" id="destinations">
       <div className="section-heading"><div><span className="eyebrow"><Text>GET TO KNOW RWANDA</Text></span><h2><Text>Let a place</Text><br /><em><Text>catch your imagination.</Text></em></h2></div><div><p><Text>Savannah mornings. Forest paths. Islands on the horizon. Open a guide and discover the Rwanda that speaks to you.</Text></p><Link className="text-link" href="/rwanda"><Text>Explore our destination guides</Text><ArrowUpRight size={18} /></Link></div></div><DestinationGrid compact />
