@@ -20,7 +20,7 @@ const moments = [
 const homeServices = [
   { title: 'Gorilla trekking in Rwanda', href: '/rwanda/volcanoes' },
   { title: 'Akagera Big Five safaris', href: '/rwanda/akagera' },
-  { title: 'Lodges & hotels in Rwanda', href: '/services#stays-logistics' },
+  { title: 'Chimpanzee trekking in Nyungwe', href: '/rwanda/nyungwe' },
   { title: 'Tailor-made Rwanda tours', href: '/services#personal-journeys' },
   { title: 'Private guides & airport transfers', href: '/services#guiding-transport' },
   { title: 'Inclusive & accessible travel', href: '/accessible-travel' },
@@ -35,7 +35,7 @@ export default function Home() {
     </section>
     <TrustBar/><div className="promise"><span><Compass /><Text>Designed around you</Text></span><span><MapPin /><Text>Guided by local knowledge</Text></span><span><Heart /><Text>Travel with connection</Text></span></div>
     <section className="home-welcome" id="services">
-      <div className="home-welcome-photos"><div className="home-welcome-landscape"><Image src="/images/rwanda-hills.webp" alt="A road leading towards Rwanda’s volcanic mountains" fill sizes="(max-width:700px) 100vw, 50vw" /></div><div className="home-welcome-detail"><Image src="/images/hillsome-safari-vehicles-city.webp" alt="Hillsome Trails safari vehicles parked outside a building" fill sizes="(max-width:700px) 44vw, 23vw" /></div><span className="image-caption"><Text>LANDSCAPES. PEOPLE. CONNECTION.</Text></span></div>
+      <div className="home-welcome-photos"><div className="home-welcome-landscape"><Image src="/images/rwanda-hills.webp" alt="A road leading towards Rwanda’s volcanic mountains" fill sizes="(max-width:700px) 100vw, 50vw" /></div><div className="home-welcome-detail"><Image src="/images/hillsome-gorilla-group.webp" alt="Mountain gorillas in the lush rainforest of Rwanda" fill sizes="(max-width:700px) 44vw, 23vw" /></div><span className="image-caption"><Text>LANDSCAPES. PEOPLE. CONNECTION.</Text></span></div>
       <div className="home-welcome-copy"><span className="eyebrow"><Text>WELCOME TO OUR RWANDA</Text></span><h2><Text>The most memorable places</Text><br /><em><Text>become personal stories.</Text></em></h2><p><Text>A slow morning on the lake, a first glimpse of gorillas, a conversation that stays with you. Rwanda is the place we call home. We love sharing the moments, people and landscapes that make it unforgettable.</Text></p><p><Text>Our local team turns your interests into thoughtful, privately guided experiences, with time to explore at your own pace.</Text></p><ul>{homeServices.map(service => <li key={service.href}><Check size={17} aria-hidden="true" /><Link href={service.href}><Text>{service.title}</Text></Link></li>)}</ul><Link href="/services" className="text-link"><Text>Get to know our services</Text><ArrowUpRight size={18} /></Link></div>
     </section>
     <section className="home-moments" id="experiences">
