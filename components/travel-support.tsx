@@ -7,7 +7,7 @@ import { reviewSources } from '@/lib/reviews';
 import type { TourSummary } from '@/lib/tour-types';
 
 export function TrustBar() {
-  return <div className="trust-bar"><a href={reviewSources.tripadvisor} target="_blank" rel="noopener noreferrer"><Image src="/review-platforms/tripadvisor.svg" alt="Tripadvisor" width={100} height={24} /><span><strong>5.0 / 5</strong> · <Text>17 reviews</Text></span></a><span><Check size={18} /><Text>Locally owned, Kigali based</Text></span><span><Check size={18} /><Text>Claude · 15+ years of guiding</Text></span><Link href="/pricing"><Text>Clear permit & park fees</Text><ArrowUpRight size={16} /></Link></div>;
+  return <div className="trust-bar"><a href={reviewSources.tripadvisor} target="_blank" rel="noopener noreferrer"><Image src="/review-platforms/tripadvisor.svg" alt="Tripadvisor" width={100} height={24} /><span><strong>5.0 / 5</strong> · <Text>17 reviews</Text></span></a><span><Check size={18} /><Text>Locally owned, Kigali based</Text></span><span><Check size={18} /><Text>Our team · 15+ years of guiding experience</Text></span><Link href="/pricing"><Text>Clear permit & park fees</Text><ArrowUpRight size={16} /></Link></div>;
 }
 export function ReviewScore() {
   return <a className="review-score" href={reviewSources.tripadvisor} target="_blank" rel="noopener noreferrer"><Image src="/review-platforms/tripadvisor.svg" alt="Tripadvisor" width={118} height={25} /><div><span className="score-stars" aria-label="5 out of 5"><Star /><Star /><Star /><Star /><Star /></span><strong>5.0 / 5 · <Text>17 reviews</Text></strong><small><Text>Public listing checked 6 October 2026. Scores can change.</Text></small></div><ArrowUpRight size={20} /></a>;
