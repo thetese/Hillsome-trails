@@ -169,3 +169,88 @@
   .image-caption, .photo-gallery > button > span { font-size: 12px; }
   .footer-brand { font-size: 28px; }
 }
+
+/* Hero typography refinement — let the supplied Rwanda footage lead.
+   Deliberately lower specificity elsewhere; these rules only affect home hero. */
+@media screen {
+  .hero .hero-content {
+    max-width: 740px;
+    padding-top: clamp(75px, 9.5vh, 112px);
+    padding-bottom: 105px;
+  }
+  .hero .hero-content h1 {
+    font-size: clamp(49px, 4.3vw, 69px);
+    line-height: 1.12;
+    letter-spacing: -.032em;
+    margin-bottom: 22px;
+    max-width: 690px;
+  }
+  .hero .eyebrow {
+    font-size: 11px;
+    line-height: 1.55;
+    letter-spacing: .13em;
+    margin-bottom: 19px;
+  }
+  .hero .hero-content p {
+    max-width: 550px;
+    font-size: 16px;
+    line-height: 1.72;
+    margin-bottom: 26px;
+  }
+  .hero .hero-actions {
+    gap: 22px;
+  }
+  .hero .hero-actions .button,
+  .hero .hero-actions .hero-secondary {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+}
+@media screen and (max-width:1180px) {
+  .hero .hero-content {
+    max-width: 660px;
+    padding-top: 93px;
+    padding-bottom: 90px;
+  }
+  .hero .hero-content h1 {
+    font-size: clamp(45px, 5.25vw, 61px);
+    margin-bottom: 19px;
+  }
+  .hero .hero-content p { max-width: 500px; }
+}
+@media screen and (max-width:700px) {
+  .hero .hero-content {
+    max-width: none;
+    padding: 75px 7% 115px;
+  }
+  .hero .hero-content h1 {
+    font-size: clamp(38px, 9vw, 49px);
+    line-height: 1.14;
+    letter-spacing: -.03em;
+    margin-bottom: 18px;
+  }
+  .hero .eyebrow {
+    font-size: 10px;
+    letter-spacing: .10em;
+    margin-bottom: 18px;
+  }
+  .hero .hero-content p {
+    font-size: 15px;
+    line-height: 1.65;
+    max-width: 36ch;
+    margin-bottom: 22px;
+  }
+  .hero .hero-actions {
+    gap: 14px 22px;
+  }
+  .hero .hero-actions .button,
+  .hero .hero-actions .hero-secondary {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+@media screen and (max-width:380px) {
+  .hero .hero-content { padding-top: 68px; }
+  .hero .hero-content h1 { font-size: 37px; }
+  .hero .hero-content p { font-size: 14px; }
+}
