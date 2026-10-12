@@ -1,0 +1,86 @@
+name: Check Compact Header and Hero Typography
+on:
+  push:
+    branches:
+      - test/hero-video-playback-2026-10-12
+    paths:
+      - .github/workflows/check-hero-typography.yml
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare Chromium
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.57.0
+          npx playwright install --with-deps chromium
+      - name: Check live responsive layout
+        env:
+          URL: https://hillsometrails-five.vercel.app/
+        run: |
+          node <<'NODE'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const browser=await chromium.launch({headless:true,args:['--autoplay-policy=no-user-gesture-required','--no-sandbox']});
+            for(const width of [1600,1200,900,390,320]){
+              const mobile=width<=700;
+              const context=await browser.newContext({viewport:{width,height:900},isMobile:mobile,hasTouch:mobile,reducedMotion:'no-preference'});
+              const page=await context.newPage();
+              const errors=[];
+              page.on('pageerror',e=>errors.push(e.message));
+              await page.goto(process.env.URL,{waitUntil:'domcontentloaded',timeout:60000});
+              await page.waitForTimeout(2500);
+              const values=await page.evaluate(()=>{
+                const header=document.querySelector('header.site-header');
+                const nav=document.querySelector('header.site-header .nav');
+                const hero=document.querySelector('section.hero');
+                const h1=document.querySelector('.hero .hero-content h1');
+                const p=document.querySelector('.hero .hero-content p');
+                const actions=document.querySelector('.hero .hero-actions');
+                const h1r=h1.getBoundingClientRect();
+                const pr=p.getBoundingClientRect();
+                const ar=actions.getBoundingClientRect();
+                const hr=hero.getBoundingClientRect();
+                return {
+                  viewport:window.innerWidth,
+                  scrollWidth:document.documentElement.scrollWidth,
+                  headerHeight:Math.round(header.getBoundingClientRect().height),
+                  headerRows:document.querySelectorAll('.contact-rail').length,
+                  navDisplay:getComputedStyle(nav).display,
+                  titleFont:parseFloat(getComputedStyle(h1).fontSize),
+                  titleLineHeight:getComputedStyle(h1).lineHeight,
+                  titleHeight:Math.round(h1r.height),
+                  titleRight:Math.round(h1r.right),
+                  heroRight:Math.round(hr.right),
+                  paragraphFont:parseFloat(getComputedStyle(p).fontSize),
+                  paragraphRight:Math.round(pr.right),
+                  actionsY:Math.round(ar.y),
+                  heroBottom:Math.round(hr.bottom),
+                  logoWidth:Math.round(document.querySelector('.site-header .brand img').getBoundingClientRect().width),
+                };
+              });
+              console.log('LAYOUT RESULT '+width+' '+JSON.stringify({values,errors}));
+              const v=values;
+              if(v.headerHeight>80 || v.headerHeight<58)throw Error(width+': wrong header height');
+              if(v.headerRows!==0)throw Error(width+': duplicate contact row');
+              if(v.titleFont>(mobile?50:70))throw Error(width+': oversized title');
+              if(v.titleFont<(mobile?35:44))throw Error(width+': too small title');
+              if(v.scrollWidth>width+1)throw Error(width+': horizontal overflow '+v.scrollWidth);
+              if(v.titleRight>width+1||v.paragraphRight>width+1)throw Error(width+': hero copy overflow');
+              if(v.actionsY>v.heroBottom+2)throw Error(width+': actions outside hero');
+              if(errors.length)throw Error(width+': JS errors '+errors);
+              if(mobile){
+                await page.locator('.site-header .menu-button').click();
+                const opened=await page.locator('.site-header .nav.open').isVisible();
+                const secondary=await page.locator('.site-header .nav-secondary a').count();
+                console.log('MOBILE MENU '+width+' '+JSON.stringify({opened,secondary}));
+                if(!opened||secondary<3)throw Error(width+': menu inaccessible');
+              }
+              await context.close();
+            }
+            await browser.close();
+          })().catch(e=>{console.error('LAYOUT FAILED',e);process.exit(1)});
+          NODE
