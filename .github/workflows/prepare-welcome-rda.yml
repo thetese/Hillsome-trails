@@ -16,10 +16,11 @@ jobs:
       - name: Download exact video from Dropbox and produce web-optimized hero
         shell: bash
         env:
-          TEMP_SOURCE_URL: "https://uc144142639621cdefc11b207805.dl.dropboxusercontent.com/cd/0/get/DJ1zKkJDi_bZRX26WbtgXvftcBBSb5er7FUSY0nyW543__8ebb8t-cJve2q48TRdhcvEGY_WaTzH_zLh061B2_sGc1RzSDt0SwMKvuMcKSuaYKiyBfIU3fbH-4Wui6vtjaZDAukBrblH_Gut6wCo4lGhGTDrpaOKukTJKty-6H6MSQ/file?c_luid=cab50916"
+          TEMP_SOURCE_URL: "https://ucd9dab6866383e8b8fdd62d46da.dl.dropboxusercontent.com/cd/0/get/DJ1jsk9wBHQ4omPPjaeXFEveMxv8eZBDoTX2pmoYz9Z06uXVfHIZ3m-pU9bM6m3ZpjBsO5H9JPy-iIhk0yCVuXk6OttMAgXmk4a4dUEZ_Jq2QvLjFbICf513Y8eCQZ-pH1OgBCjfxFCtCHLA75bBTqQSe_HL-IfNHMxY4UMLTaJ8bw/file?c_luid=cab50916"
         run: |
           set -euo pipefail
           mkdir -p public/videos
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           curl --fail --silent --show-error --location --retry 0 --max-time 300 --output /tmp/welcome-rda-original.mp4 "$TEMP_SOURCE_URL"
           test "$(stat -c%s /tmp/welcome-rda-original.mp4)" -gt 1000000
           ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of default=noprint_wrappers=1 /tmp/welcome-rda-original.mp4
