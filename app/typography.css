@@ -254,3 +254,50 @@
   .hero .hero-content h1 { font-size: 37px; }
   .hero .hero-content p { font-size: 14px; }
 }
+
+/* The homepage on a phone should frame the film, not fill it with type. */
+@media screen and (max-width:700px) {
+  html { scroll-padding-top:60px; }
+  .hero { min-height:585px; }
+  .hero .hero-content {
+    padding: 52px 7% 80px;
+    max-width: none;
+  }
+  .hero .hero-content h1 {
+    font-size: clamp(35px, 8.4vw, 41px);
+    line-height: 1.13;
+    letter-spacing: -.032em;
+    margin-bottom: 17px;
+    max-width: 380px;
+  }
+  .hero .eyebrow {
+    font-size: 10px;
+    line-height: 1.5;
+    letter-spacing: .105em;
+    margin-bottom: 16px;
+  }
+  .hero .hero-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 37ch;
+    margin-bottom: 20px;
+  }
+  .hero .hero-actions {
+    gap: 7px 15px;
+    align-items: flex-start;
+  }
+}
+@media screen and (max-width:380px) {
+  .hero { min-height:615px; }
+  .hero .hero-content {
+    padding-top: 49px;
+    padding-bottom: 78px;
+  }
+  .hero .hero-content h1 {
+    font-size: 34px;
+  }
+  .hero .hero-content p {
+    font-size: 14.5px;
+    line-height: 1.62;
+  }
+}
