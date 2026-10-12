@@ -17,10 +17,10 @@ type Draft = { mode: string; tour: string; start: string; end: string; guests: s
 const interests = ['Wildlife', 'Primates', 'Culture & food', 'Lake & relaxation'];
 const communityTopics = [...communityAreas.map(area => ({ id: area.id, title: area.title })), { id: 'partnership', title: 'Organisation partnership' }, { id: 'general', title: 'I would like to discuss an idea' }];
 
-export function Planner({ journeys: tours, initialTour = '', initialMode = 'enquiry', initialFocus = 'general', community = false, today, online = false }: { journeys: TourSummary[]; initialTour?: string; initialMode?: string; initialFocus?: string; community?: boolean; today: string; online?: boolean }) {
+export function Planner({ journeys: tours, initialTour = '', initialMode = 'enquiry', initialFocus = 'general', initialStart = '', initialEnd = '', initialGuests = '2', community = false, today, online = false }: { journeys: TourSummary[]; initialTour?: string; initialMode?: string; initialFocus?: string; initialStart?: string; initialEnd?: string; initialGuests?: string; community?: boolean; today: string; online?: boolean }) {
   const { language, t } = useLanguage();
   const [step, setStep] = useState(1);
-  const [draft, setDraft] = useState<Draft>({ mode: initialMode === 'reservation' ? 'reservation' : 'enquiry', tour: tours.some(tour => tour.slug === initialTour) ? initialTour : '', start: '', end: '', guests: '2', name: '', email: '', phone: '', country: '', preferences: '', organisation: '', focus: communityTopics.some(topic => topic.id === initialFocus) ? initialFocus : 'general', interests: [], consent: false });
+  const [draft, setDraft] = useState<Draft>({ mode: initialMode === 'reservation' ? 'reservation' : 'enquiry', tour: tours.some(tour => tour.slug === initialTour) ? initialTour : '', start: initialStart, end: initialEnd, guests: initialGuests, name: '', email: '', phone: '', country: '', preferences: '', organisation: '', focus: communityTopics.some(topic => topic.id === initialFocus) ? initialFocus : 'general', interests: [], consent: false });
   const [budget,setBudget]=useState('Discuss my budget');
   const combinedPreferences=community ? draft.preferences : `${t('Budget range')}: ${t(budget)}\n${draft.preferences}`.trim();
   const [error, setError] = useState('');
