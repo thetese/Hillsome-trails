@@ -1150,3 +1150,71 @@ button:disabled { opacity: .6; cursor: not-allowed; }
   .home-community-photo.supplied-portrait { width:86%; margin:30px 0 0; }
   .destination-photo-story .photo-gallery { column-count:2; }
 }
+
+/* Handover refinement: direct contact, faster enquiries and featured journeys. */
+.contact-rail{background:var(--deep);color:#f7f5ee;font-size:13px;line-height:1.4}
+.contact-rail-inner{width:min(100%,1600px);margin:auto;padding:8px 7%;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.contact-rail-message{letter-spacing:.025em;opacity:.88}
+.contact-rail-links{display:flex;align-items:center;justify-content:flex-end;gap:25px;flex-wrap:wrap}
+.contact-rail-links a{display:inline-flex;align-items:center;gap:8px;color:#f7f5ee;white-space:nowrap;text-decoration:none}
+.contact-rail-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.contact-rail-links a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.quick-journey-shell{position:relative;z-index:3;max-width:1400px;margin:-22px auto 0;padding:25px 28px 17px;background:#fffcf5;border:1px solid var(--line);box-shadow:0 16px 45px rgba(25,54,40,.1)}
+.quick-journey-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:20px}
+.quick-journey-intro .eyebrow{font-size:11px;margin:0 0 7px;color:var(--forest);line-height:1.5}
+.quick-journey-intro h2{font-size:clamp(26px,2.5vw,35px);line-height:1.2;margin:0}
+.quick-journey-intro p{max-width:430px;font-size:14px;line-height:1.6;margin:0;color:var(--muted)}
+.quick-journey-form{display:grid;grid-template-columns:minmax(210px,1.5fr) minmax(150px,1fr) minmax(150px,1fr) minmax(100px,.67fr) auto;gap:10px;align-items:stretch}
+.quick-journey-field{display:flex;flex-direction:column;gap:5px;min-width:0;min-height:69px;margin:0;padding:9px 13px;background:white;border:1px solid #d0d6cd;font-size:14px;line-height:1.4;font-weight:500;color:var(--muted)}
+.quick-journey-field>span{display:block;font-size:12px;line-height:1.2;letter-spacing:.025em;font-weight:600}
+.quick-journey-field input,.quick-journey-field select{display:block;width:100%;min-width:0;min-height:27px;border:0;border-radius:0;padding:0;margin:0;background:white;box-shadow:none;font:inherit;font-size:15px;line-height:1.4;color:var(--ink)}
+.quick-journey-field:focus-within{outline:2px solid var(--forest);outline-offset:0}
+.quick-journey-submit{min-height:69px;white-space:nowrap;padding:12px 18px;font-size:15px;gap:10px}
+.quick-journey-disclaimer{display:flex;align-items:center;gap:8px;margin:11px 0 0;color:var(--muted);font-size:12px;line-height:1.55}
+.quick-journey-disclaimer svg{flex-shrink:0;color:var(--forest)}
+.featured-home-journeys{padding-top:70px;padding-bottom:74px}
+.featured-home-journeys .section-heading h2{max-width:680px}
+.tour-quick-request{margin:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0 17px}
+.tour-quick-heading{display:flex;align-items:center;gap:9px;font-size:15px;color:var(--forest);margin-bottom:13px}
+.tour-quick-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(92px,.6fr);gap:10px}
+.tour-quick-fields label{margin:0;font-size:13px;font-weight:600;line-height:1.5}
+.tour-quick-fields input{margin-top:7px;border:1px solid #c4cbc0;background:#fcfcf8;width:100%;min-width:0;min-height:44px;padding:9px 8px;font-size:15px}
+.tour-quick-fields input:focus-visible{outline:2px solid var(--forest);outline-offset:2px}
+.booking-card .tour-quick-submit{width:100%;min-height:47px;gap:8px;font-size:15px;line-height:1.4;margin:13px 0 6px;padding:11px}
+.booking-card .tour-quick-request p{font-size:12px;color:var(--muted);line-height:1.5;margin:4px 0 0}
+@media(max-width:1250px){
+ .quick-journey-shell{margin:-17px 4% 0}
+ .quick-journey-form{grid-template-columns:minmax(180px,1.4fr) repeat(2,minmax(135px,1fr))}
+ .quick-journey-travellers{grid-column:1/2}
+ .quick-journey-submit{grid-column:2/4}
+ .quick-journey-intro{align-items:flex-start}
+}
+@media(max-width:900px){
+ .contact-rail-message{display:none}
+ .contact-rail-inner{justify-content:center}
+ .quick-journey-intro{display:block}
+ .quick-journey-intro p{margin-top:10px;max-width:700px}
+ .quick-journey-form{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .quick-journey-destination{grid-column:1/-1}
+ .quick-journey-travellers{grid-column:auto}
+ .quick-journey-submit{grid-column:1/-1;min-height:52px}
+ .featured-home-journeys{padding-top:57px}
+}
+@media(max-width:600px){
+ .contact-rail-inner{padding:8px 4%;font-size:12px}
+ .contact-rail-links{gap:18px}
+ .contact-rail-email{display:none!important}
+ .quick-journey-shell{margin:0;padding:27px 6% 21px;box-shadow:none;border-left:0;border-right:0}
+ .quick-journey-intro .eyebrow{font-size:11px}
+ .quick-journey-intro h2{font-size:27px;line-height:1.3}
+ .quick-journey-intro p{font-size:14px}
+ .quick-journey-form{gap:10px}
+ .quick-journey-field{min-height:67px;padding:10px 11px}
+ .quick-journey-field>span{font-size:12px}
+ .quick-journey-field input,.quick-journey-field select{font-size:16px}
+ .quick-journey-travellers{grid-column:1/-1}
+ .quick-journey-disclaimer{font-size:12px;align-items:flex-start}
+ .quick-journey-disclaimer svg{margin-top:1px}
+ .featured-home-journeys{padding-top:58px;padding-bottom:55px}
+ .tour-quick-fields{grid-template-columns:minmax(0,1.4fr) minmax(90px,.7fr)}
+}
