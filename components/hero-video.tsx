@@ -5,11 +5,11 @@ import Image from '@/components/localized-image';
 
 /**
  * The still loads immediately. The supplied Welcome to RDA footage only starts
- * loading when motion and connection preferences allow it; the still remains
+ * playing when motion and connection preferences allow it; the still remains
  * visible until actual video playback begins.
  */
 export function HeroVideo() {
-  const [shouldPlay, setShouldPlay] = useState(false);
+  const [shouldPlay, setShouldPlay] = useState(true);
   const [videoReady, setVideoReady] = useState(false);
   const ref = useRef<HTMLVideoElement>(null);
 
@@ -32,7 +32,8 @@ export function HeroVideo() {
 
   useEffect(() => {
     const player = ref.current;
-    if (!shouldPlay || !player) return;
+    if (!player) return;
+    if (!shouldPlay) { player.pause(); setVideoReady(false); return; }
     const visible = new IntersectionObserver(([entry]) => {
       if (entry.isIntersecting && !document.hidden) {
         void player.play().catch(() => { /* Keep the still image if autoplay is blocked. */ });
@@ -51,7 +52,7 @@ export function HeroVideo() {
 
   return <div className="hero-moving-media" aria-hidden="true">
     <Image src="/images/hero.webp" alt="" fill priority sizes="100vw" />
-    {shouldPlay && <video
+    <video
       ref={ref}
       className={videoReady ? 'hero-video-ready' : ''}
       autoPlay
@@ -66,6 +67,6 @@ export function HeroVideo() {
     >
       <source src="/videos/welcome-rda-hero-mobile.mp4" type="video/mp4" media="(max-width: 700px)" />
       <source src="/videos/welcome-rda-hero.mp4" type="video/mp4" />
-    </video>}
+    </video>
   </div>;
 }
