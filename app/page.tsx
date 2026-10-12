@@ -1,7 +1,6 @@
 import Link from 'next/link';
-import { ArrowUpRight, ArrowDown, Check, Compass, Heart, MapPin } from 'lucide-react';
+import { ArrowUpRight, Check, Compass, Heart, MapPin } from 'lucide-react';
 import Image from '@/components/localized-image';
-import { LocalizedTag } from '@/components/localized-elements';
 import { Text } from '@/components/language';
 import { DestinationGrid } from '@/components/discovery';
 import { CTA, TourCard } from '@/components/ui';
@@ -32,8 +31,7 @@ export default function Home() {
     <section className="hero">
       <HeroVideo />
       <div className="hero-shade" />
-      <div className="hero-content"><span className="eyebrow"><Text>A THOUSAND HILLS. A WORLD OF STORIES.</Text></span><h1><Text>Rwanda, closer</Text><br /><Text>to the </Text><em><Text>heart.</Text></em></h1><p><Text>The forests, the savannah, the people you meet. Discover Rwanda with those who call it home.</Text></p><div className="hero-actions"><Link className="button cream" href="#experiences"><Text>Find what moves you</Text><ArrowDown size={19}/></Link><Link className="hero-secondary" href="#people"><Text>Meet your local guides</Text><ArrowUpRight size={17}/></Link></div></div>
-      <div className="hero-foot"><span><MapPin size={15} /><Text>Volcanoes National Park, Rwanda</Text></span><LocalizedTag as="a" href="#services" aria-label="Discover the story below"><ArrowDown size={20} /></LocalizedTag><span><Text>LOCALLY ROOTED. PERSONALLY CRAFTED.</Text></span></div>
+      <div className="hero-content"><span className="eyebrow"><Text>A THOUSAND HILLS. A WORLD OF STORIES.</Text></span><h1><Text>Rwanda, closer</Text><br /><Text>to the </Text><em><Text>heart.</Text></em></h1><p><Text>The forests, the savannah, the people you meet. Discover Rwanda with those who call it home.</Text></p></div>
     </section>
     <TrustBar/><div className="promise"><span><Compass /><Text>Designed around you</Text></span><span><MapPin /><Text>Guided by local knowledge</Text></span><span><Heart /><Text>Travel with connection</Text></span></div>
     <section className="home-welcome" id="services">
