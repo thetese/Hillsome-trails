@@ -1,0 +1,61 @@
+name: Verify Live Hillsome Hero Video
+on:
+  push:
+    branches:
+      - test/hero-video-playback-2026-10-12
+    paths:
+      - .github/workflows/check-hero-video.yml
+permissions:
+  contents: read
+jobs:
+  playback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.57.0
+          npx playwright install --with-deps chromium
+      - name: Measure real HTML5 video playback across viewport sizes
+        env:
+          SITE_URL: https://hillsometrails-five.vercel.app/
+        run: |
+          node <<'NODE'
+          const { chromium } = require('playwright');
+          (async () => {
+            const browser = await chromium.launch({headless: true, args: ['--autoplay-policy=no-user-gesture-required', '--no-sandbox']});
+            for (const config of [{name:'desktop',width:1440,height:900,mobile:false},{name:'mobile',width:390,height:844,mobile:true}]) {
+              const context = await browser.newContext({viewport:{width:config.width,height:config.height},isMobile:config.mobile,hasTouch:config.mobile,reducedMotion:'no-preference'});
+              const page = await context.newPage();
+              const errors=[];
+              page.on('pageerror',err=>errors.push(err.message));
+              const responses=[];
+              page.on('response',res => {if(res.url().includes('welcome-rda-hero'))responses.push({status:res.status(),url:res.url(),type:res.headers()['content-type']||''});});
+              await page.goto(process.env.SITE_URL,{waitUntil:'domcontentloaded',timeout:60000});
+              await page.waitForTimeout(12000);
+              const result = await page.evaluate(async()=>{
+                const video = document.querySelector('section.hero video');
+                if(!video) return {exists:false};
+                const first = video.currentTime;
+                const initialReady = video.readyState;
+                await new Promise(r=>setTimeout(r,2500));
+                return {exists:true,autoplay:video.autoplay,muted:video.muted,loop:video.loop,playsInline:video.playsInline,paused:video.paused,readyState:video.readyState,initialReady,currentTime:video.currentTime,advance:video.currentTime-first,currentSrc:video.currentSrc,videoWidth:video.videoWidth,videoHeight:video.videoHeight,error:video.error?.message||null,opacity:getComputedStyle(video).opacity,reducedMotion:matchMedia('(prefers-reduced-motion: reduce)').matches,saveData:navigator.connection?.saveData||false,contentVisible:!!document.querySelector('.hero-content h1')};
+              });
+              console.log('PLAYBACK RESULT '+config.name+': '+JSON.stringify({result,responses,errors}));
+              if(!result.exists)throw Error(config.name+' missing video');
+              if(!result.currentSrc.includes(config.mobile ? 'welcome-rda-hero-mobile.mp4':'welcome-rda-hero.mp4'))throw Error(config.name+' wrong source '+result.currentSrc);
+              if(!result.muted||!result.loop||!result.autoplay)throw Error(config.name+' missing native autoplay flags');
+              if(result.paused||result.advance<0.5||result.readyState<2||result.error)throw Error(config.name+' video not advancing');
+              if(Number(result.opacity)<0.8)throw Error(config.name+' video remains invisible');
+              if(errors.length)throw Error(config.name+' JS errors');
+              await context.close();
+            }
+            const reduced = await browser.newContext({viewport:{width:1280,height:800},reducedMotion:'reduce'});
+            const page=await reduced.newPage();
+            await page.goto(process.env.SITE_URL,{waitUntil:'domcontentloaded',timeout:60000});
+            await page.waitForTimeout(3500);
+            console.log('REDUCED MOTION '+JSON.stringify(await page.evaluate(()=>({pref:matchMedia('(prefers-reduced-motion: reduce)').matches,videoPresent:!!document.querySelector('section.hero video'),display:getComputedStyle(document.querySelector('section.hero video')).display,paused:document.querySelector('section.hero video').paused}))));
+            await browser.close();
+          })().catch(e=>{console.error('PLAYBACK FAILED:',e);process.exit(1)});
+          NODE
