@@ -21,7 +21,7 @@ const homeServices = [
   { title: 'Gorilla trekking in Rwanda', href: '/rwanda/volcanoes' },
   { title: 'Akagera Big Five safaris', href: '/rwanda/akagera' },
   { title: 'Chimpanzee trekking in Nyungwe', href: '/rwanda/nyungwe' },
-  { title: 'Tailor-made Rwanda tours', href: '/services#personal-journeys' },
+  { title: 'Lake Kivu & Relaxation', href: '/rwanda/lake-kivu' },
   { title: 'Community, Culture & Heritage', href: '/rwanda/culture' },
   { title: 'Inclusive & accessible travel', href: '/accessible-travel' },
 ];
