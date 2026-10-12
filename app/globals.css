@@ -1435,3 +1435,71 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 @media print {
   .header.site-header { display: none!important; }
 }
+
+/* Mobile hero: a quieter first screen, with room for the actual Rwanda video. */
+@media screen and (max-width:700px) {
+  html { scroll-padding-top: 60px; }
+  .header.site-header {
+    height: 60px;
+    padding-inline: 6%;
+  }
+  .header.site-header .brand {
+    min-height: 48px;
+  }
+  .header.site-header .brand img {
+    width: 89px;
+    height: 45px;
+  }
+  .header.site-header .menu-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .header.site-header .menu-button svg {
+    width: 22px;
+    height: 22px;
+  }
+  .header.site-header .nav {
+    top: 60px;
+    max-height: calc(100svh - 60px);
+  }
+  .hero {
+    height: auto;
+    min-height: 585px;
+    max-height: none;
+  }
+  .hero-foot { display: none; }
+  .hero .hero-actions .button {
+    width: auto;
+    max-width: 100%;
+    min-height: 48px;
+    padding: 11px 18px;
+    gap: 14px;
+    font-size: 15px;
+    line-height: 1.45;
+  }
+  .hero .hero-actions .button svg {
+    width: 17px;
+    height: 17px;
+  }
+  .hero .hero-actions .hero-secondary {
+    width: fit-content;
+    min-height: 38px;
+    display: inline-flex;
+    gap: 8px;
+    font-size: 14px;
+    text-underline-offset: 4px;
+  }
+  .whatsapp-dock {
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    bottom: calc(76px + env(safe-area-inset-bottom));
+    right: 14px;
+    box-shadow: 0 4px 14px #0002;
+  }
+  .whatsapp-dock svg { width: 22px; height: 22px; }
+}
+@media screen and (max-width:380px) {
+  .hero { min-height: 615px; }
+  .hero .hero-actions .button { padding-inline: 15px; }
+}
