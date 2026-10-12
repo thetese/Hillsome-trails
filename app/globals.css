@@ -1218,3 +1218,63 @@ button:disabled { opacity: .6; cursor: not-allowed; }
  .featured-home-journeys{padding-top:58px;padding-bottom:55px}
  .tour-quick-fields{grid-template-columns:minmax(0,1.4fr) minmax(90px,.7fr)}
 }
+
+/* Story-first journey: offer discovery before dates, and leave dates optional. */
+.reviews-extra-link{max-width:1600px;margin:-46px auto 56px;padding:0 7%}
+.quick-journey-shell{margin:65px auto 70px;box-shadow:0 10px 28px rgba(25,54,40,.045);border-color:#d8d8cc}
+.quick-journey-intro{align-items:center}
+.quick-journey-intro p{font-size:15px;line-height:1.7}
+.quick-journey-submit{background:var(--deep);border-color:var(--deep)}
+.tour-dates-optional{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:10px 0 18px;padding:0}
+.tour-dates-optional>summary{list-style-position:inside;cursor:pointer;color:var(--forest);padding:16px 0;font-weight:500;font-size:15px;line-height:1.5}
+.tour-dates-optional>summary:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+.tour-dates-optional[open]>summary{border-bottom:1px solid var(--line)}
+.tour-dates-optional .tour-quick-request{border:0;margin:0;padding:16px 0}
+.booking-card .button.outline{background:white;color:var(--forest);border-color:var(--forest)}
+.booking-card .button.outline:hover{background:var(--sand)}
+@media(max-width:1250px){.quick-journey-shell{margin:55px 4% 58px}}
+@media(max-width:700px){
+ .reviews-extra-link{margin:-10px auto 30px;padding:0 7%}
+ .quick-journey-shell{margin:35px 0 45px;border-color:var(--line)}
+ .quick-journey-intro p{font-size:15px}
+ .tour-dates-optional>summary{padding:16px 0}
+}
+@media print{.contact-rail,.quick-journey-shell,.reviews-extra-link{display:none!important}}
+
+/* Three grounded Hillsome Journal articles, composed like a small travel magazine. */
+.home-journal{padding-top:84px;padding-bottom:88px}
+.home-journal-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:20px;align-items:stretch}
+.home-journal-story{min-width:0;overflow:hidden;border:1px solid var(--line);background:#fffdf7}
+.home-journal-story>a{display:grid;grid-template-columns:40% minmax(0,1fr);min-height:235px;height:100%;color:var(--ink);text-decoration:none}
+.home-journal-story.lead{grid-row:span 2}
+.home-journal-story.lead>a{display:flex;flex-direction:column}
+.home-journal-picture{position:relative;overflow:hidden;min-width:0;min-height:235px}
+.home-journal-picture img{object-fit:cover;transition:transform .55s}
+.home-journal-story:hover .home-journal-picture img{transform:scale(1.035)}
+.home-journal-story.lead .home-journal-picture{min-height:325px}
+.home-journal-caption{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;padding:25px 24px 27px}
+.home-journal-story.lead .home-journal-caption{padding:32px 34px 34px}
+.home-journal-caption .eyebrow{margin:0;color:var(--muted);font-size:12px}
+.home-journal-caption h3{font-size:clamp(23px,2vw,32px);line-height:1.2;margin:0}
+.home-journal-story.lead .home-journal-caption h3{font-size:clamp(27px,2.4vw,38px)}
+.home-journal-caption p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.home-journal-open{display:inline-flex;align-items:center;gap:8px;color:var(--forest);font-size:14px;font-weight:600;margin-top:6px}
+.home-journal-story>a:focus-visible{outline:3px solid var(--forest);outline-offset:-3px}
+@media(max-width:1060px){
+ .home-journal-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .home-journal-story:not(.lead)>a{display:flex;flex-direction:column}
+ .home-journal-story:not(.lead) .home-journal-picture{min-height:165px}
+ .home-journal-caption{padding:20px}
+ .home-journal-caption h3{font-size:26px}
+}
+@media(max-width:700px){
+ .home-journal{padding-top:48px;padding-bottom:56px}
+ .home-journal-layout{grid-template-columns:minmax(0,1fr);gap:15px}
+ .home-journal-story.lead{grid-row:auto}
+ .home-journal-story>a,.home-journal-story.lead>a{display:flex;flex-direction:column}
+ .home-journal-story .home-journal-picture,.home-journal-story.lead .home-journal-picture,.home-journal-story:not(.lead) .home-journal-picture{min-height:205px;height:225px}
+ .home-journal-story .home-journal-caption,.home-journal-story.lead .home-journal-caption{padding:22px}
+ .home-journal-caption h3,.home-journal-story.lead .home-journal-caption h3{font-size:27px}
+ .home-journal-caption p{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.home-journal-picture img{transition:none}}
