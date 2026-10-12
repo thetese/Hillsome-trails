@@ -1,0 +1,46 @@
+.hero{background:#162820;color:#f9f6ec;padding:clamp(74px,9vw,142px) max(24px,calc((100vw - 1120px)/2)) clamp(56px,7vw,90px);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:430px;height:430px;border-radius:50%;right:-190px;top:-200px;border:1px solid rgba(198,215,170,.17);box-shadow:0 0 0 85px rgba(198,215,170,.035),0 0 0 170px rgba(198,215,170,.025);pointer-events:none}
+.heroInner{max-width:930px;position:relative;z-index:1}
+.kicker,.number{display:block;font-size:12px;letter-spacing:.14em;font-weight:650;text-transform:uppercase}
+.kicker{color:#c7d2af;margin-bottom:24px}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(37px,5.2vw,70px);line-height:1.09;letter-spacing:-.035em;max-width:900px;margin:0}
+.hero h1 em,.container h2 em{font-weight:400;color:#b9c8a5}
+.hero p{max-width:660px;color:#e0e4d9;font-size:clamp(16px,1.6vw,19px);line-height:1.8;margin:24px 0 0}
+.jumpLinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.jumpLinks a{display:inline-flex;align-items:center;gap:8px;color:#f9f6ec;border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:11px 17px;text-decoration:none;font-size:14px;transition:background .2s}
+.jumpLinks a:hover,.jumpLinks a:focus-visible{background:rgba(255,255,255,.1)}
+.container{max-width:1160px;margin:0 auto;padding:0 24px 100px}
+.reviewNote{background:#fff9e8;border-left:4px solid #b88a28;padding:20px 24px;margin:42px 0 66px;border-radius:0 12px 12px 0;color:#433923}
+.reviewNote strong{display:block;font-size:16px;margin-bottom:6px}
+.reviewNote p{margin:0;line-height:1.65;font-size:15px;max-width:900px}
+.lead{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(28px,6vw,100px);padding:5px 0 75px}
+.number{color:#737f60;margin-bottom:18px}
+.container h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(33px,4vw,52px);font-weight:400;line-height:1.17;letter-spacing:-.026em;margin:0 0 24px;color:#1f3326}
+.container h2 em{color:#7c8b66}
+.lead p,.sectionHeading p,.nextStep p{font-size:17px;line-height:1.78;color:#4c5a4e;margin:0 0 16px}
+.lead .qualifier{font-size:14px;border-left:2px solid #a7ae91;padding-left:16px;color:#647063;margin-top:20px}
+.policySection{border-top:1px solid #d9dfd4;padding:66px 0 78px;scroll-margin-top:100px}
+.sectionHeading{max-width:800px;margin-bottom:34px}
+.sectionHeading h2{margin-bottom:12px}
+.tableScroll{overflow-x:auto;border:1px solid #dfe5db;border-radius:16px}
+.policyTable{border-collapse:collapse;width:100%;min-width:580px;font-size:16px;background:#fff}
+.policyTable thead{background:#e6ece2}
+.policyTable th,.policyTable td{text-align:left;vertical-align:top;padding:24px 26px;border-bottom:1px solid #e3e8de}
+.policyTable tbody tr:last-child th,.policyTable tbody tr:last-child td{border-bottom:0}
+.policyTable thead th{color:#304335;font-size:13px;text-transform:uppercase;letter-spacing:.09em;font-weight:650}
+.policyTable tbody th{width:40%;font-size:17px;color:#283a2c;font-weight:620}
+.policyTable strong{font-size:20px;color:#315840}
+.policyTable p{margin:5px 0 0;line-height:1.7;color:#4e594c}
+.policyTable small,.detailCard small{display:block;color:#6b776b;font-size:13px;line-height:1.55;margin-top:8px}
+.detailGrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.detailCard{background:#f4f6f0;border:1px solid #e2e8db;border-radius:16px;padding:34px;min-height:235px}
+.cardNumber{display:block;color:#87987d;font-size:13px;margin-bottom:28px}
+.detailCard h3{font-size:22px;line-height:1.25;font-weight:550;color:#273b2b;margin:0 0 16px}
+.detailCard p{font-size:16px;line-height:1.75;color:#4e5d50;margin:0}
+.nextStep{display:grid;grid-template-columns:.83fr 1.17fr;gap:clamp(24px,5vw,80px);padding:46px;background:#eef2e9;border-radius:18px;margin:8px 0 44px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:26px}
+.bookingSteps{padding:25px 0 35px}
+.bottomLinks{display:flex;flex-wrap:wrap;gap:24px;border-top:1px solid #dce2d6;padding-top:27px}
+.bottomLinks a{font-size:15px;color:#375b44;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.hero{padding:72px 20px 56px}.container{padding:0 18px 72px}.reviewNote{margin:28px 0 48px;padding:18px}.lead,.nextStep{grid-template-columns:1fr;gap:16px}.lead{padding-bottom:50px}.policySection{padding:48px 0 58px}.detailGrid{grid-template-columns:1fr}.detailCard{min-height:auto;padding:25px}.nextStep{padding:28px 22px}.policyTable th,.policyTable td{padding:20px}.jumpLinks a{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.jumpLinks a{transition:none}}
