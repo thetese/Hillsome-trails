@@ -1,0 +1,65 @@
+name: Visual QA — mobile hero refinement
+on:
+  push:
+    branches: [test/mobile-hero-visual-qa-2026-10-12]
+    paths:
+      - .github/workflows/verify-mobile-hero.yml
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Chromium
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.57.0
+          npx playwright install --with-deps chromium
+      - name: Verify production on desktop, iPhone and narrow phones
+        env:
+          SITE_URL: https://hillsometrails-five.vercel.app/
+        run: |
+          node <<'NODE'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const browser=await chromium.launch({headless:true,args:['--autoplay-policy=no-user-gesture-required','--no-sandbox']});
+            for(const width of [1440,900,414,390,375,320]){
+              const mobile=width<=700;
+              const context=await browser.newContext({viewport:{width,height:mobile?896:900},isMobile:mobile,hasTouch:mobile,reducedMotion:'no-preference'});
+              const page=await context.newPage();
+              const errors=[];page.on('pageerror',e=>errors.push(e.message));
+              await page.goto(process.env.SITE_URL,{waitUntil:'domcontentloaded',timeout:60000});
+              await page.waitForTimeout(1800);
+              const data=await page.evaluate(()=>{
+                const $=s=>document.querySelector(s);
+                const rect=s=>$(s)?.getBoundingClientRect();
+                const hdr=rect('.site-header'),hero=rect('section.hero'),heading=rect('.hero-content h1'),desc=rect('.hero-content p'),btn=rect('.hero-actions .button');
+                const video=$('section.hero video');
+                return {viewport:window.innerWidth,docWidth:document.documentElement.scrollWidth,headerHeight:hdr?.height,
+                  logoWidth:rect('.site-header .brand img')?.width,menuDisplay:getComputedStyle($('.site-header .menu-button')).display,
+                  heroHeight:hero?.height,headlinePx:parseFloat(getComputedStyle($('.hero-content h1')).fontSize),
+                  headlineRight:heading?.right,headlineBottom:heading?.bottom,descRight:desc?.right,
+                  description:$('.hero-content p')?.textContent?.trim(),ctaHeight:btn?.height,ctaBottom:btn?.bottom,
+                  videoSrc:video?.currentSrc,videoOpacity:video?getComputedStyle(video).opacity:null,
+                  footDisplay:getComputedStyle($('.hero-foot')).display,
+                  whatsappWidth:rect('.whatsapp-dock')?.width
+                };
+              });
+              console.log('RESPONSIVE '+width+' '+JSON.stringify({data,errors}));
+              if(data.docWidth>width+1)throw Error('overflow @'+width);
+              if(data.headlineRight>width+2||data.descRight>width+2)throw Error('copy clipped @'+width);
+              if(data.ctaBottom>data.heroHeight+data.headerHeight+2)throw Error('CTA outside hero @'+width);
+              if(!data.videoSrc?.includes('welcome-rda-hero'))throw Error('missing video @'+width);
+              if(errors.length)throw Error('JS error @'+width+':'+errors);
+              if(mobile){
+                if(data.headerHeight>61||data.logoWidth>91||data.heroHeight>680||data.ctaHeight>53||data.headlinePx>42||data.footDisplay!=='none'||data.whatsappWidth>46)throw Error('mobile density regressions @'+width+':'+JSON.stringify(data));
+                await page.locator('.site-header .menu-button').click();
+                if(!(await page.locator('.site-header .nav.open').isVisible()))throw Error('mobile menu inaccessible @'+width);
+                if(await page.locator('.site-header .nav-secondary a').count()<3)throw Error('missing secondary links @'+width);
+              }else if(data.headerHeight>80||data.headlinePx<44)throw Error('desktop header/hero regression @'+width);
+              await context.close();
+            }
+            await browser.close();
+          })().catch(e=>{console.error('QA FAILURE',e);process.exit(1)});
+          NODE
