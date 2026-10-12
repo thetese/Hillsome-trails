@@ -1,0 +1,71 @@
+name: Verify Centered Cinematic Hero
+on:
+  push:
+    branches: [test/centered-hero-visual-qa-2026-10-12]
+    paths: [.github/workflows/verify-centered-hero.yml]
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare browser
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.57.0
+          npx playwright install --with-deps chromium
+      - name: Inspect the actual live hero on desktop and mobile
+        env:
+          SITE_URL: https://hillsometrails-five.vercel.app/
+        run: |
+          node <<'NODE'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const browser=await chromium.launch({headless:true,args:['--autoplay-policy=no-user-gesture-required','--no-sandbox']});
+            for(const width of [1600,1024,768,414,390,375,320]){
+              const mobile=width<=700;
+              const context=await browser.newContext({viewport:{width,height:mobile?844:900},isMobile:mobile,hasTouch:mobile,reducedMotion:'no-preference'});
+              const page=await context.newPage();
+              const errors=[];page.on('pageerror',e=>errors.push(e.message));
+              await page.goto(process.env.SITE_URL,{waitUntil:'domcontentloaded',timeout:60000});
+              await page.waitForTimeout(2500);
+              const report=await page.evaluate(async()=>{
+                const $=s=>document.querySelector(s);
+                const rect=s=>$(s)?.getBoundingClientRect();
+                const title=rect('.hero-content h1'),desc=rect('.hero-content p'),copy=rect('.hero > .hero-content'),hero=rect('.hero');
+                const video=$('section.hero video');
+                const time=video?.currentTime;
+                await new Promise(r=>setTimeout(r,1300));
+                return {
+                  viewport:innerWidth,documentWidth:document.documentElement.scrollWidth,heroLinks:document.querySelectorAll('section.hero a').length,
+                  heroButtons:document.querySelectorAll('section.hero button').length,
+                  heroFoot:!!document.querySelector('section.hero .hero-foot'),
+                  title:document.querySelector('section.hero h1')?.innerText,
+                  headingCenter:title?title.x+title.width/2:0,
+                  paragraphCenter:desc?desc.x+desc.width/2:0,
+                  copyCenterX:copy?copy.x+copy.width/2:0,
+                  heroCenterX:hero?hero.x+hero.width/2:0,
+                  copyCenterY:copy?copy.y+copy.height/2:0,
+                  heroCenterY:hero?hero.y+hero.height/2:0,
+                  copyAlign:getComputedStyle($('.hero > .hero-content')).textAlign,
+                  shade:getComputedStyle($('.hero > .hero-shade')).backgroundImage,
+                  headerHeight:rect('.site-header')?.height,
+                  videoSrc:video?.currentSrc,videoReady:video?.readyState,videoPaused:video?.paused,
+                  videoAdvance:video?video.currentTime-time:0,videoOpacity:video?getComputedStyle(video).opacity:null
+                }
+              });
+              console.log('HERO QA '+width+' '+JSON.stringify({report,errors}));
+              if(report.heroLinks||report.heroButtons||report.heroFoot) throw Error('Hero controls still present '+width);
+              if(report.copyAlign!=='center')throw Error('Text not centered '+width);
+              if(Math.abs(report.headingCenter-report.heroCenterX)>6||Math.abs(report.paragraphCenter-report.heroCenterX)>6)throw Error('Copy not horizontally centered '+width);
+              if(Math.abs(report.copyCenterY-report.heroCenterY)>68)throw Error('Copy not vertically centered '+width);
+              if(report.documentWidth>width+1)throw Error('Overflow '+width);
+              if(!report.shade?.includes('0.2'))throw Error('Softer shade not applied '+width);
+              if(!report.videoSrc?.includes('welcome-rda-hero')||report.videoPaused||report.videoAdvance<.7||report.videoOpacity!=='1')throw Error('Video regression '+width);
+              if(errors.length)throw Error('JS errors '+width+':'+errors.join(';'));
+              await context.close();
+            }
+            await browser.close();
+          })().catch(e=>{console.error('QA FAILED',e);process.exit(1)});
+          NODE
