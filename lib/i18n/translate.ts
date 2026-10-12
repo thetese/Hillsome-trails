@@ -3,8 +3,9 @@ import content from './content.json';
 import auditContent from './audit-content.json';
 import featuresContent from './features-content.json';
 import aboutContent from './about-content.json';
+import staysContent from './stays-content.json';
 import type { Language } from './language';
-const catalogue: Record<string, readonly string[]> = { ...content, ...auditContent, ...featuresContent, ...aboutContent, ...messages };
+const catalogue: Record<string, readonly string[]> = { ...content, ...auditContent, ...featuresContent, ...aboutContent, ...staysContent, ...messages };
 export function translate(text: string, language: Language): string {
   if (language === 'en') return text;
   const key = text.trim().replace(/\s+/g, ' ');
