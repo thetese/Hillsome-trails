@@ -1,0 +1,42 @@
+name: Prepare Hillsome hero footage
+on:
+  push:
+    branches:
+      - feature/welcome-rda-hero-video-2026-10-12
+    paths:
+      - .github/workflows/prepare-welcome-rda.yml
+permissions:
+  contents: write
+jobs:
+  transcode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download exact video from Dropbox and produce web-optimized hero
+        shell: bash
+        env:
+          TEMP_SOURCE_URL: "https://uc144142639621cdefc11b207805.dl.dropboxusercontent.com/cd/0/get/DJ1zKkJDi_bZRX26WbtgXvftcBBSb5er7FUSY0nyW543__8ebb8t-cJve2q48TRdhcvEGY_WaTzH_zLh061B2_sGc1RzSDt0SwMKvuMcKSuaYKiyBfIU3fbH-4Wui6vtjaZDAukBrblH_Gut6wCo4lGhGTDrpaOKukTJKty-6H6MSQ/file?c_luid=cab50916"
+        run: |
+          set -euo pipefail
+          mkdir -p public/videos
+          curl --fail --silent --show-error --location --retry 0 --max-time 300 --output /tmp/welcome-rda-original.mp4 "$TEMP_SOURCE_URL"
+          test "$(stat -c%s /tmp/welcome-rda-original.mp4)" -gt 1000000
+          ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of default=noprint_wrappers=1 /tmp/welcome-rda-original.mp4
+          ffmpeg -hide_banner -loglevel error -y -ss 4 -i /tmp/welcome-rda-original.mp4 -t 18 -an -vf "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=24,format=yuv420p" -c:v libx264 -preset veryfast -crf 28 -maxrate 1900k -bufsize 3800k -movflags +faststart -pix_fmt yuv420p public/videos/welcome-rda-hero.mp4
+          ffmpeg -hide_banner -loglevel error -y -ss 4 -i /tmp/welcome-rda-original.mp4 -t 18 -an -vf "scale=854:480:force_original_aspect_ratio=increase,crop=854:480,fps=24,format=yuv420p" -c:v libx264 -preset veryfast -crf 30 -maxrate 850k -bufsize 1700k -movflags +faststart -pix_fmt yuv420p public/videos/welcome-rda-hero-mobile.mp4
+          ffmpeg -hide_banner -loglevel error -y -ss 11 -i /tmp/welcome-rda-original.mp4 -frames:v 1 -vf "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720" -q:v 4 public/images/welcome-rda-poster.jpg
+          test "$(stat -c%s public/videos/welcome-rda-hero.mp4)" -lt 12000000
+          test "$(stat -c%s public/videos/welcome-rda-hero-mobile.mp4)" -lt 7000000
+          echo "Processed video sizes in bytes:"
+          wc -c public/videos/welcome-rda-hero.mp4 public/videos/welcome-rda-hero-mobile.mp4 public/images/welcome-rda-poster.jpg
+          rm /tmp/welcome-rda-original.mp4
+      - name: Commit generated footage to feature branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/videos/welcome-rda-hero.mp4 public/videos/welcome-rda-hero-mobile.mp4 public/images/welcome-rda-poster.jpg
+          git commit -m "Add optimized Welcome to RDA hero video and poster"
+          git push origin HEAD:feature/welcome-rda-hero-video-2026-10-12
