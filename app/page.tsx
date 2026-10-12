@@ -9,6 +9,7 @@ import { QuickJourneyStart } from '@/components/quick-journey';
 import { tours } from '@/lib/tours';
 import { TrustBar, BookingSteps } from '@/components/travel-support';
 import { TravellerReviews } from '@/components/traveller-reviews';
+import { HeroVideo } from '@/components/hero-video';
 import { launchArticles } from '@/lib/journal';
 
 const moments = [
@@ -29,7 +30,7 @@ const homeServices = [
 export default function Home() {
   return <>
     <section className="hero">
-      <Image src="/images/hero.webp" alt="Mountain gorilla in Rwanda’s lush forest" fill priority sizes="100vw" />
+      <HeroVideo />
       <div className="hero-shade" />
       <div className="hero-content"><span className="eyebrow"><Text>A THOUSAND HILLS. A WORLD OF STORIES.</Text></span><h1><Text>Rwanda, closer</Text><br /><Text>to the </Text><em><Text>heart.</Text></em></h1><p><Text>Extraordinary places. Genuine connections.</Text><br /><Text>Gorilla trekking, Akagera Big Five safaris and private Rwanda tours, planned by our local team.</Text></p><div className="hero-actions"><Link className="button cream" href="#experiences"><Text>Find what moves you</Text><ArrowDown size={19}/></Link><Link className="hero-secondary" href="#people"><Text>Meet your local guides</Text><ArrowUpRight size={17}/></Link></div></div>
       <div className="hero-foot"><span><MapPin size={15} /><Text>Volcanoes National Park, Rwanda</Text></span><LocalizedTag as="a" href="#services" aria-label="Discover the story below"><ArrowDown size={20} /></LocalizedTag><span><Text>LOCALLY ROOTED. PERSONALLY CRAFTED.</Text></span></div>
