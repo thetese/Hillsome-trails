@@ -257,6 +257,8 @@
 
 /* The homepage on a phone should frame the film, not fill it with type. */
 @media screen and (max-width:700px) {
+  html { scroll-padding-top:60px; }
+  .hero { min-height:585px; }
   .hero .hero-content {
     padding: 52px 7% 80px;
     max-width: none;
@@ -286,6 +288,7 @@
   }
 }
 @media screen and (max-width:380px) {
+  .hero { min-height:615px; }
   .hero .hero-content {
     padding-top: 49px;
     padding-bottom: 78px;
