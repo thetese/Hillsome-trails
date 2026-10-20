@@ -39,7 +39,7 @@ export function Header() {
       }
     }}>
       <Link className="brand" href="/" aria-label={t('Hillsome Trails home')} onClick={closeMenu}>
-        <Image src="/images/Logo-Hillsome-1.svg" alt="Hillsome Trails" width={124} height={62} priority />
+        <Image src="/images/hillsome-trails-logo.svg" alt="Hillsome Trails" width={208} height={56} priority />
       </Link>
       <button
         ref={toggle}
