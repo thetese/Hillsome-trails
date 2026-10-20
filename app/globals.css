@@ -1541,3 +1541,17 @@ button:disabled { opacity: .6; cursor: not-allowed; }
     background: linear-gradient(180deg, rgba(9,30,22,.42), rgba(8,27,20,.42));
   }
 }
+
+/* About page hero: restores the original scenic, blue-toned Hillsome Trails introduction. */
+.about-hero{min-height:570px;height:min(72vw,760px);max-height:760px;position:relative;isolation:isolate;overflow:hidden;background:#507aa5;color:#fff;display:flex;align-items:center}
+.about-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;z-index:-2}
+.about-hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(31,72,123,.72) 0%,rgba(42,91,146,.42) 52%,rgba(25,62,104,.16) 100%),linear-gradient(0deg,rgba(23,56,91,.42),transparent 55%)}
+.about-hero-content{width:100%;max-width:1150px;padding:72px 7% 90px}
+.about-hero .eyebrow{color:#fff;letter-spacing:.2em;margin-bottom:22px}
+.about-hero h1{font-size:clamp(46px,7.2vw,100px);line-height:.98;letter-spacing:-.04em;max-width:1050px;margin:0 0 24px;color:#fff;text-shadow:0 2px 20px #17395a30}
+.about-hero h2{font-size:clamp(25px,3.4vw,48px);line-height:1.12;max-width:700px;margin:0 0 32px;color:#fff}
+.about-hero-links{display:flex;gap:14px;flex-wrap:wrap}
+.about-hero-links a{display:inline-flex;align-items:center;gap:20px;padding:13px 18px;background:rgba(39,72,119,.78);border:1px solid rgba(255,255,255,.24);color:#fff;font-family:var(--font-serif),Georgia,serif;font-style:italic;font-size:17px;transition:background .2s,transform .2s}
+.about-hero-links a:hover{background:rgba(29,55,96,.94);transform:translateY(-2px)}
+.about-hero-caption{position:absolute;right:7%;bottom:25px;color:#fff;font-size:10px;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 8px #142f4a}
+@media(max-width:700px){.about-hero{height:68svh;min-height:480px;max-height:680px}.about-hero-content{padding:55px 6% 75px}.about-hero h1{font-size:clamp(43px,11vw,68px)}.about-hero h2{font-size:clamp(25px,6.5vw,36px)}.about-hero-links a{font-size:15px;padding:12px 14px;gap:12px}.about-hero-caption{left:6%;right:6%;font-size:9px;line-height:1.5}}
