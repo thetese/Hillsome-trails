@@ -75,10 +75,19 @@ export async function generateMetadata() {
 
 export default function Page() {
   return <>
-    <section className="page-intro">
-      <span className="eyebrow"><Text>ABOUT HILLSOME TRAILS</Text></span>
-      <h1><Text>The Hillsome Trails</Text><br /><em><Text>travel story</Text></em></h1>
-      <p><Text>Hillsome Trails – Explore Rwanda with purpose, comfort, and heart.</Text></p>
+    <section className="about-hero" aria-labelledby="about-hero-title">
+      <Image src="/images/rwanda-hills.webp" alt="The green hills and mountain landscape of Rwanda" fill priority sizes="100vw" />
+      <div className="about-hero-shade" />
+      <div className="about-hero-content">
+        <span className="eyebrow"><Text>ABOUT HILLSOME TRAILS</Text></span>
+        <h1 id="about-hero-title"><Text>About Hillsome Trails</Text></h1>
+        <h2><Text>The Hillsome Trails travel story</Text></h2>
+        <div className="about-hero-links">
+          <Link href="/tours"><Text>Day Tours</Text><ArrowUpRight size={17} /></Link>
+          <Link href="/tours?duration=multi-day"><Text>Multi Day Tours</Text><ArrowUpRight size={17} /></Link>
+        </div>
+      </div>
+      <span className="about-hero-caption"><Text>Rwanda — a journey through the land of a thousand hills</Text></span>
     </section>
 
     <section className="story-split">
