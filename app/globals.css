@@ -1555,3 +1555,23 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 .about-hero-links a:hover{background:rgba(29,55,96,.94);transform:translateY(-2px)}
 .about-hero-caption{position:absolute;right:7%;bottom:25px;color:#fff;font-size:10px;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 8px #142f4a}
 @media(max-width:700px){.about-hero{height:68svh;min-height:480px;max-height:680px}.about-hero-content{padding:55px 6% 75px}.about-hero h1{font-size:clamp(43px,11vw,68px)}.about-hero h2{font-size:clamp(25px,6.5vw,36px)}.about-hero-links a{font-size:15px;padding:12px 14px;gap:12px}.about-hero-caption{left:6%;right:6%;font-size:9px;line-height:1.5}}
+
+/* Refined About Us masthead: match the original site's blue mountain hero, typography and proportions. */
+.about-hero{height:clamp(560px,58vw,790px);min-height:560px;max-height:790px;position:relative;isolation:isolate;overflow:hidden;background:#527fb8;color:#fff;display:flex;align-items:center}
+.about-hero>img{position:absolute!important;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 47%;z-index:0}
+.about-hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(51,103,166,.67) 0%,rgba(62,119,188,.42) 48%,rgba(44,89,150,.2) 100%),linear-gradient(0deg,rgba(39,82,133,.38),rgba(77,132,197,.08) 62%)}
+.about-hero-content{position:relative;z-index:2;width:100%;max-width:1440px;padding:65px 7% 82px}
+.about-hero .eyebrow{font-size:11px;color:#fff;letter-spacing:.18em;margin-bottom:24px;text-shadow:0 1px 8px #17395a55}
+.about-hero h1{font-family:var(--font-serif),Georgia,serif;font-size:clamp(54px,8.2vw,118px);font-weight:600;line-height:.94;letter-spacing:-.045em;max-width:1120px;margin:0 0 26px;color:#fff;text-shadow:0 2px 14px rgba(20,48,83,.16)}
+.about-hero h2{font-family:var(--font-serif),Georgia,serif;font-size:clamp(30px,4vw,58px);font-weight:500;line-height:1.08;letter-spacing:-.025em;max-width:850px;margin:0 0 34px;color:#fff;text-shadow:0 2px 12px rgba(20,48,83,.14)}
+.about-hero-links{display:flex;gap:14px;flex-wrap:wrap}
+.about-hero-links a{display:inline-flex;align-items:center;gap:20px;padding:13px 19px;background:rgba(57,91,151,.8);border:1px solid rgba(255,255,255,.14);color:#fff;font-family:var(--font-serif),Georgia,serif;font-style:italic;font-size:18px;box-shadow:0 5px 18px rgba(25,54,92,.12);transition:background .2s,transform .2s}
+.about-hero-links a:hover{background:rgba(41,72,128,.94);transform:translateY(-2px)}
+.about-hero-caption{position:absolute;z-index:2;right:7%;bottom:24px;color:#fff;font-size:10px;letter-spacing:.13em;text-transform:uppercase;text-shadow:0 1px 8px #142f4a}
+/* Keep the shared site navigation visually coherent with the original navy masthead on this page. */
+body:has(.about-hero) .header{background:#233d70;color:#fff;border-bottom-color:#233d70}
+body:has(.about-hero) .brand{color:#fff}
+body:has(.about-hero) .nav{color:#fff}
+body:has(.about-hero) .nav>a:not(.button):hover,body:has(.about-hero) .nav [aria-current=page]{color:#e4dc9b}
+body:has(.about-hero) .menu-button{color:#fff}
+@media(max-width:700px){.about-hero{height:68svh;min-height:490px;max-height:690px}.about-hero>img{object-position:53% center}.about-hero-shade{background:linear-gradient(90deg,rgba(42,88,150,.64),rgba(51,103,166,.32)),linear-gradient(0deg,rgba(35,71,119,.36),transparent 60%)}.about-hero-content{padding:50px 6% 75px}.about-hero h1{font-size:clamp(43px,10.8vw,70px);line-height:.98}.about-hero h2{font-size:clamp(27px,6.5vw,38px)}.about-hero-links a{font-size:16px;padding:12px 14px;gap:12px}.about-hero-caption{left:6%;right:6%;font-size:9px;line-height:1.5}}
