@@ -305,4 +305,5 @@ export const messages: Record<string, readonly [string, string]> = {
   "Optional, by arrangement": ["En option, sur demande", "Ibindi bishobora kongerwaho bisabwe"],
   "Not included": ["Non inclus", "Ntibirimo"],
   "Optional": ["En option", "Ibishobora kongerwaho"],
+  "English/French-speaking guide": ["Guide parlant anglais/français", "Umuyobozi uvuga Icyongereza/Igifaransa"],
 };
