@@ -3,7 +3,7 @@ export const travelArticles=[
   {slug:'gorilla-trekking-rwanda',title:'Planning a gorilla trek in Rwanda',summary:'Permits, fitness, what to pack and the questions to ask before booking.',image:'image00008.webp',alt:'Mountain gorilla in Rwanda’s forest',destination:'volcanoes',source:feeSources.gorillas,sections:[
     {title:'Start with the permit',text:'The international gorilla permit reference is USD 1,500 per person per trek. The minimum trekking age is 15. Confirm availability for your date before committing to the rest of your journey.'},
     {title:'Make room for a variable hike',text:'The gorilla family’s location determines the walk. Expect forest slopes and changing terrain; share your fitness, mobility and pacing needs early. Discuss support and suitable arrangements with Hillsome Trails team.'},
-    {title:'Pack for the forest',text:'Sturdy hiking boots, long trousers and sleeves, a rain layer, gloves and drinking water.'},
+    {title:'Pack for the forest',text:'Sturdy hiking boots, long trousers and sleeves, a rain layer and gloves.'},
     {title:'Plan beyond the trek',text:'Allow time for the early briefing and recovery afterwards. Ask your quotation to identify permits, accommodation, transport, meals and any additional visits separately.'},
   ]},
   {slug:'when-to-visit-rwanda',title:'When to visit Rwanda',summary:'Understand the seasons, forest conditions and how your dates shape a route.',image:'rwanda-hills.webp',alt:'A road leading towards Rwanda’s volcanic mountains',destination:'nyungwe',source:feeSources.weather,sections:[
