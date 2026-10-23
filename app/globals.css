@@ -1504,44 +1504,6 @@ button:disabled { opacity: .6; cursor: not-allowed; }
   .hero .hero-actions .button { padding-inline: 15px; }
 }
 
-/* The film is the hero: gentle even tint instead of a heavy dark veil.
-   Stronger text shadow preserves contrast as the footage shifts between scenes. */
-.hero {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  isolation: isolate;
-}
-.hero > .hero-shade {
-  background:
-    linear-gradient(180deg, rgba(9,30,22,.23) 0%, rgba(8,27,20,.22) 50%, rgba(8,27,20,.28) 100%);
-  pointer-events: none;
-}
-.hero > .hero-content {
-  width: 100%;
-  text-align: center;
-  margin-inline: auto;
-  z-index: 2;
-}
-.hero .hero-content h1,
-.hero .hero-content .eyebrow,
-.hero .hero-content p {
-  text-shadow: 0 2px 15px rgba(0,16,10,.54), 0 1px 4px rgba(0,14,8,.3);
-}
-.hero .hero-content h1 em {
-  text-shadow: 0 2px 13px rgba(0,16,10,.58);
-}
-@media (max-width:700px) {
-  .hero > .hero-shade {
-    background: linear-gradient(180deg, rgba(9,30,22,.26), rgba(8,27,20,.24) 48%, rgba(8,27,20,.28));
-  }
-}
-@media (prefers-contrast:more) {
-  .hero > .hero-shade {
-    background: linear-gradient(180deg, rgba(9,30,22,.42), rgba(8,27,20,.42));
-  }
-}
-
 /* About page hero: restores the original scenic, blue-toned Hillsome Trails introduction. */
 .about-hero{min-height:570px;height:min(72vw,760px);max-height:760px;position:relative;isolation:isolate;overflow:hidden;background:#507aa5;color:#fff;display:flex;align-items:center}
 .about-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;z-index:-2}
