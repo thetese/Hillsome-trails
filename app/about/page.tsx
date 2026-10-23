@@ -111,7 +111,7 @@ export default function Page() {
           <span className="eyebrow"><Text>OUR TEAM</Text></span>
           <h2 id="guides-title"><Text>Meet the people</Text><br /><em><Text>behind the journey.</Text></em></h2>
         </div>
-        <p><Text>Get to know the guides who help bring Rwanda’s wildlife, culture and natural heritage to life.</Text></p>
+        <p><Text>Get to know the guides who help bring Rwanda’s wildlife, culture and natural heritage to life.</Text></p>\n        <p><Text>Our guides can assist you in both English and French. Please tell us your preferred language when enquiring so we can confirm guide availability for your dates.</Text></p>
       </div>
       <div className={styles.teamGrid}>
         {guides.map(guide => <article key={guide.name} className={styles.guide}>
