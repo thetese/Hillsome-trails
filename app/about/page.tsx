@@ -92,7 +92,7 @@ export default function Page() {
 
     <section className="story-split">
       <div className="story-image">
-        <Image src="/images/hillsome-travellers-safari.webp" alt="Hillsome Trails travellers on safari in Rwanda" fill sizes="(max-width:700px) 100vw, 50vw" />
+        <Image src="/images/hillsome-travellers-safari.webp" alt="Hillsome Trails safari vehicle and guide in Rwanda" fill sizes="(max-width:700px) 100vw, 50vw" />
       </div>
       <div className="story-content">
         <span className="eyebrow"><Text>ABOUT HILLSOME TRAILS</Text></span>
