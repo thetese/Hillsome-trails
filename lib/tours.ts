@@ -16,7 +16,7 @@ const groupPortal = 'https://hillsometrails.com/index.php/ras-rwanda-immersion-t
 export const tours: Tour[] = [
   journey({ slug: 'akagera-in-a-day', title: 'Akagera in a Day', place: 'Akagera National Park', days: 1, collection: 'day', category: 'Wildlife', ...safariImage,
     description: 'Open savannah, lake views and a day in Rwanda’s wild east.', summary: 'An early start from Kigali gives you a full day of guided wildlife viewing through Akagera’s savannah, woodland and lake habitats.',
-    highlights: ['Extended game drives', 'Picnic lunch inside the park', 'Private safari vehicle'],
+    highlights: ['Extended game drives', 'Picnic lunch inside the park', 'Private safari vehicles'],
     steps: [['Early departure', 'Your guide collects you in Kigali for the scenic drive to Akagera, approximately two and a half to three hours.'], ['Safari & picnic', 'Explore the park’s different habitats, pausing for wildlife and photography. Take a picnic lunch before continuing the afternoon game drive.'], ['Return to Kigali', 'Leave the park after the safari and return to Kigali in the evening.']],
     inclusions: ['4×4 safari vehicle with pop-up roof', 'English-speaking driver-guide', 'Akagera entrance fees', 'Picnic lunch and water', 'Kigali hotel or airport transfers'], optional: ['Morning Lake Ihema boat safari, arranged in advance'], sourcePath: 'akagera-in-a-day', sourceName: 'Akagera in a Day' }),
   journey({ slug: 'gorilla-trekking', title: 'Gorilla Trekking Day Trip', place: 'Volcanoes National Park', days: 1, collection: 'day', category: 'Primates', ...gorillaImage,
