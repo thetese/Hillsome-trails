@@ -147,7 +147,7 @@ export default function StaysPage() {
       <div className={styles.processSteps}>
         <div><Compass size={23} aria-hidden="true"/><h3><Text>Tell us the feeling</Text></h3><p><Text>Share the places, dates, number of travellers, preferred comfort, budget and anything important to you.</Text></p></div>
         <div><Compass size={23} aria-hidden="true"/><h3><Text>Consider the options</Text></h3><p><Text>We discuss suitable locations and room arrangements, then check availability and conditions for your dates.</Text></p></div>
-        <div><Compass size={23} aria-hidden="true"/><h3><Text>Decide with clarity</Text></h3><p><Text>Review your personal quotation and what is included. Your accommodation is not reserved until the team confirms it.</Text></p></div>
+        <div><Compass size={23} aria-hidden="true"/><h3><Text>Decide with clarity</Text></h3><p><Text>Review your personal quotation and what is included. Your accommodation is not reserved until Hillsome Trails team confirms it.</Text></p></div>
       </div>
     </section>
 
@@ -157,10 +157,10 @@ export default function StaysPage() {
       </div>
       <FAQ items={[
         { question: 'Can you arrange a hotel without a full tour?', answer: 'Tell our team what you need. We can discuss a hotel or lodge request on its own and confirm which arrangements are possible for your dates.' },
-        { question: 'Are the lodges shown available to book?', answer: 'The images and places on this page are for travel inspiration, not a real-time list of rooms. The team checks suitable accommodation and availability before making a proposal.' },
+        { question: 'Are the lodges shown available to book?', answer: 'The images and places on this page are for travel inspiration, not a real-time list of rooms. Hillsome Trails team checks suitable accommodation and availability before making a proposal.' },
         { question: 'How much will my stay cost?', answer: 'Rates depend on the property, season, room type, guests, meals and available offers. Ask for a personalised quotation with the total price, currency, inclusions and cancellation conditions.' },
         { question: 'Can you help with family or accessible accommodation?', answer: 'Yes. Share the ages of any children, room-sharing preferences and any mobility or accessibility needs. Specific facilities and arrangements must be checked with each property.' },
-        { question: 'Does sending an enquiry reserve a room?', answer: 'No. An enquiry starts the conversation. Your stay is only confirmed once the team explicitly confirms availability and the agreed booking terms.' }
+        { question: 'Does sending an enquiry reserve a room?', answer: 'No. An enquiry starts the conversation. Your stay is only confirmed once Hillsome Trails team explicitly confirms availability and the agreed booking terms.' }
       ]}/>
     </section>
 

@@ -16,7 +16,7 @@ export function newsletterToken(id:string,nonce:string,action:string){return cre
 export function paymentsReady(){return Boolean(process.env.FLW_SECRET_KEY&&process.env.FLW_SECRET_HASH&&process.env.HILLSOME_PAYMENTS_ENABLED==='true');}
 export function emailReady(){return Boolean(process.env.RESEND_API_KEY&&process.env.NEWSLETTER_FROM&&process.env.NEWSLETTER_SEGMENT_ID);}
 export async function resend(path:string,body:unknown,method='POST',idempotency?:string){
- if(!process.env.RESEND_API_KEY)throw new ServiceError('Email updates are not yet available. Please contact the team.');
+ if(!process.env.RESEND_API_KEY)throw new ServiceError('Email updates are not yet available. Please contact Hillsome Trails team.');
  const response=await fetch(`https://api.resend.com/${path}`,{method,headers:{Authorization:`Bearer ${process.env.RESEND_API_KEY}`,'Content-Type':'application/json',...(idempotency?{'Idempotency-Key':idempotency}:{})},...(body===undefined?{}:{body:JSON.stringify(body)}),signal:AbortSignal.timeout(12000),cache:'no-store'});
  if(method==='GET'&&response.status===404)return null;
  if(!response.ok)throw new ServiceError('We could not update your email preferences. Please try again.');return response.json();

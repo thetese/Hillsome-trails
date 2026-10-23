@@ -23,7 +23,7 @@ export function validateRequest(value: unknown, tourSlugs: string[], today: stri
   const v = value as Record<string, unknown>;
   if (v.kind !== 'travel' && v.kind !== 'community') return fail('Please choose a request type.');
   if (v.mode !== 'enquiry' && v.mode !== 'reservation') return fail('Please choose an enquiry or reservation request.');
-  if (v.consent !== true) return fail('Please agree to share your details with the team.');
+  if (v.consent !== true) return fail('Please agree to share your details with Hillsome Trails team.');
   const name = text(v.name, 'your name', 100, true);
   const email = text(v.email, 'your email address', 200, true).toLowerCase();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail('Please enter a valid email address.');

@@ -7,7 +7,7 @@ export type SavedRequest = { id: string; reference: string; payload: RequestDraf
 export class ServiceError extends Error { constructor(message: string, public status = 503) { super(message); } }
 export function requestsReady() { return Boolean(process.env.SUPABASE_URL && (process.env.SUPABASE_SERVICE_ROLE_KEY || (process.env.SUPABASE_REQUESTS_PROXY && process.env.SUPABASE_PUBLISHABLE_KEY)) && (process.env.REQUEST_TOKEN_SECRET?.length || 0) >= 32); }
 function config() {
-  if (!requestsReady()) throw new ServiceError('Online submission is currently unavailable. Please contact the team by email or WhatsApp.');
+  if (!requestsReady()) throw new ServiceError('Online submission is currently unavailable. Please contact Hillsome Trails team by email or WhatsApp.');
   return { url: process.env.SUPABASE_URL!.replace(/\/$/, ''), key: process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_PUBLISHABLE_KEY! };
 }
 export function hash(value: string) { return createHash('sha256').update(value).digest('hex'); }
@@ -24,7 +24,7 @@ export async function database<T>(path: string, options: RequestInit = {}): Prom
     if(publicErrors[error.message])throw new ServiceError(...publicErrors[error.message]);
     if (error.message === 'invalid_transition') throw new ServiceError('Check the status, quotation and availability confirmation.', 400);
     console.error('request_database_error', { status: response.status, code: error.code });
-    throw new ServiceError('We could not complete this request. Please try again or contact the team.');
+    throw new ServiceError('We could not complete this request. Please try again or contact Hillsome Trails team.');
   }
   if (response.status === 204) return undefined as T;
   return response.json();
@@ -51,7 +51,7 @@ export async function jsonBody(request: Request) {
 }
 export function errorResponse(error: unknown) {
   const status = error instanceof ServiceError ? error.status : error instanceof Error && error.name === 'RequestValidationError' ? 400 : 503;
-  const message = status === 503 && !(error instanceof ServiceError) ? 'We could not complete this request. Please try again or contact the team.' : error instanceof Error ? error.message : 'Please try again.';
+  const message = status === 503 && !(error instanceof ServiceError) ? 'We could not complete this request. Please try again or contact Hillsome Trails team.' : error instanceof Error ? error.message : 'Please try again.';
   return Response.json({ error: message }, { status, headers: { 'Cache-Control': 'no-store' } });
 }
 export async function staffForToken(token: string) {

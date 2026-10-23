@@ -20,7 +20,7 @@ export function BookingSteps({compact=false}: {compact?: boolean}) {
   return <div className={`booking-next${compact ? ' compact' : ''}`}><span className="eyebrow"><Text>WHAT HAPPENS NEXT</Text></span><h3><Text>From an idea to a confirmed journey.</Text></h3><ol>{[
     ['Share your plans', 'Send your dates, interests and budget.'],
     ['Receive a personal proposal', 'We check permits and stays, then set out costs and inclusions.'],
-    ['Agree and confirm', 'Review payment and cancellation terms before confirming with the team.'],
+    ['Agree and confirm', 'Review payment and cancellation terms before confirming with Hillsome Trails team.'],
   ].map(([title,body])=><li key={title}><strong><Text>{title}</Text></strong><span><Text>{body}</Text></span></li>)}</ol><Link className="text-link" href="/booking-guide"><Text>How booking works</Text><ArrowUpRight size={16} /></Link></div>;
 }
 export function PracticalInfo({places}: {places: PracticalKey[]}) {

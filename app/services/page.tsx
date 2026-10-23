@@ -29,10 +29,10 @@ export default function ServicesPage() {
       </ol><Link className="text-link" href="/rwanda"><Text>Get to know Rwanda first</Text><ArrowUpRight size={18} /></Link>
     </section>
     <section className="section faq-section"><div><span className="eyebrow"><Text>BEFORE WE PLAN</Text></span><h2><Text>Your questions, welcome.</Text></h2><p><Text>Start here, or speak directly with our local team.</Text></p></div><FAQ items={[
-      { question: 'Do I need to choose an itinerary first?', answer: 'No. Tell us the places or experiences that interest you, your available time and your preferences. The published journeys are starting points, and the team can discuss a personal route.' },
+      { question: 'Do I need to choose an itinerary first?', answer: 'No. Tell us the places or experiences that interest you, your available time and your preferences. The published journeys are starting points, and Hillsome Trails team can discuss a personal route.' },
       { question: 'Can you coordinate transport and accommodation?', answer: 'Yes. Guiding, transport, hotel or airport pick-ups and suitable stays can be discussed as part of your journey. The agreed arrangements and inclusions are set out in your personal quotation.' },
-      { question: 'Can I request accessible arrangements?', answer: 'Share mobility, sensory or communication requirements early. The team will discuss suitable transport, accommodation, pacing and support, and confirm what is possible for your chosen activities.' },
-      { question: 'Does sending an enquiry confirm a booking?', answer: 'An enquiry begins a conversation. The team checks availability and sends the agreed proposal and confirmation steps before a booking is confirmed.' },
+      { question: 'Can I request accessible arrangements?', answer: 'Share mobility, sensory or communication requirements early. Hillsome Trails team will discuss suitable transport, accommodation, pacing and support, and confirm what is possible for your chosen activities.' },
+      { question: 'Does sending an enquiry confirm a booking?', answer: 'An enquiry begins a conversation. Hillsome Trails team checks availability and sends the agreed proposal and confirmation steps before a booking is confirmed.' },
     ]} /></section>
     <section className="section centered"><h2><Text>Plan the budget as well as the route.</Text></h2><p><Text>Explore official permit and park fees, then ask for a complete quotation around your budget.</Text></p><Link className="button outline" href="/pricing"><Text>Budgets & park fees</Text><ArrowUpRight size={18}/></Link></section><CTA />
   </>;

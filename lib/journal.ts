@@ -39,7 +39,7 @@ A night or two beside the lake can create a natural break between Rwanda's natio
 ## Connect with place
 The shore is home to working communities as well as visitors. Thoughtful travel makes space to appreciate daily life while respecting privacy and local customs.
 
-Explore our Lake Kivu destination guide or ask the team to include a lakeside stay in your proposed itinerary.`,
+Explore our Lake Kivu destination guide or ask Hillsome Trails team to include a lakeside stay in your proposed itinerary.`,
     category:'Travel stories',cover_image:'/images/kivu-shore.webp',image_alt:'Islands and calm water on Lake Kivu',
     author:'Hillsome Trails Editorial',status:'published',featured:false,published_at:'2026-10-11T07:00:00Z',
     seo_title:'Lake Kivu Travel Inspiration | Hillsome Trails',seo_description:'Discover ideas for a slower Lake Kivu stay with lakeside experiences, thoughtful routing and travel inspiration.'

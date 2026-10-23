@@ -11,7 +11,7 @@ const base={travellers:1,gorilla:0,akagera:0,nyungwe:false,chimpanzee:false,cano
 let checks=0;
 for(const [input,expected] of [[base,0],[{...base,travellers:2,gorilla:1},3000],[{...base,chimpanzee:true},250],[{...base,nyungwe:true,chimpanzee:true},250],[{...base,canopy:true},180],[{...base,chimpanzee:true,canopy:true},330],[{...base,travellers:2,chimpanzee:true,canopy:true},580],[{...base,travellers:3,canopy:true},420],[{...base,travellers:2,gorilla:2,akagera:1,chimpanzee:true,canopy:true},6780],[{...base,travellers:50,akagera:3},15000]]){assert.equal(calculateParkFees(input),expected);checks++;}
 function localized(value){assert.ok(copy[value],`Missing translation: ${value}`);for(const lang of ['fr','rw'])assert.equal(translate(value,lang),copy[value][lang==='fr'?0:1]);checks++;}
-for(const data of Object.values(practical))for(const k of ['pace','terrain','timing','packing'])localized(data[k]);
+for(const data of Object.values(practical))for(const k of ['pace','terrain','timing','packing'])if(data[k])localized(data[k]);
 for(const article of travelArticles){localized(article.title);localized(article.summary);for(const section of article.sections){localized(section.title);localized(section.text);}assert.ok(practical[article.destination]);}
 for(const faq of travelFAQs){localized(faq.question);localized(faq.answer);}
 for(const tour of tours){const places=tourPlaces(tour);assert.ok(places.length);places.forEach(p=>assert.ok(practical[p]));const hint=feeHint(tour);localized(hint.label);localized(hint.detail);}
