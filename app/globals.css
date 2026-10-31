@@ -1532,3 +1532,22 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 .about-hero-links a:hover{background:rgba(33,77,59,.95);transform:translateY(-2px)}
 .about-hero-caption{position:absolute;z-index:2;right:7%;bottom:24px;color:#fff;font-size:10px;letter-spacing:.13em;text-transform:uppercase;text-shadow:0 1px 8px #142f4a}
 @media(max-width:700px){.about-hero{height:68svh;min-height:490px;max-height:690px}.about-hero>img{object-position:53% center}.about-hero-shade{background:linear-gradient(90deg,rgba(42,88,150,.64),rgba(51,103,166,.32)),linear-gradient(0deg,rgba(35,71,119,.36),transparent 60%)}.about-hero-content{padding:50px 6% 75px}.about-hero h1{font-size:clamp(43px,10.8vw,70px);line-height:.98}.about-hero h2{font-size:clamp(27px,6.5vw,38px)}.about-hero-links a{font-size:16px;padding:12px 14px;gap:12px}.about-hero-caption{left:6%;right:6%;font-size:9px;line-height:1.5}}
+
+
+/* Community Impact hero slideshow */
+.community-hero { overflow: hidden; isolation: isolate; }
+.community-hero-slideshow { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: var(--forest); }
+.community-hero-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; opacity: 0; transition: opacity 1.2s ease; }
+.community-hero-slide.is-active { opacity: 1; }
+.community-hero-copy { z-index: 1; }
+.community-hero-controls { position: absolute; z-index: 2; left: 7%; right: 7%; bottom: 22px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.community-hero-controls > button { width: 38px; height: 38px; border: 1px solid #ffffff80; border-radius: 50%; background: #10291d55; color: white; font-size: 25px; line-height: 1; display: grid; place-items: center; }
+.community-hero-pagination { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.community-hero-pagination button { width: 8px; height: 8px; padding: 0; border: 1px solid #fff; border-radius: 50%; background: #ffffff55; }
+.community-hero-pagination button.is-active { width: 23px; border-radius: 10px; background: white; }
+@media (prefers-reduced-motion: reduce) { .community-hero-slide { transition: none; } }
+@media (max-width: 600px) {
+  .community-hero { height: 650px; }
+  .community-hero-copy { padding-top: 75px; }
+  .community-hero-controls { bottom: 17px; left: 6%; right: 6%; }
+}
