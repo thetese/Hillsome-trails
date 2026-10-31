@@ -1,6 +1,6 @@
 export const communityAreas = [
-  { id: 'education', title: 'Education & discovery', text: 'Introduce young Rwandans to their country’s history and heritage, and help children return to learning.', icon: 'education' },
-  { id: 'inclusive-livelihoods', title: 'Inclusive livelihoods', text: 'Support opportunities for artisans with disabilities and a more inclusive connection to tourism.', icon: 'people' },
-  { id: 'teen-mothers', title: 'Teen mothers', text: 'Explore support for skills, confidence and opportunities for young mothers.', icon: 'heart' },
-  { id: 'food-security', title: 'Family food security', text: 'Discuss ways to help families meet a fundamental need: food on the table.', icon: 'leaf' },
+  { id: 'education', title: 'Education, discovery & mentorship', text: 'Expand educational opportunities and help young Rwandans discover their country, its history and heritage.', icon: 'education' },
+  { id: 'inclusive-livelihoods', title: 'Inclusive livelihoods', text: 'Support inclusive opportunities, skills and sustainable livelihoods for community members.', icon: 'people' },
+  { id: 'teen-mothers', title: 'Teen mothers', text: 'Support skills, confidence and opportunities for young mothers.', icon: 'heart' },
+  { id: 'food-security', title: 'Family food security', text: 'Strengthen family wellbeing and support families’ food security.', icon: 'leaf' },
 ] as const;
