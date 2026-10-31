@@ -11,6 +11,7 @@ import { communityAreas } from '@/lib/community';
 import { communityProgrammes } from '@/lib/community-programmes';
 import { FAQ } from '@/components/faq';
 import { CommunityPhotoStory } from '@/components/community-photo-story';
+import { CommunityHeroSlideshow } from '@/components/community-hero-slideshow';
 
 export async function generateMetadata() { const {language} = await getLanguagePreference(); return localizeMetadata({ title: 'Community Impact — Hillsome Trails Brick', description: 'Explore educational discovery, school support, inclusive artisan livelihoods, young mothers’ empowerment and family food security. Find a thoughtful way to participate with Hillsome Trails.' },language,'/community'); }
 const icons = { education: GraduationCap, people: Users, heart: Heart, leaf: Leaf };
@@ -23,7 +24,7 @@ const ways = [
 export default function Page() {
   return <>
     <section className="community-hero">
-      <Image src="/images/community-landscape.webp" alt="Cultivated fields below Rwanda’s volcanic mountains" fill preload sizes="100vw" />
+      <CommunityHeroSlideshow />
       <div className="hero-shade" />
       <div className="community-hero-copy"><span className="eyebrow"><Text>{"COMMUNITY IMPACT"}</Text></span><h1><Text>{"The journey goes"}</Text><br /><em><Text>{"further together."}</Text></em></h1><p><Text>{"Our home. Our neighbours. A shared future."}</Text></p><a className="button cream" href="#hillsome-trails-brick"><Text>{"Discover Hillsome Trails Brick "}</Text><ArrowUpRight size={18} /></a></div>
     </section>
