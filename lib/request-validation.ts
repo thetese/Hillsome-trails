@@ -36,7 +36,7 @@ export function validateRequest(value: unknown, tourSlugs: string[], today: stri
   const organisation = text(v.organisation, 'your organisation', 150);
   const focus = text(v.focus, 'your area of interest', 60);
   if (v.kind === 'community') {
-    if (!['education', 'inclusive-livelihoods', 'teen-mothers', 'food-security', 'partnership', 'general'].includes(focus)) return fail('Please choose a community topic.');
+    if (!['education', 'inclusive-livelihoods', 'teen-mothers', 'food-security', 'health-sanitation', 'partnership', 'general'].includes(focus)) return fail('Please choose a community topic.');
     return { kind: 'community', mode: 'enquiry', tour: '', start: '', end: '', guests: 0, name, email, phone, country, language, preferences, organisation, focus, interests: [], consent: true };
   }
   const tour = text(v.tour, 'your journey', 100);
