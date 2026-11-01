@@ -13,12 +13,12 @@ const primaryLinks = [
   ['/tours', 'Journeys'],
   ['/rwanda', 'Discover Rwanda'],
   ['/about', 'Our story'],
+  ['/community', 'Community Impact'],
   ['/journal', 'Journal'],
 ] as const;
 
 const secondaryLinks = [
   ['/services', 'Our services'],
-  ['/community', 'Community impact'],
   ['/contact', 'Contact'],
 ] as const;
 

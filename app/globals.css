@@ -1554,6 +1554,19 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 
 
 /* Hillsome Trails BRICK — 5 focus areas, approach, belief, financial & material priority lists */
+.community-hero { height: auto; min-height: 580px; display: flex; align-items: center; }
+.community-hero-copy { width: 100%; max-width: 1120px; padding: 72px 7% 94px; }
+.community-hero h1 { font-size: clamp(44px, 5vw, 72px); line-height: 1.06; margin-bottom: 20px; max-width: 920px; }
+.community-hero h1 em { display: block; font-size: clamp(26px, 3vw, 44px); line-height: 1.18; margin-top: 10px; color: #e3d4a1; }
+.community-hero p { max-width: 680px; font-size: clamp(16px, 1.3vw, 18px); line-height: 1.7; margin-bottom: 28px; }
+.community-program .section-heading { display: grid; grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr); gap: 6%; align-items: start; margin-bottom: 44px; }
+.community-program .section-heading > div:last-child { max-width: 680px; margin: 0; }
+.community-program .section-heading > div:last-child p { font-size: 16px; line-height: 1.75; margin-bottom: 18px; }
+.community-program .section-heading > div:last-child p:last-child { margin-bottom: 0; }
+.community-ways .section-heading, .community-financial-section .section-heading, .community-material-section .section-heading { align-items: flex-start; }
+.community-ways .section-heading > p, .community-financial-section .section-heading > p, .community-material-section .section-heading > p { max-width: 520px; margin: 0; font-size: 16px; line-height: 1.7; }
+#health-sanitation .community-feature-image { height: auto; aspect-ratio: 3 / 4; max-width: 430px; margin-inline: auto; }
+#health-sanitation .community-feature-image img { object-fit: contain; }
 .community-approach-panel { margin-top: 32px; margin-bottom: 28px; }
 .community-belief-banner { padding: 32px 36px; background: var(--forest); color: var(--cream); margin-bottom: 44px; border-left: 4px solid var(--gold); }
 .community-belief-banner .eyebrow { color: var(--gold); margin-bottom: 10px; }
@@ -1577,11 +1590,17 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 .community-material-card .text-link { margin-top: auto; font-size: 14px; }
 @media (max-width: 1150px) {
   .community-focus-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .community-focus-nav a { border-right: 1px solid #cbd2c4; border-bottom: 0; }
   .community-focus-nav a:nth-child(3) { border-right: 0; }
   .community-focus-nav a:nth-child(-n+3) { border-bottom: 1px solid #cbd2c4; }
   .community-material-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+@media (max-width: 850px) {
+  .community-program .section-heading { grid-template-columns: 1fr; gap: 24px; }
+}
 @media (max-width: 760px) {
+  .community-hero { min-height: 540px; }
+  .community-hero-copy { padding: 56px 6% 84px; }
   .community-focus-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .community-focus-nav a { border-right: 1px solid #cbd2c4; border-bottom: 1px solid #cbd2c4; }
   .community-focus-nav a:nth-child(even) { border-right: 0; }
