@@ -17,8 +17,8 @@ export async function generateMetadata() {
   const { language } = await getLanguagePreference();
   return localizeMetadata(
     {
-      title: 'Community Impact — Hillsome Trails BRICK',
-      description: 'One brick at a time, building a sustainable future. Partnering with vulnerable families in Rwanda through education, inclusive livelihoods, teen mothers support, family food security, and health & sanitation.',
+      title: 'Community Impact — Hillsome Trails Brick',
+      description: 'Every journey lays a brick towards stronger families and lasting opportunity in Rwanda. Explore how Hillsome Trails Brick supports education, inclusive livelihoods, young mothers, food security and family health.',
     },
     language,
     '/community',
@@ -36,67 +36,67 @@ const icons = {
 const waysToSupport = [
   {
     icon: HandHeart,
-    title: 'Give financially',
-    text: 'Contribute towards an identified priority need, such as meals, a child’s education, support for a teen mother, or tools for inclusive livelihoods.',
+    title: 'Give towards a priority need',
+    text: 'Direct a financial contribution to a confirmed family or youth need—whether school fees, nutritious meals, support for a young mother or livelihood tools.',
     href: '/plan?interest=community&focus=general',
-    action: 'Contribute financially',
+    action: 'Discuss a financial gift',
   },
   {
     icon: Package,
-    title: 'Donate items',
-    text: 'Give goods from our priority material needs list (see Section 5).',
+    title: 'Contribute needed goods',
+    text: 'Provide practical supplies from our material priority list—from school bags and books to kitchen staples, baby care and hygiene essentials.',
     href: '#material-needs',
-    action: 'View priority material list',
+    action: 'Explore needed items',
   },
   {
     icon: Compass,
-    title: 'Join a children’s trip',
-    text: 'Sponsor or support a one-day children’s discovery, mentorship and learning trip to Akagera, Nyungwe or the Volcanoes.',
+    title: 'Sponsor a children’s discovery trip',
+    text: 'Make a one-day mentorship and learning outing to Akagera, Nyungwe or the Volcanoes possible for children who rarely travel beyond their neighbourhood.',
     href: '/plan?interest=community&focus=education',
-    action: 'Support a discovery trip',
+    action: 'Support a discovery outing',
   },
   {
     icon: Heart,
     title: 'Travel with purpose',
-    text: 'Join a Fundraising Trip to Rwanda: carry gifts and support to the families, meet them, and discover Rwanda’s nature and wildlife along the way.',
+    text: 'Join a dedicated Rwanda journey where you can carry gifts, meet the families we walk alongside, and experience the country’s wildlife and landscapes.',
     href: '/plan?interest=community&focus=general',
-    action: 'Plan a fundraising trip',
+    action: 'Plan a purposeful journey',
   },
   {
     icon: Handshake,
-    title: 'Organize a collection',
-    text: 'Run a collection or awareness-raising activity in your school, workplace, community or congregation.',
+    title: 'Organize a community drive',
+    text: 'Bring your school, workplace, congregation or local club together to collect essential supplies or raise awareness for a specific Brick initiative.',
     href: '/plan?interest=community&focus=partnership',
-    action: 'Organize a collection',
+    action: 'Start a collection drive',
   },
   {
     icon: Megaphone,
-    title: 'Spread the word',
-    text: 'Share our initiative with people who may wish to become partners or supporters.',
+    title: 'Share the story',
+    text: 'Introduce Hillsome Trails Brick to friends, colleagues or organisations who care about thoughtful, community-rooted impact in Rwanda.',
     href: '/plan?interest=community&focus=partnership',
-    action: 'Become a partner or supporter',
+    action: 'Connect with our team',
   },
 ] as const;
 
 const financialPriorities = [
   {
-    need: 'Meals & food security',
-    support: 'Meals and food supplies for the children and families who need them most.',
+    need: 'Meals & household nutrition',
+    support: 'Covers daily meals and wholesome food packages for vulnerable children and households facing immediate food insecurity.',
     focus: 'food-security',
   },
   {
-    need: 'Education',
-    support: 'School fees, uniforms, stationery, books and other essentials that keep children in school.',
+    need: 'Keeping children in school',
+    support: 'Covers tuition fees, uniforms, shoes, exercise books and classroom stationery so young people can continue learning without interruption.',
     focus: 'education',
   },
   {
-    need: 'Teenage mothers',
-    support: 'Essential needs, plus access to learning, mentorship or practical training.',
+    need: 'Walking beside young mothers',
+    support: 'Provides infant care essentials alongside mentorship, returning-to-school support and practical vocational training.',
     focus: 'teen-mothers',
   },
   {
-    need: 'Independence & inclusion',
-    support: 'Tools, materials or activities, based on identified needs, that build skills and inclusive livelihoods.',
+    need: 'Tools for independence & inclusion',
+    support: 'Funds practical equipment, craft materials and tailored activities that help families and people with disabilities build steady livelihoods.',
     focus: 'inclusive-livelihoods',
   },
 ] as const;
@@ -104,38 +104,38 @@ const financialPriorities = [
 const materialNeeds = [
   {
     priority: '01',
-    area: 'Education',
-    items: 'School bags, exercise books, pens, pencils, erasers, rulers, books and learning materials; school uniforms, shoes and socks.',
+    area: 'Classroom & learning',
+    items: 'Sturdy school backpacks, exercise books, pens, pencils, erasers, rulers and reading books, along with school uniforms, shoes and socks.',
     focus: 'education',
   },
   {
     priority: '02',
-    area: 'Food',
-    items: 'Rice, sugar, beans, flour, cooking oil, salt and other staples suited to local eating habits; nutritious food for children.',
+    area: 'Kitchen staples & nutrition',
+    items: 'Everyday household staples suited to local cooking—rice, beans, maize or cassava flour, sugar, cooking oil and salt—plus nourishing food for young children.',
     focus: 'food-security',
   },
   {
     priority: '03',
-    area: 'Hygiene & essentials',
-    items: 'Laundry and bathing soap, toothpaste, toothbrushes, sanitary products and other appropriate hygiene supplies.',
+    area: 'Hygiene & daily care',
+    items: 'Bathing and laundry soap, toothbrushes, toothpaste, sanitary pads and other everyday personal hygiene supplies.',
     focus: 'health-sanitation',
   },
   {
     priority: '04',
-    area: 'Teen mothers & babies',
-    items: 'Essential baby and childcare items, suitable clothing and hygiene products, according to confirmed needs.',
+    area: 'Mothers & infants',
+    items: 'Baby clothing, blankets, nappies and gentle infant hygiene items matched to the confirmed needs of young mothers and their babies.',
     focus: 'teen-mothers',
   },
   {
     priority: '05',
-    area: 'Skills & livelihoods',
-    items: 'Materials and small equipment for practical learning, training and income-generating activities.',
+    area: 'Skills & craft equipment',
+    items: 'Practical materials and small hand tools used in vocational learning, artisan craftwork and small income-generating activities.',
     focus: 'inclusive-livelihoods',
   },
   {
     priority: '06',
-    area: 'Inclusion of people with disabilities',
-    items: 'Assistive items and supplies suited to individual needs, identified together with the people concerned so donations are appropriate.',
+    area: 'Accessibility & inclusion',
+    items: 'Assistive items and practical supplies chosen in direct consultation with individuals living with disabilities so every item truly fits.',
     focus: 'inclusive-livelihoods',
   },
 ] as const;
@@ -147,19 +147,19 @@ export default function Page() {
         <CommunityHeroSlideshow />
         <div className="hero-shade" />
         <div className="community-hero-copy">
-          <span className="eyebrow"><Text>{"HILLSOME TRAILS  |  RWANDA"}</Text></span>
+          <span className="eyebrow"><Text>{"HILLSOME TRAILS BRICK · RWANDA"}</Text></span>
           <h1>
-            <Text>{"Hillsome Trails BRICK"}</Text>
+            <Text>{"Every journey lays a brick."}</Text>
             <br />
-            <em><Text>{"One brick at a time, building a sustainable future."}</Text></em>
+            <em><Text>{"Every brick builds a future."}</Text></em>
           </h1>
           <p>
             <Text>
-              {"Our Corporate Social Responsibility and community impact initiative: partnering with vulnerable families in Rwanda through education, livelihoods, health and food security."}
+              {"Travel connects us to extraordinary landscapes. Through Hillsome Trails Brick, it also connects us to the families, young people and neighbours who call Rwanda home."}
             </Text>
           </p>
           <a className="button cream" href="#hillsome-trails-brick">
-            <Text>{"Discover Hillsome Trails BRICK "}</Text>
+            <Text>{"Explore Hillsome Trails Brick "}</Text>
             <ArrowUpRight size={18} />
           </a>
         </div>
@@ -168,27 +168,27 @@ export default function Page() {
       <section className="section community-program" id="hillsome-trails-brick">
         <div className="section-heading">
           <div>
-            <span className="eyebrow"><Text>{"1. WHO WE ARE"}</Text></span>
+            <span className="eyebrow"><Text>{"OUR PURPOSE"}</Text></span>
             <h2>
-              <Text>{"One brick at a time,"}</Text>
+              <Text>{"Beyond the trail."}</Text>
               <br />
-              <em><Text>{"building a sustainable future."}</Text></em>
+              <em><Text>{"Closer to home."}</Text></em>
             </h2>
           </div>
           <div>
             <p>
               <Text>
-                {"Hillsome Trails BRICK is the Corporate Social Responsibility (CSR) and community impact initiative of Hillsome Trails Ltd, a tour and travel agency in Rwanda. It reflects our commitment to lasting improvements in the lives of vulnerable individuals and families, and to sustainable community development."}
+                {"Hillsome Trails Brick is the social responsibility and community heart of Hillsome Trails. Born from our love for Rwanda and the people we meet along the way, it reflects a simple conviction: good tourism should leave the communities it touches stronger than it found them."}
               </Text>
             </p>
             <p>
               <Text>
-                {"We believe tourism should go beyond discovering destinations. It should create meaningful connections, shared opportunities and positive change for the people and communities who call these destinations home."}
+                {"We believe travel is at its richest when it fosters genuine human connection, shared opportunity and lasting dignity for the families who live beside the routes we travel."}
               </Text>
             </p>
             <p>
               <Text>
-                {"Every journey organized by Hillsome Trails, and every act of support, adds another brick towards sustainable livelihoods, stronger families, healthier communities and a more inclusive society."}
+                {"Every trip planned with Hillsome Trails—and every act of generosity from our travellers and partners—places another brick towards steadier livelihoods, nourished homes, healthier children and a more inclusive society."}
               </Text>
             </p>
           </div>
@@ -196,35 +196,35 @@ export default function Page() {
 
         <div className="community-care-panel community-approach-panel">
           <div>
-            <span className="eyebrow"><Text>{"OUR APPROACH"}</Text></span>
-            <h3><Text>{"Practical help today. Lasting empowerment tomorrow."}</Text></h3>
+            <span className="eyebrow"><Text>{"HOW WE WORK"}</Text></span>
+            <h3><Text>{"Immediate care today. Lasting dignity tomorrow."}</Text></h3>
           </div>
           <div>
             <p>
               <Text>
-                {"We combine practical help with immediate needs (food, education, health and sanitation) with long-term opportunities for learning, mentorship, skills development and economic empowerment."}
+                {"Meaningful support starts by listening to what families actually face. We pair practical help for urgent, everyday needs—wholesome food, school essentials, health insurance and clean hygiene—with longer-term doors to mentorship, vocational skills and economic self-reliance."}
               </Text>
             </p>
             <p>
               <Text>
-                {"We work with compassion, respect, responsibility and transparency, and we respond to the actual needs of the communities we serve."}
+                {"Everything we do is guided by compassion, mutual respect, personal accountability and direct relationships with the communities we serve."}
               </Text>
             </p>
           </div>
         </div>
 
         <div className="community-belief-banner">
-          <span className="eyebrow"><Text>{"OUR BELIEF"}</Text></span>
+          <span className="eyebrow"><Text>{"OUR CONVICTION"}</Text></span>
           <p>
             <Text>
-              {"Every journey is an opportunity to give back. Every contribution is a brick towards building a sustainable future."}
+              {"Every journey is an opportunity to give back. Every contribution is a brick towards a healthier, stronger and more sustainable community."}
             </Text>
           </p>
         </div>
 
         <div className="community-focus-header">
-          <span className="eyebrow"><Text>{"2. OUR FIVE FOCUS AREAS"}</Text></span>
-          <h3><Text>{"Explore where every journey and contribution makes a difference"}</Text></h3>
+          <span className="eyebrow"><Text>{"WHERE EVERY BRICK MATTERS"}</Text></span>
+          <h3><Text>{"Five interconnected areas of community life"}</Text></h3>
         </div>
         <LocalizedTag as="nav" className="community-focus-nav" aria-label="Community focus areas">
           {
@@ -275,7 +275,7 @@ export default function Page() {
                   </div>
                   <h2 id={`${programme.id}-title`}>{<Text>{programme.title}</Text>}</h2>
                   <p>{<Text>{programme.introduction}</Text>}</p>
-                  <h3><Text>{"How we work in this area"}</Text></h3>
+                  <h3><Text>{"What this looks like in practice"}</Text></h3>
                   <ul>
                     {
                       <Text>
@@ -286,11 +286,11 @@ export default function Page() {
                     }
                   </ul>
                   <div className="community-support-note">
-                    <h3><Text>{"Our goal & how you can help"}</Text></h3>
+                    <h3><Text>{"Where your brick fits in"}</Text></h3>
                     <p>{<Text>{programme.participation}</Text>}</p>
                   </div>
                   <Link className="text-link" href={`/plan?interest=community&focus=${programme.id}`}>
-                    <Text>{"Support this focus area "}</Text>
+                    <Text>{"Discuss this focus area "}</Text>
                     <ArrowUpRight size={17} />
                   </Link>
                 </div>
@@ -303,16 +303,16 @@ export default function Page() {
       <section className="section community-ways" id="get-involved">
         <div className="section-heading">
           <div>
-            <span className="eyebrow"><Text>{"3. HOW YOU CAN SUPPORT BRICK"}</Text></span>
+            <span className="eyebrow"><Text>{"YOUR PLACE IN THE STORY"}</Text></span>
             <h2>
-              <Text>{"There is a way for everyone"}</Text>
+              <Text>{"Many ways to care."}</Text>
               <br />
-              <em><Text>{"to add a brick."}</Text></em>
+              <em><Text>{"Every contribution a brick."}</Text></em>
             </h2>
           </div>
           <p>
             <Text>
-              {"Whether through financial contributions, needed items, sponsoring a children’s discovery trip, travelling with purpose, or organizing a collection in your community, every contribution builds lasting impact."}
+              {"You do not need a grand foundation to make a difference. Whether you give from afar, pack needed supplies in your luggage, or sponsor a day of discovery for young Rwandans, there is a natural way to take part."}
             </Text>
           </p>
         </div>
@@ -343,16 +343,16 @@ export default function Page() {
       <section className="section community-financial-section" id="financial-contributions">
         <div className="section-heading">
           <div>
-            <span className="eyebrow"><Text>{"4. HOW FINANCIAL CONTRIBUTIONS HELP"}</Text></span>
+            <span className="eyebrow"><Text>{"PURPOSEFUL GIVING"}</Text></span>
             <h2>
-              <Text>{"Responding to"}</Text>
+              <Text>{"Where financial support"}</Text>
               <br />
-              <em><Text>{"priority needs."}</Text></em>
+              <em><Text>{"makes a direct difference."}</Text></em>
             </h2>
           </div>
           <p>
             <Text>
-              {"Financial donations respond to priority needs identified together with families and beneficiaries. Amounts are based on actual costs and confirmed circumstances."}
+              {"Every financial gift is shaped around real priorities identified directly with families and beneficiaries. Contributions are matched to actual local costs and confirmed circumstances."}
             </Text>
           </p>
         </div>
@@ -361,11 +361,11 @@ export default function Page() {
             <Text>
               {financialPriorities.map((item) => (
                 <article key={item.need} className="community-financial-card">
-                  <span className="eyebrow"><Text>{"PRIORITY NEED"}</Text></span>
+                  <span className="eyebrow"><Text>{"DIRECT IMPACT"}</Text></span>
                   <h3>{<Text>{item.need}</Text>}</h3>
                   <p>{<Text>{item.support}</Text>}</p>
                   <Link className="text-link" href={`/plan?interest=community&focus=${item.focus}`}>
-                    <Text>{"Contribute to this need "}</Text>
+                    <Text>{"Support this priority "}</Text>
                     <ArrowUpRight size={16} />
                   </Link>
                 </article>
@@ -378,16 +378,16 @@ export default function Page() {
       <section className="section community-material-section" id="material-needs">
         <div className="section-heading">
           <div>
-            <span className="eyebrow"><Text>{"5. MATERIAL NEEDS: PRIORITY LIST"}</Text></span>
+            <span className="eyebrow"><Text>{"GIVING IN KIND"}</Text></span>
             <h2>
-              <Text>{"Donations of goods"}</Text>
+              <Text>{"Thoughtful goods"}</Text>
               <br />
-              <em><Text>{"are just as valuable."}</Text></em>
+              <em><Text>{"for everyday life."}</Text></em>
             </h2>
           </div>
           <p>
             <Text>
-              {"Donations of goods are just as valuable. This initial list will be adapted to the needs actually identified."}
+              {"Practical supplies are just as meaningful as financial support. We keep this priority list grounded in what families, schoolchildren and artisans genuinely need—confirming current priorities with you before you purchase or pack."}
             </Text>
           </p>
         </div>
@@ -405,7 +405,7 @@ export default function Page() {
                   </div>
                   <p>{<Text>{row.items}</Text>}</p>
                   <Link className="text-link" href={`/plan?interest=community&focus=${row.focus}`}>
-                    <Text>{"Coordinate item donation "}</Text>
+                    <Text>{"Arrange an item donation "}</Text>
                     <ArrowUpRight size={16} />
                   </Link>
                 </article>
@@ -416,37 +416,40 @@ export default function Page() {
       </section>
 
       <section className="section community-next" id="our-commitment">
-        <span className="eyebrow"><Text>{"6. OUR COMMITMENT"}</Text></span>
-        <h2><Text>{"Responsibility, transparency and dignity."}</Text></h2>
+        <span className="eyebrow"><Text>{"OUR STEWARDSHIP"}</Text></span>
+        <h2>
+          <Text>{"Guided by respect, "}</Text>
+          <em><Text>{"honesty and care."}</Text></em>
+        </h2>
         <ol className="participation-steps">
           <li>
-            <h3><Text>{"Responsible use"}</Text></h3>
+            <h3><Text>{"Responsible stewardship"}</Text></h3>
             <p>
               <Text>
-                {"Every contribution is used responsibly and in line with identified needs."}
+                {"Every contribution is directed carefully and used strictly in line with the real, identified needs of the families and young people we support."}
               </Text>
             </p>
           </li>
           <li>
-            <h3><Text>{"Transparency"}</Text></h3>
+            <h3><Text>{"Open communication"}</Text></h3>
             <p>
               <Text>
-                {"We provide clear information, as far as possible, on how support is used and what activities are carried out."}
+                {"We believe trust is built on clarity. We share straightforward information on how support is used and the activities carried out on the ground."}
               </Text>
             </p>
           </li>
           <li>
-            <h3><Text>{"Dignity and privacy"}</Text></h3>
+            <h3><Text>{"Dignity & child protection"}</Text></h3>
             <p>
               <Text>
-                {"The dignity, safety and privacy of the people we support are essential. Any photographs or personal stories shared with supporters respect consent and privacy, with particular care for children."}
+                {"The safety, dignity and privacy of the people we walk alongside come first. Any story or photograph shared honours informed consent and protects children’s identities."}
               </Text>
             </p>
           </li>
         </ol>
         <div className="community-care-panel">
           <div>
-            <span className="eyebrow"><Text>{"OUR BELIEF IN ACTION"}</Text></span>
+            <span className="eyebrow"><Text>{"PEOPLE FIRST, ALWAYS"}</Text></span>
             <h3>
               <Text>
                 {"Every journey is a brick. Every contribution is a brick."}
@@ -456,12 +459,12 @@ export default function Page() {
           <div>
             <p>
               <Text>
-                {"Every positive change builds a healthier, stronger and more sustainable community."}
+                {"Community visits and contributions are arranged personally with the Hillsome Trails team so that every encounter is respectful, welcomed and genuinely helpful."}
               </Text>
             </p>
             <p>
               <Text>
-                {"Contributions and visits are arranged directly with the Hillsome Trails team. Confirm the priority need, intended use and practical arrangements before sending funds or bringing supplies."}
+                {"Before sending funds or bringing supplies, speak with our team to confirm current priorities and practical delivery arrangements. We do not take automated online donations on this website."}
               </Text>
             </p>
           </div>
@@ -472,37 +475,34 @@ export default function Page() {
 
       <section className="community-invitation">
         <div>
-          <span className="eyebrow"><Text>{"CONTACT HILLSOME TRAILS BRICK"}</Text></span>
+          <span className="eyebrow"><Text>{"BEGIN A CONVERSATION"}</Text></span>
           <h2>
-            <Text>{"Add your brick"}</Text>
+            <Text>{"Bring your care."}</Text>
             <br />
-            <Text>{"to a "}</Text>
-            <em><Text>{"sustainable future."}</Text></em>
+            <Text>{"Let’s build "}</Text>
+            <em><Text>{"together."}</Text></em>
           </h2>
         </div>
         <div>
           <p>
             <Text>
-              {"HILLSOME TRAILS BRICK is an initiative of Hillsome Trails Ltd. Reach out to discuss financial contributions, material donations, sponsoring a children’s discovery trip, or joining a Fundraising Trip to Rwanda."}
+              {"Tell us which focus area speaks to you, whether you are thinking of a financial gift, needed supplies, a children’s discovery trip or a longer-term partnership. Our team in Kigali will gladly talk through current needs and next steps."}
             </Text>
           </p>
           <Link className="button" href="/plan?interest=community&focus=partnership">
-            <Text>{"Start a BRICK conversation "}</Text>
+            <Text>{"Start a community conversation "}</Text>
             <ArrowUpRight size={18} />
           </Link>
           <p className="fine-print">
-            <Text>{"Email: "}</Text>
-            <a href="mailto:info@hillsometrails.com?subject=Hillsome%20Trails%20BRICK%20community%20enquiry">
+            <Text>{"Prefer to write directly? Email "}</Text>
+            <a href="mailto:info@hillsometrails.com?subject=Hillsome%20Trails%20Brick%20community%20enquiry">
               <Text>{"info@hillsometrails.com"}</Text>
             </a>
-            <Text>{" · Website: "}</Text>
-            <a href="https://www.hillsometrails.com" target="_blank" rel="noopener noreferrer">
-              <Text>{"www.hillsometrails.com"}</Text>
-            </a>
-            <Text>{" · "}</Text>
+            <Text>{" or "}</Text>
             <a href="https://wa.me/250788320805" target="_blank" rel="noopener noreferrer">
-              <Text>{"Talk on WhatsApp"}</Text>
+              <Text>{"message us on WhatsApp"}</Text>
             </a>
+            <Text>{"."}</Text>
           </p>
         </div>
       </section>
@@ -520,28 +520,28 @@ export default function Page() {
         <FAQ
           items={[
             {
-              question: 'What does Hillsome Trails BRICK focus on?',
-              answer: 'Hillsome Trails BRICK focuses on five areas: Education, Discovery & Mentorship; Inclusive Livelihoods (including people living with disabilities); Teen Mothers; Family Food Security; and Health & Sanitation (including Mutuelle de Santé health insurance, hygiene supplies and hygiene education).',
+              question: 'What does Hillsome Trails Brick focus on?',
+              answer: 'Hillsome Trails Brick works across five interconnected areas: keeping children in school and taking them on discovery and mentorship outings; building inclusive livelihoods (including for artisans and people with disabilities); supporting teenage mothers and their infants; strengthening family food security; and improving household health and sanitation through Mutuelle de Santé insurance, hygiene supplies and youth health education.',
             },
             {
-              question: 'How can I support Hillsome Trails BRICK?',
-              answer: 'There are six ways to add a brick: give financially towards an identified priority need, donate items from our priority material needs list, sponsor or join a one-day children’s discovery trip, join a Fundraising Trip to Rwanda, organize a collection or awareness activity, or spread the word.',
+              question: 'How can I take part or contribute?',
+              answer: 'You can contribute financially towards a confirmed priority need, donate practical items from our material priority list, sponsor a one-day children’s discovery trip to Rwanda’s national parks, join a purposeful fundraising journey to Rwanda, organize a collection drive at home, or connect us with like-minded partners.',
             },
             {
-              question: 'How do financial contributions help?',
-              answer: 'Financial donations respond to priority needs identified together with families and beneficiaries — covering meals & food security, school fees and education essentials, support and training for teenage mothers, and tools or activities for independence & inclusive livelihoods. Amounts are based on actual costs and confirmed circumstances.',
+              question: 'How are financial contributions used?',
+              answer: 'Financial gifts are matched to specific needs identified with families—such as school fees and uniforms, household meals, support and training for young mothers, Mutuelle de Santé health insurance, or livelihood tools. Amounts reflect real local costs discussed with you beforehand.',
             },
             {
-              question: 'What material items are most needed?',
-              answer: 'Our six priority areas for goods are: (1) Education supplies, uniforms, shoes and bags; (2) Staple and nutritious food; (3) Hygiene & essentials such as soap, toothbrushes, toothpaste and sanitary products; (4) Baby and childcare items for teen mothers; (5) Materials and small equipment for skills & livelihoods; and (6) Assistive items identified together with people with disabilities.',
+              question: 'Should I check before bringing supplies or gifts?',
+              answer: 'Yes, always check with our team first. Our priority list covers school supplies, staple foods, hygiene essentials, infant care items, craft tools and assistive equipment, and we will help you confirm what is most needed right now and how best to coordinate delivery.',
             },
             {
-              question: 'Can I travel with purpose or sponsor a children’s trip?',
-              answer: 'Yes. You can sponsor or support a one-day children’s discovery, mentorship and learning trip to Akagera, Nyungwe or the Volcanoes, or join a Fundraising Trip to Rwanda where you carry gifts and support to families, meet them, and discover Rwanda’s nature and wildlife.',
+              question: 'Can I visit or join a community activity during my Rwanda trip?',
+              answer: 'Yes, when arranged in advance. Whether you wish to carry supplies, meet families on a fundraising trip, or support a children’s educational outing, our team coordinates visits thoughtfully so they respect local schedules, dignity and privacy.',
             },
             {
-              question: 'How do you ensure responsible use, transparency and privacy?',
-              answer: 'Every contribution is used responsibly in line with identified needs, and we provide clear information on how support is used and what activities are carried out. Any photographs or personal stories shared respect written consent, dignity and privacy, with particular care for children.',
+              question: 'How do you protect families’ dignity and children’s privacy?',
+              answer: 'The wellbeing, safety and privacy of the people we support always come before publicity. Photographs and stories are shared only with informed consent, and we take special care to protect children’s identities and personal details.',
             },
           ]}
         />
@@ -551,7 +551,7 @@ export default function Page() {
         <h2 id="photo-credits"><Text>{"Photography, with context."}</Text></h2>
         <p>
           <Text>
-            {"The Community Impact story, education and family wellbeing photographs were supplied by Hillsome Trails with care for dignity and privacy. The weaving and food photographs illustrate life in Rwanda; their source credits appear below."}
+            {"The Community Impact photo story, education and family wellbeing photographs were supplied by Hillsome Trails with care for consent and dignity. The weaving and food photographs illustrate everyday life in Rwanda; their source credits appear below."}
           </Text>
         </p>
         <details>
