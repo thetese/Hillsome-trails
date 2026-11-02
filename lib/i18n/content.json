@@ -2308,12 +2308,12 @@
     "Urugendo rwawe, umunsi ku wundi."
   ],
   "Day 1 · Kigali to Musanze": [
-    "Jour 1 · Kigali–Musanze",
-    "Umunsi 1 · Kigali–Musanze"
+    "Jour 1 · Kigali to Musanze",
+    "Umunsi 1 · Kigali to Musanze"
   ],
-  "Drive north with an en-route lunch. Visit the Dian Fossey – Ellen DeGeneres Campus before checking into your lodge near Volcanoes.": [
-    "Roulez vers le nord avec déjeuner en route. Visitez le campus Dian Fossey–Ellen DeGeneres, puis rejoignez votre lodge près des Volcans.",
-    "Genda mu majyaruguru ufate ifunguro mu nzira. Sura ikigo Dian Fossey–Ellen DeGeneres mbere yo kwinjira mu icumbi hafi y’Ibirunga."
+  "Drive north with an en-route lunch. Visit the Dian Fossey and Ellen DeGeneres Campus before checking into your lodge near Volcanoes.": [
+    "Roulez vers le nord avec déjeuner en route. Visitez le campus Dian Fossey and Ellen DeGeneres, puis rejoignez votre lodge près des Volcans.",
+    "Genda mu majyaruguru ufate ifunguro mu nzira. Sura ikigo Dian Fossey and Ellen DeGeneres mbere yo kwinjira mu icumbi hafi y’Ibirunga."
   ],
   "Day 2 · Gorilla trekking": [
     "Jour 2 · Gorilles",
@@ -2396,8 +2396,8 @@
     "Mara umunsi muri safari ufate ifunguro mu gasozi. Komeza kuri Karenge Bush Camp ukore safari ya nijoro urareyo."
   ],
   "Day 4 · Akagera to Musanze": [
-    "Jour 4 · Akagera–Musanze",
-    "Umunsi 4 · Akagera–Musanze"
+    "Jour 4 · Akagera to Musanze",
+    "Umunsi 4 · Akagera to Musanze"
   ],
   "Take an early game drive, then breakfast and check-out. Travel northwest with a lunch stop before relaxing at your lodge.": [
     "Safari matinal, petit-déjeuner et départ. Roulez vers le nord-ouest avec une pause déjeuner, puis repos au lodge.",
@@ -2777,7 +2777,7 @@
   ],
   "A short private journey from Kigali to Musanze, with a lodge stay and a guided gorilla trek before returning to the city.": [
     "Court voyage privé de Kigali à Musanze, avec une nuit en lodge et une visite guidée des gorilles avant le retour.",
-    "Urugendo rugufi rwihariye Kigali–Musanze, icumbi n’urugendo ruyobowe rwo gusura ingagi mbere yo gusubira mu mujyi."
+    "Urugendo rugufi rwihariye Kigali to Musanze, icumbi n’urugendo ruyobowe rwo gusura ingagi mbere yo gusubira mu mujyi."
   ],
   "Gorilla trekking": [
     "Randonnée gorilles",
@@ -2912,8 +2912,8 @@
     "Umunsi 1 · Gisenyi n’uburobyi bwa nijoro"
   ],
   "Drive from Kigali to Gisenyi and check in. Join local fishermen on Lake Kivu before dinner and your overnight stay.": [
-    "Route Kigali–Gisenyi et installation. Rejoignez les pêcheurs sur le Kivu avant dîner et nuit sur place.",
-    "Genda Kigali–Gisenyi ujye mu icumbi. Fatanya n’abarobyi kuri Kivu mbere yo kurya nijoro no kurara."
+    "Route Kigali to Gisenyi et installation. Rejoignez les pêcheurs sur le Kivu avant dîner et nuit sur place.",
+    "Genda Kigali to Gisenyi ujye mu icumbi. Fatanya n’abarobyi kuri Kivu mbere yo kurya nijoro no kurara."
   ],
   "Day 2 · Kinunu & Kibuye": [
     "Jour 2 · Kinunu et Kibuye",
@@ -3379,9 +3379,9 @@
     "Jour 5 · Singes dorés et conservation",
     "Umunsi 5 · Inkima no kurengera ibidukikije"
   ],
-  "Trek to golden monkeys and visit the Dian Fossey – Ellen DeGeneres Campus in the afternoon.": [
-    "Randonnée singes dorés et visite du campus Dian Fossey–Ellen DeGeneres l’après-midi.",
-    "Sura inkima n’ikigo Dian Fossey–Ellen DeGeneres nyuma ya saa sita."
+  "Trek to golden monkeys and visit the Dian Fossey and Ellen DeGeneres Campus in the afternoon.": [
+    "Randonnée singes dorés et visite du campus Dian Fossey and Ellen DeGeneres l’après-midi.",
+    "Sura inkima n’ikigo Dian Fossey and Ellen DeGeneres nyuma ya saa sita."
   ],
   "Join the park briefing and gorilla trek, followed by lunch and leisure time at your lodge.": [
     "Briefing et randonnée gorilles, puis déjeuner et repos au lodge.",
@@ -3589,7 +3589,7 @@
   ],
   "An eight-day route from Kigali to Magashi’s wilderness and the Volcanoes region, combining wildlife, culture and lodge time.": [
     "Huit jours de Kigali à Magashi et aux Volcans, entre faune, culture et détente en lodge.",
-    "Iminsi umunani Kigali–Magashi–Ibirunga, irimo inyamaswa, umuco no kuruhukira ku icumbi."
+    "Iminsi umunani Kigali to Magashi to Ibirunga, irimo inyamaswa, umuco no kuruhukira ku icumbi."
   ],
   "Magashi safari": [
     "Safari à Magashi",
@@ -4027,9 +4027,9 @@
     "Discuter de ma demande",
     "Ganira ku busabe bwanjye"
   ],
-  "Received — awaiting review": [
-    "Reçue — en attente d’examen",
-    "Bwakiriwe — butegereje gusuzumwa"
+  "Received, awaiting review": [
+    "Reçue, en attente d’examen",
+    "Bwakiriwe, butegereje gusuzumwa"
   ],
   "Being reviewed by our team": [
     "En cours d’examen par notre équipe",
@@ -4135,9 +4135,9 @@
     "Trouvez votre voyage privé : gorilles, safaris, Kigali et aventures prolongées au Rwanda.",
     "Hitamo urugendo rwihariye mu Rwanda: ingagi, safari, Kigali n’ingendo ndende."
   ],
-  "Community & Giving — Seeds of Love": [
-    "Communauté et solidarité — Seeds of Love",
-    "Umuryango no gufashanya — Seeds of Love"
+  "Community & Giving: Hillsome Trails Brick": [
+    "Communauté et solidarité : Hillsome Trails Brick",
+    "Umuryango no gufashanya: Hillsome Trails Brick"
   ],
   "THERE’S ALWAYS ANOTHER TRAIL": [
     "IL Y A TOUJOURS UN AUTRE CHEMIN",
