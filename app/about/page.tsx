@@ -87,7 +87,7 @@ export default function Page() {
           <Link href="/tours?duration=multi-day"><Text>Multi Day Tours</Text><ArrowUpRight size={17} /></Link>
         </div>
       </div>
-      <span className="about-hero-caption"><Text>Rwanda — a journey through the land of a thousand hills</Text></span>
+      <span className="about-hero-caption"><Text>Rwanda, a journey through the land of a thousand hills</Text></span>
     </section>
 
     <section className="story-split">
