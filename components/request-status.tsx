@@ -8,7 +8,7 @@ import { Text, useLanguage } from '@/components/language';
 import { useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-const labels: Record<string, string> = { new: 'Received — awaiting review', reviewing: 'Being reviewed by our team', quoted: 'Your quotation is ready', confirmed: 'Confirmed by our team', completed: 'Completed', cancelled: 'Cancelled' };
+const labels: Record<string, string> = { new: 'Received, awaiting review', reviewing: 'Being reviewed by our team', quoted: 'Your quotation is ready', confirmed: 'Confirmed by our team', completed: 'Completed', cancelled: 'Cancelled' };
 type Status = { reference: string; status: string; updated_at: string; public_note: string; quote_amount: number | null; quote_currency: string; quote_details: string; booking_terms:BookingTerms|null;payments:Payment[];payment_enabled:boolean };
 export function RequestStatusLookup({ online }: { online: boolean }) {
   const {language} = useLanguage();
