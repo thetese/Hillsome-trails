@@ -170,7 +170,7 @@
   .footer-brand { font-size: 28px; }
 }
 
-/* Hero typography refinement — let the supplied Rwanda footage lead.
+/* Hero typography refinement: let the supplied Rwanda footage lead.
    Deliberately lower specificity elsewhere; these rules only affect home hero. */
 @media screen {
   .hero .hero-content {
