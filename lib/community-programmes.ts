@@ -22,7 +22,7 @@ export const communityProgrammes = [
     id: 'inclusive-livelihoods',
     label: 'INCLUSIVE LIVELIHOODS',
     title: 'Skills recognised. Independence built.',
-    introduction: 'Dignity grows when people have the tools and opportunity to earn a living on their own terms. We work alongside individuals and families facing economic hardship, including artisans and community members living with disabilities—to turn practical skills into steady livelihoods.',
+    introduction: 'Dignity grows when people have the tools and opportunity to earn a living on their own terms. We work alongside individuals and families facing economic hardship, including artisans and community members living with disabilities. Together, we turn practical skills into steady livelihoods.',
     priorities: [
       'Practical skills training, working materials and small equipment tailored to real local opportunities and craft traditions.',
       'Inclusive pathways and assistive support shaped directly with people living with disabilities, fostering participation, dignity and progressive economic independence.',
