@@ -84,7 +84,7 @@ Each route below returned HTTP 200 and has a browser-verified programme, inclusi
 
 The existing group-code portal remains an external link. Its authentication, records and payments were not tested or recreated in this redesign.
 
-## Completion implementation — 4 October 2026
+## Completion implementation: 4 October 2026
 
 Added contact, booking guidance, privacy, private request tracking, staff workspace, loading and recovery pages. Improved About and Community content. Implemented direct saved submissions, server validation, duplicate prevention, durable rate limits, private tracking, authorised staff access, quotations, concurrency checks, confirmation prerequisites and audit events. Build and 54 isolated Postgres/API checks pass.
 
