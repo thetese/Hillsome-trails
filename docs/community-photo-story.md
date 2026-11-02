@@ -24,10 +24,10 @@ Added four new original photographs from the second batch and kept four repeated
 
 | Uploaded photograph | Caption / placement |
 | --- | --- |
-| PHOTO-2026-10-06-22-13-40 2.jpg | We got to know their home — second journey stage |
-| PHOTO-2026-10-06-22-13-41.jpg | Life started to change — fourth journey stage |
-| PHOTO-2026-10-06-22-27-53.jpg | Mentorship, guidance and a word of hope. — matching original from the recording |
-| PHOTO-2026-10-06-22-24-08 2.jpg | School materials — paired with the existing Bedding supplies photograph |
+| PHOTO-2026-10-06-22-13-40 2.jpg | We got to know their home, the second journey stage |
+| PHOTO-2026-10-06-22-13-41.jpg | Life started to change, the fourth journey stage |
+| PHOTO-2026-10-06-22-27-53.jpg | Mentorship, guidance and a word of hope, matching the original from the recording |
+| PHOTO-2026-10-06-22-24-08 2.jpg | School materials, paired with the existing Bedding supplies photograph |
 | PHOTO-2026-10-06-22-13-41 2(1).jpg | Repeat of They went back to school; existing card retained |
 | PHOTO-2026-10-06-22-27-52(1).jpg | Repeat of adult with children; caption now Walking together |
 | PHOTO-2026-10-06-22-24-08(1).jpg | Repeat of bedding distribution; existing card retained |
