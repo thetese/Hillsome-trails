@@ -111,7 +111,7 @@ const materialNeeds = [
   {
     priority: '02',
     area: 'Kitchen staples & nutrition',
-    items: 'Everyday household staples suited to local cooking, including rice, beans, maize or cassava flour, sugar, cooking oil and salt—plus nourishing food for young children.',
+    items: 'Everyday household staples suited to local cooking, including rice, beans, maize or cassava flour, sugar, cooking oil and salt, along with nourishing food for young children.',
     focus: 'food-security',
   },
   {
@@ -188,7 +188,7 @@ export default function Page() {
             </p>
             <p>
               <Text>
-                {"Every trip planned with Hillsome Trails—and every act of generosity from our travellers and partners, places another brick towards steadier livelihoods, nourished homes, healthier children and a more inclusive society."}
+                {"Every trip planned with Hillsome Trails, along with every act of generosity from our travellers and partners, helps place another brick towards steadier livelihoods, nourished homes, healthier children and a more inclusive society."}
               </Text>
             </p>
           </div>
@@ -202,7 +202,7 @@ export default function Page() {
           <div>
             <p>
               <Text>
-                {"Meaningful support starts by listening to what families actually face. We pair practical help for urgent, everyday needs, including wholesome food, school essentials, health insurance and clean hygiene—with longer-term doors to mentorship, vocational skills and economic self-reliance."}
+                {"Meaningful support starts by listening to what families actually face. We pair practical help for urgent, everyday needs, including wholesome food, school essentials, health insurance and clean hygiene. We also create longer-term opportunities for mentorship, vocational skills and economic self-reliance."}
               </Text>
             </p>
             <p>
