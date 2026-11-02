@@ -4,10 +4,10 @@ export const communityProgrammes = [
     id: 'education',
     label: 'EDUCATION, DISCOVERY & MENTORSHIP',
     title: 'A country to discover. A future to claim.',
-    introduction: 'Staying in school can change the course of a young life—and so can experiencing the beauty of your own country first-hand. Through Hillsome Trails Brick, we help children from vulnerable households remain in the classroom while opening the wider world of Rwanda to them.',
+    introduction: 'Staying in school can change the course of a young life. The same is true of experiencing the beauty of your own country first-hand. Through Hillsome Trails Brick, we help children from vulnerable households remain in the classroom while opening the wider world of Rwanda to them.',
     priorities: [
       'School fees, uniforms, shoes, backpacks, books and stationery that remove the everyday barriers keeping children out of class.',
-      'Guided discovery and mentorship outings—from Kigali’s heritage to Akagera, Nyungwe and the Volcanoes—where young Rwandans experience their country’s wildlife and nature, build confidence and receive personal encouragement for the road ahead.',
+      'Guided discovery and mentorship outings to places such as Kigali’s heritage sites, Akagera, Nyungwe and the Volcanoes. These experiences help young Rwandans experience their country’s wildlife and nature, build confidence and receive personal encouragement for the road ahead.',
     ],
     participation: 'Help cover a child’s school fees and learning materials, or sponsor a one-day discovery and mentorship journey into Rwanda’s national parks.',
     image: '/images/hillsome-schoolchildren.webp',
@@ -22,7 +22,7 @@ export const communityProgrammes = [
     id: 'inclusive-livelihoods',
     label: 'INCLUSIVE LIVELIHOODS',
     title: 'Skills recognised. Independence built.',
-    introduction: 'Dignity grows when people have the tools and opportunity to earn a living on their own terms. We work alongside individuals and families facing economic hardship—including artisans and community members living with disabilities—to turn practical skills into steady livelihoods.',
+    introduction: 'Dignity grows when people have the tools and opportunity to earn a living on their own terms. We work alongside individuals and families facing economic hardship, including artisans and community members living with disabilities—to turn practical skills into steady livelihoods.',
     priorities: [
       'Practical skills training, working materials and small equipment tailored to real local opportunities and craft traditions.',
       'Inclusive pathways and assistive support shaped directly with people living with disabilities, fostering participation, dignity and progressive economic independence.',
@@ -58,9 +58,9 @@ export const communityProgrammes = [
     id: 'food-security',
     label: 'FAMILY FOOD SECURITY',
     title: 'Nourished homes. Steadier foundations.',
-    introduction: 'A child cannot learn—and a family cannot plan for tomorrow—on an empty stomach. We partner with vulnerable households to meet immediate nutritional needs while encouraging lasting food self-reliance at home.',
+    introduction: 'A child cannot learn, and a family cannot plan for tomorrow, an empty stomach. We partner with vulnerable households to meet immediate nutritional needs while encouraging lasting food self-reliance at home.',
     priorities: [
-      'Direct meal assistance and staple food packages—rice, beans, flour, cooking oil and nutritious children’s food—for households with children facing acute need.',
+      'Direct meal assistance and staple food packages containing rice, beans, flour, cooking oil and nutritious children’s food. These are provided for households with children facing acute need.',
       'Practical home initiatives, such as family kitchen gardens, that help households grow fresh produce and strengthen their own food security over time.',
     ],
     participation: 'Provide staple food supplies and meal support for a vulnerable household, or help establish a family kitchen garden.',
