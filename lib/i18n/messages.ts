@@ -307,7 +307,6 @@ export const messages: Record<string, readonly [string, string]> = {
   "Optional": ["En option", "Ibishobora kongerwaho"],
   "English/French-speaking guide": ["Guide parlant anglais/français", "Umuyobozi uvuga Icyongereza/Igifaransa"],
   "Community Impact: Hillsome Trails BRICK": ["Impact communautaire : Hillsome Trails BRICK", "Impinduka mu muryango: Hillsome Trails BRICK"],
-  "Community Impact: Hillsome Trails Brick": ["Impact communautaire : Hillsome Trails Brick", "Impinduka mu muryango: Hillsome Trails Brick"],
   "I would like to discuss Hillsome Trails Brick /": ["Je souhaite discuter de Hillsome Trails Brick /", "Ndifuza kuganira kuri Hillsome Trails Brick /"],
   "Education, Discovery & Mentorship": ["Éducation, découverte et mentorat", "Uburezi, kumenya igihugu n’ubujyanama"],
   "Inclusive Livelihoods": ["Moyens de subsistance inclusifs", "Imibereho idaheza"],
