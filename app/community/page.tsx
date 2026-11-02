@@ -17,7 +17,7 @@ export async function generateMetadata() {
   const { language } = await getLanguagePreference();
   return localizeMetadata(
     {
-      title: 'Community Impact — Hillsome Trails Brick',
+      title: 'Community Impact: Hillsome Trails Brick',
       description: 'Every journey lays a brick towards stronger families and lasting opportunity in Rwanda. Explore how Hillsome Trails Brick supports education, inclusive livelihoods, young mothers, food security and family health.',
     },
     language,
@@ -37,14 +37,14 @@ const waysToSupport = [
   {
     icon: HandHeart,
     title: 'Give towards a priority need',
-    text: 'Direct a financial contribution to a confirmed family or youth need—whether school fees, nutritious meals, support for a young mother or livelihood tools.',
+    text: 'Direct a financial contribution to a confirmed family or youth need, whether school fees, nutritious meals, support for a young mother or livelihood tools.',
     href: '/plan?interest=community&focus=general',
     action: 'Discuss a financial gift',
   },
   {
     icon: Package,
     title: 'Contribute needed goods',
-    text: 'Provide practical supplies from our material priority list—from school bags and books to kitchen staples, baby care and hygiene essentials.',
+    text: 'Provide practical supplies from our material priority list, including school bags and books to kitchen staples, baby care and hygiene essentials.',
     href: '#material-needs',
     action: 'Explore needed items',
   },
@@ -111,7 +111,7 @@ const materialNeeds = [
   {
     priority: '02',
     area: 'Kitchen staples & nutrition',
-    items: 'Everyday household staples suited to local cooking—rice, beans, maize or cassava flour, sugar, cooking oil and salt—plus nourishing food for young children.',
+    items: 'Everyday household staples suited to local cooking, including rice, beans, maize or cassava flour, sugar, cooking oil and salt—plus nourishing food for young children.',
     focus: 'food-security',
   },
   {
@@ -188,7 +188,7 @@ export default function Page() {
             </p>
             <p>
               <Text>
-                {"Every trip planned with Hillsome Trails—and every act of generosity from our travellers and partners—places another brick towards steadier livelihoods, nourished homes, healthier children and a more inclusive society."}
+                {"Every trip planned with Hillsome Trails—and every act of generosity from our travellers and partners, places another brick towards steadier livelihoods, nourished homes, healthier children and a more inclusive society."}
               </Text>
             </p>
           </div>
@@ -202,7 +202,7 @@ export default function Page() {
           <div>
             <p>
               <Text>
-                {"Meaningful support starts by listening to what families actually face. We pair practical help for urgent, everyday needs—wholesome food, school essentials, health insurance and clean hygiene—with longer-term doors to mentorship, vocational skills and economic self-reliance."}
+                {"Meaningful support starts by listening to what families actually face. We pair practical help for urgent, everyday needs, including wholesome food, school essentials, health insurance and clean hygiene—with longer-term doors to mentorship, vocational skills and economic self-reliance."}
               </Text>
             </p>
             <p>
@@ -387,7 +387,7 @@ export default function Page() {
           </div>
           <p>
             <Text>
-              {"Practical supplies are just as meaningful as financial support. We keep this priority list grounded in what families, schoolchildren and artisans genuinely need—confirming current priorities with you before you purchase or pack."}
+              {"Practical supplies are just as meaningful as financial support. We keep this priority list grounded in what families, schoolchildren and artisans genuinely need. We confirm current priorities with you before you purchase or pack."}
             </Text>
           </p>
         </div>
@@ -529,7 +529,7 @@ export default function Page() {
             },
             {
               question: 'How are financial contributions used?',
-              answer: 'Financial gifts are matched to specific needs identified with families—such as school fees and uniforms, household meals, support and training for young mothers, Mutuelle de Santé health insurance, or livelihood tools. Amounts reflect real local costs discussed with you beforehand.',
+              answer: 'Financial gifts are matched to specific needs identified with families, such as school fees and uniforms, household meals, support and training for young mothers, Mutuelle de Santé health insurance, or livelihood tools. Amounts reflect real local costs discussed with you beforehand.',
             },
             {
               question: 'Should I check before bringing supplies or gifts?',
@@ -568,7 +568,7 @@ export default function Page() {
                     ) : (
                       <Text>{programme.caption.split(' · ')[0]}</Text>
                     )}
-                    <Text>{" — "}</Text>
+                    
                     <Text>{programme.credit}</Text>
                     {programme.licenseUrl && (
                       <>
