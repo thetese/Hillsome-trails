@@ -264,7 +264,6 @@ export default function Page() {
                       unoptimized={programme.image.startsWith('https://')}
                     />
                   </div>
-                  <figcaption>{<Text>{programme.caption}</Text>}</figcaption>
                 </figure>
                 <div className="community-feature-copy">
                   <div className="community-feature-label">
