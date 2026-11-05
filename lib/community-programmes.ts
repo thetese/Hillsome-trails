@@ -64,7 +64,7 @@ export const communityProgrammes = [
       'Practical home initiatives, such as family kitchen gardens, that help households grow fresh produce and strengthen their own food security over time.',
     ],
     participation: 'Provide staple food supplies and meal support for a vulnerable household, or help establish a family kitchen garden.',
-    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Garden_with_vegetables.jpg/1600px-Garden_with_vegetables.jpg',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Garden_with_vegetables.jpg/1600px-Garden_with_vegetables.jpg',
     alt: 'A flourishing vegetable garden in Rwanda, illustrating household food production',
     caption: 'Vegetable garden in Rwanda · Peace Batuma, Wikimedia Commons, 2022',
     credit: 'Peace Batuma',
