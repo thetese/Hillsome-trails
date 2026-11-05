@@ -261,6 +261,7 @@ export default function Page() {
                       alt={programme.alt}
                       fill
                       sizes="(max-width: 760px) 100vw, 48vw"
+                      unoptimized={programme.image.startsWith('https://')}
                     />
                   </div>
                   <figcaption>{<Text>{programme.caption}</Text>}</figcaption>
