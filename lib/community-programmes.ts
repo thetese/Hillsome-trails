@@ -11,6 +11,10 @@ export const communityProgrammes = [
     participation: 'Help cover a child’s school fees and learning materials, or sponsor a one-day discovery and mentorship journey into Rwanda’s national parks.',
     image: '/images/hillsome-schoolchildren.webp',
     alt: 'Three schoolchildren in uniform holding cards',
+    credit: 'Supplied by Hillsome Trails',
+    source: null,
+    license: null,
+    licenseUrl: null,
   },
   {
     id: 'inclusive-livelihoods',
@@ -24,6 +28,10 @@ export const communityProgrammes = [
     participation: 'Contribute working tools, training materials or assistive items identified together with local artisans and families.',
     image: '/images/community-artisans.webp',
     alt: 'Basket weaving by Rwandan artisans',
+    credit: 'Rogerirakoze',
+    source: 'https://commons.wikimedia.org/wiki/File:Rwandan_basket_weaving.jpg',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
   },
   {
     id: 'teen-mothers',
@@ -37,6 +45,10 @@ export const communityProgrammes = [
     participation: 'Support a young mother with essential baby and childcare items, or contribute towards her mentorship and practical skills training.',
     image: '/images/community-skills.webp',
     alt: 'Rwandan women practising traditional basket weaving',
+    credit: 'Mutiganda',
+    source: 'https://commons.wikimedia.org/wiki/File:BASKET_WEAVING.jpg',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
   },
   {
     id: 'food-security',
@@ -50,6 +62,10 @@ export const communityProgrammes = [
     participation: 'Provide staple food supplies and meal support for a vulnerable household, or help establish a family kitchen garden.',
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Garden_with_vegetables.jpg?width=1280',
     alt: 'A flourishing vegetable garden in Rwanda, illustrating household food production',
+    credit: 'Peace Batuma',
+    source: 'https://commons.wikimedia.org/wiki/File:Garden_with_vegetables.jpg',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
   },
   {
     id: 'health-sanitation',
@@ -64,5 +80,9 @@ export const communityProgrammes = [
     participation: 'Help cover a family’s Mutuelle de Santé health insurance or contribute essential hygiene supplies.',
     image: '/images/impact-life-changing.webp',
     alt: 'Four children standing together outside a home, wearing shoes and everyday clothes',
+    credit: 'Supplied by Hillsome Trails',
+    source: null,
+    license: null,
+    licenseUrl: null,
   },
 ] as const;
