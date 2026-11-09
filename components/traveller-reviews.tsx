@@ -7,7 +7,7 @@ import { Text, useLanguage } from '@/components/language';
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from 'lucide-react';
 import { ReviewScore } from '@/components/travel-support';
-import { reviewSources, travellerReviews } from '@/lib/reviews';
+import { reviewSources, travellerReviews, tripadvisorReviewCount } from '@/lib/reviews';
 
 export function TravellerReviews() {
   const {language} = useLanguage();
@@ -94,7 +94,7 @@ export function TravellerReviews() {
   return <section id="reviews" className="section traveller-reviews" aria-labelledby="reviews-heading">
     <div className="section-heading">
       <div><span className="eyebrow"><Text>{"STORIES FROM THE TRAIL"}</Text></span><h2 id="reviews-heading"><Text>{"Journeys remembered."}</Text><br /><em><Text>{"Stories shared."}</Text></em></h2></div>
-      <p><Text>{"Excerpts and short summaries from "}</Text>{<Text>{travellerReviews.length}</Text>}<Text>{" traveller reviews. Read the full stories at their source."}</Text></p>
+      <p><Text>{"Excerpts and short summaries from "}</Text>{<Text>{tripadvisorReviewCount}</Text>}<Text>{" traveller reviews. Read the full stories at their source."}</Text></p>
     </div>
     <ReviewScore/>
     <LocalizedTag as="div" ref={carousel} className="review-carousel" role="region" aria-roledescription="carousel" aria-label="Traveller reviews"
@@ -105,7 +105,7 @@ export function TravellerReviews() {
       onTouchCancel={() => { touchStart.current = null; }}
       onTouchEnd={(event: React.TouchEvent<HTMLElement>) => { const start = touchStart.current; touchStart.current = null; if (!start) return; const dx = start.x - event.changedTouches[0].clientX; const dy = start.y - event.changedTouches[0].clientY; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) navigate(currentPage + (dx > 0 ? 1 : -1)); }}>
       <div className="review-carousel-toolbar">
-        <span className="review-page-count" aria-live={playing ? 'off' : 'polite'}>{<Text>{currentPage + 1}</Text>}<Text>{" / "}</Text>{<Text>{pageCount}</Text>}<span><Text>{" · "}</Text>{<Text>{travellerReviews.length}</Text>}<Text>{" traveller stories"}</Text></span></span>
+        <span className="review-page-count" aria-live={playing ? 'off' : 'polite'}>{<Text>{currentPage + 1}</Text>}<Text>{" / "}</Text>{<Text>{pageCount}</Text>}<span><Text>{" · "}</Text>{<Text>{tripadvisorReviewCount}</Text>}<Text>{" traveller stories"}</Text></span></span>
         <div className="review-carousel-buttons">
           <LocalizedTag as="button" type="button" data-rotation-control aria-label={playing && !reducedMotion ? 'Pause automatic reviews' : 'Play automatic reviews'} disabled={reducedMotion} onClick={() => setPlaying(value => !value)}>{<Text>{playing && !reducedMotion ? <Pause size={17} /> : <Play size={17} />}</Text>}<span>{<Text>{reducedMotion ? 'Manual playback' : playing ? 'Pause' : 'Play'}</Text>}</span></LocalizedTag>
           <LocalizedTag as="button" type="button" aria-label="Previous reviews" onClick={() => navigate(currentPage - 1)}><ArrowLeft size={19} /></LocalizedTag>
