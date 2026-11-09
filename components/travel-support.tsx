@@ -1,3 +1,6 @@
+'use client';
+
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image from '@/components/localized-image';
 import { ArrowUpRight, Check, MessageCircle, Star } from 'lucide-react';
@@ -6,11 +9,44 @@ import { feeHint, practical, feeSources, type PracticalKey } from '@/lib/travel'
 import { reviewSources, tripadvisorReviewCount } from '@/lib/reviews';
 import type { TourSummary } from '@/lib/tour-types';
 
+type TripadvisorSummary = { rating: string; count: number };
+let cachedTripadvisorSummary: TripadvisorSummary | null = null;
+let inflightTripadvisorSummary: Promise<TripadvisorSummary> | null = null;
+
+export function useTripadvisorSummary(): TripadvisorSummary {
+  const [summary, setSummary] = useState<TripadvisorSummary>(
+    cachedTripadvisorSummary ?? { rating: '5.0', count: tripadvisorReviewCount }
+  );
+  useEffect(() => {
+    if (cachedTripadvisorSummary) {
+      setSummary(cachedTripadvisorSummary);
+      return;
+    }
+    if (!inflightTripadvisorSummary) {
+      inflightTripadvisorSummary = fetch('/api/reviews/tripadvisor?format=json')
+        .then(res => (res.ok ? res.json() : null))
+        .then(data => {
+          const next: TripadvisorSummary = {
+            rating: typeof data?.rating === 'string' && /^\d\.\d$/.test(data.rating) ? data.rating : '5.0',
+            count: typeof data?.count === 'number' && data.count > 0 ? data.count : tripadvisorReviewCount,
+          };
+          cachedTripadvisorSummary = next;
+          return next;
+        })
+        .catch(() => ({ rating: '5.0', count: tripadvisorReviewCount }));
+    }
+    inflightTripadvisorSummary.then(next => setSummary(next));
+  }, []);
+  return summary;
+}
+
 export function TrustBar() {
-  return <div className="trust-bar"><a href={reviewSources.tripadvisor} target="_blank" rel="noopener noreferrer"><Image src="/review-platforms/tripadvisor.svg" alt="Tripadvisor" width={100} height={24} /><span><strong>5.0 / 5</strong> · <Text>{`${tripadvisorReviewCount} reviews`}</Text></span></a><span><Check size={18} /><Text>Locally owned, Kigali based</Text></span><span><Check size={18} /><Text>Our team · 15+ years of guiding experience</Text></span><Link href="/pricing"><Text>Clear permit & park fees</Text><ArrowUpRight size={16} /></Link></div>;
+  const { rating, count } = useTripadvisorSummary();
+  return <div className="trust-bar"><a href={reviewSources.tripadvisor} target="_blank" rel="noopener noreferrer"><Image src="/review-platforms/tripadvisor.svg" alt="Tripadvisor" width={100} height={24} /><span><strong>{`${rating} / 5`}</strong> · <Text>{`${count} reviews`}</Text></span></a><span><Check size={18} /><Text>Locally owned, Kigali based</Text></span><span><Check size={18} /><Text>Our team · 15+ years of guiding experience</Text></span><Link href="/pricing"><Text>Clear permit & park fees</Text><ArrowUpRight size={16} /></Link></div>;
 }
 export function ReviewScore() {
-  return <a className="review-score" href={reviewSources.tripadvisor} target="_blank" rel="noopener noreferrer"><Image src="/review-platforms/tripadvisor.svg" alt="Tripadvisor" width={118} height={25} /><div><span className="score-stars" aria-label="5 out of 5"><Star /><Star /><Star /><Star /><Star /></span><strong>5.0 / 5 · <Text>{`${tripadvisorReviewCount} reviews`}</Text></strong><small><Text>Public listing checked 6 October 2026. Scores can change.</Text></small></div><ArrowUpRight size={20} /></a>;
+  const { rating, count } = useTripadvisorSummary();
+  return <a className="review-score" href={reviewSources.tripadvisor} target="_blank" rel="noopener noreferrer"><Image src="/review-platforms/tripadvisor.svg" alt="Tripadvisor" width={118} height={25} /><div><span className="score-stars" aria-label="5 out of 5"><Star /><Star /><Star /><Star /><Star /></span><strong>{`${rating} / 5`} · <Text>{`${count} reviews`}</Text></strong><small><Text>Public listing checked 6 October 2026. Scores can change.</Text></small></div><ArrowUpRight size={20} /></a>;
 }
 export function FeeHint({tour}: {tour: TourSummary}) {
   const hint = feeHint(tour);
