@@ -11,7 +11,7 @@ const config: NextConfig = {
       { source: '/index.php/day-tours', destination: '/tours?collection=day', permanent: true },
       { source: '/index.php/multi-day-tours', destination: '/tours?collection=multi-day', permanent: true },
       { source: '/index.php/special-tours', destination: '/tours?collection=luxury', permanent: true },
-      { source: '/index.php/cultural-day-rwanda', destination: '/plan?mode=enquiry', permanent: true },
+      { source: '/index.php/cultural-day-rwanda', destination: '/plan?mode=enquiry', permanent: true }, { source: '/index.php/ras-rwanda-immersion-trip-hillsome-trails', destination: '/community', permanent: true },
     ];
   },
 };
