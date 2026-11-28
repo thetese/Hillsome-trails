@@ -13,7 +13,7 @@ import { HeroVideo } from '@/components/hero-video';
 import { launchArticles } from '@/lib/journal';
 
 const moments = [
-  { title: 'Gorilla trekking.', text: 'Meet Rwanda’s mountain gorillas on a ranger-led trek in Volcanoes National Park. A quiet forest encounter that stays with you.', image: 'Bisate-Lodge_45.webp', alt: 'Mountain gorilla and infant in Rwanda’s forest', href: '/rwanda/volcanoes', link: 'Explore gorilla trekking' },
+  { title: 'Gorilla trekking.', text: 'Meet Rwanda’s mountain gorillas on a guided trek in Volcanoes National Park. A quiet forest encounter that stays with you.', image: 'Bisate-Lodge_45.webp', alt: 'Mountain gorilla and infant in Rwanda’s forest', href: '/rwanda/volcanoes', link: 'Explore gorilla trekking' },
   { title: 'Nyungwe forest walks.', text: 'Discover Nyungwe National Park through rainforest walks, chimpanzee trekking and the canopy walkway, at a pace suited to you.', image: 'nyungwe-forest.webp', alt: 'Mist above the green hills of Nyungwe rainforest', href: '/rwanda/nyungwe', link: 'Discover Nyungwe experiences' },
   { title: 'Lake Kivu escapes.', text: 'Enjoy Lake Kivu boat tours, green islands and lakeside hotels. Make room for a slower afternoon between Rwanda’s forests and mountains.', image: 'kivu-shore.webp', alt: 'An island surrounded by the calm waters of Lake Kivu', href: '/rwanda/lake-kivu', link: 'Explore Lake Kivu' },
 ];
